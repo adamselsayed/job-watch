@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:44:44.160Z",
+  "updated_at": "2026-11-30T18:44:48.559Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2814,6 +2814,12 @@
       "at": "2026-11-30T18:44:42.636Z",
       "title": "Product Manager - Rewards",
       "company": "Ford"
+    },
+    "workable:lawnstarter:CE8F58A671": {
+      "status": "archived",
+      "at": "2026-11-30T18:44:47.036Z",
+      "title": "Lead Product Manager, Consumer Experience",
+      "company": "LawnStarter"
     }
   },
   "groups": {
