@@ -946,6 +946,11 @@
 "first_seen": "2026-11-09",
 "posted": "2026-10-19"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2023099EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-11-30",
+"posted": "2026-11-30"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2023943EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-11-09",
@@ -1866,6 +1871,11 @@
 "first_seen": "2026-11-30",
 "posted": "2026-11-30"
 },
+"talentbrew:jobs.bd.com/en:104001573776": {
+"company": "BD",
+"first_seen": "2026-11-30",
+"posted": "2026-11-30"
+},
 "talentbrew:jobs.bd.com/en:97521822000": {
 "company": "BD",
 "first_seen": "2026-11-11",
@@ -2726,6 +2736,11 @@
 "first_seen": "2026-11-01",
 "posted": "2026-10-30"
 },
+"workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2019102": {
+"company": "NVIDIA",
+"first_seen": "2026-11-30",
+"posted": "2026-11-30"
+},
 "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2019242": {
 "company": "NVIDIA",
 "first_seen": "2026-11-01",
@@ -3042,5 +3057,5 @@
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-11-30T16:31:13+00:00"
+"updated_at": "2026-11-30T18:58:09+00:00"
 }
