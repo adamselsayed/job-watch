@@ -1016,6 +1016,11 @@
 "first_seen": "2026-11-09",
 "posted": "2026-11-06"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2027632EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-11-30",
+"posted": "2026-11-30"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027633EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-11-09",
@@ -3057,5 +3062,5 @@
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-11-30T18:58:09+00:00"
+"updated_at": "2026-11-30T22:42:03+00:00"
 }
