@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:30:00.000Z",
+  "updated_at": "2026-12-01T21:00:00.000Z",
   "note": "Compiled by Claude from public sources. Grades are Claude's opinion of stability, not financial advice.",
   "briefs": {
     "ServiceNow": {
@@ -1866,6 +1866,315 @@
         }
       ],
       "asOf": "2026-11-27"
+    },
+    "General Motors": {
+      "ownership": {
+        "type": "Public",
+        "detail": "NYSE: GM · Detroit, MI"
+      },
+      "fortune": {
+        "rank": "#23",
+        "note": "2026 Fortune 500, down from #18"
+      },
+      "revenue": {
+        "value": "$185.0B",
+        "period": "2025, down 1.3%"
+      },
+      "profit": {
+        "value": "$2.7B",
+        "note": "net income, 2025, after more than $7.2B of EV write-downs; $12.7B before special items (EBIT-adjusted)"
+      },
+      "employees": {
+        "value": "~160,000",
+        "note": "worldwide, per layoff trackers; roughly 76,000 are salaried"
+      },
+      "revenueMix": [
+        {
+          "label": "GM North America",
+          "pct": 83,
+          "detail": "$154.3B. Chevrolet, GMC, Buick and Cadillac vehicles and parts, mostly full-size pickups and SUVs. Includes OnStar and Super Cruise subscriptions, which GM expects to reach about $7.5B of deferred revenue by the end of 2026."
+        },
+        {
+          "label": "GM Financial",
+          "pct": 9,
+          "detail": "$17.1B. The captive lender: car loans and leases for buyers and inventory financing for dealers. Earned $2.8B before tax in 2025."
+        },
+        {
+          "label": "GM International",
+          "pct": 7,
+          "detail": "$13.4B. Vehicle sales outside North America (South America, Korea, Middle East). China is a joint venture and is not in this figure."
+        },
+        {
+          "label": "GM Defense",
+          "pct": 0.4,
+          "detail": "About $700M expected in 2026 (counted within the lines above). Military trucks and, more recently, components for the Patriot missile system."
+        }
+      ],
+      "mixNote": "Segment revenue for 2025 from the annual report. Autonomy has no revenue line of its own since the Cruise robotaxi unit was shut down and folded into GM in early 2025; the work now sits in product development.",
+      "roadmap": {
+        "current": [
+          "Quarter to September 2026: revenue $50.0B, net income $3.3B, and full-year profit guidance narrowed upward",
+          "New $20B share buyback after finishing a $6B one",
+          "Growing Super Cruise and OnStar subscriptions",
+          "EV capacity scaled back after the Q4 2025 write-downs",
+          "Swapping IT and software staff for people with AI skills (May 2026 layoffs)"
+        ],
+        "future": [
+          "Eyes-off highway driving on the Cadillac Escalade IQ in 2028, then full-size pickups, SUVs and crossovers. This is the program the AV Ecosystem role supports",
+          "New centralized computing platform for vehicles, also from 2028",
+          "Extending autonomy off the highway (\"Mission Mode\")",
+          "Growing GM Defense"
+        ]
+      },
+      "layoffs": [
+        {
+          "date": "May 2026",
+          "detail": "Salaried IT staff in Austin, TX and Warren, MI, described as a skills swap toward AI",
+          "size": "About 500–600, more than 10% of IT"
+        },
+        {
+          "date": "Jan 2026",
+          "detail": "Hourly workers at the Factory Zero EV plant in Detroit",
+          "size": "About 1,140"
+        },
+        {
+          "date": "Oct 2025",
+          "detail": "Salaried design-engineering staff at the Warren Technical Center",
+          "size": "More than 200"
+        },
+        {
+          "date": "Feb 2025",
+          "detail": "Cruise robotaxi unit, as it was shut down and absorbed",
+          "size": "Nearly 50% of Cruise, more than 1,000"
+        },
+        {
+          "date": "Aug 2024",
+          "detail": "Salaried software and services staff, mostly in Michigan",
+          "size": "More than 1,000"
+        }
+      ],
+      "layoffNote": "Salaried technology teams have been cut in each of the last three years, alongside continued hiring for AI and autonomy roles.",
+      "competitors": [
+        "Toyota",
+        "Ford",
+        "Stellantis",
+        "Hyundai and Kia",
+        "Honda",
+        "Tesla",
+        "Volkswagen Group",
+        "Nissan",
+        "BYD",
+        "Waymo (autonomy)"
+      ],
+      "grade": {
+        "letter": "B",
+        "why": [
+          "Strong cash generation, raised 2026 profit guidance and $26B of buybacks authorized this year",
+          "Marked down because salaried software and IT teams have had layoffs every year since 2024, and GM has already reversed course on autonomy once (Cruise, shut down in 2025)",
+          "Cyclical business exposed to tariffs, EV policy swings and truck demand; 2025 net income fell 55%"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "High",
+          "text": "GM Financial is a wholly owned lender that makes interest-bearing car loans and leases to buyers and finances dealer inventory. It is a core part of how GM sells vehicles and a steady contributor to profit.",
+          "rev": "About 9%",
+          "profit": "About 22%",
+          "basis": "GM Financial revenue of $17.1B against $185.0B total for 2025; its $2.8B of adjusted pre-tax earnings against GM's $12.7B EBIT-adjusted. Different profit measures, so treat the profit share as approximate."
+        },
+        "defense": {
+          "level": "Low",
+          "text": "GM Defense builds military vehicles such as the Army's Infantry Squad Vehicle and has started supplying components for the Patriot missile system. It is small next to the car business but GM is actively growing it.",
+          "rev": "About 0.4%",
+          "profit": "Not disclosed",
+          "basis": "About $700M of expected 2026 GM Defense revenue against $185B, per one analyst write-up; GM does not report the unit separately."
+        }
+      },
+      "sources": [
+        {
+          "title": "GM 2025 results and 2026 guidance",
+          "url": "https://investor.gm.com/static-files/4b25227e-c523-46ab-af4c-0f4ad592a016"
+        },
+        {
+          "title": "GM Q3 2026 results",
+          "url": "https://finviz.com/news/404350/gm-releases-2026-third-quarter-results-and-updates-full-year-2026-guidance-board-approves-new-20-billion-share-repurchase-authorization-declares-quarterly-dividend"
+        },
+        {
+          "title": "Segment reporting, 2025",
+          "url": "https://app.edgar.tools/companies/GM/disclosures/segments"
+        },
+        {
+          "title": "GM Financial 2025 results",
+          "url": "https://www.businesswire.com/news/home/20260126768120/en/GM-Financial-Reports-Full-Year-and-Fourth-Quarter-2025-Operating-Results"
+        },
+        {
+          "title": "Fortune 500 2026 ranking coverage",
+          "url": "https://tarantas.news/en/posts/id32839-gm-just-lost-five-spots-on-the-fortune-500-and-the-giant-label-no-longer-saves-it"
+        },
+        {
+          "title": "May 2026 IT layoffs (TechCrunch)",
+          "url": "https://techcrunch.com/2026/05/11/gm-just-laid-off-hundreds-of-it-workers-to-hire-those-with-stronger-ai-skills/"
+        },
+        {
+          "title": "Layoff history (Electric-Vehicles.com)",
+          "url": "https://eletric-vehicles.com/general-motors/gm-cuts-500-to-600-it-jobs-in-latest-round-of-salaried-layoffs/"
+        },
+        {
+          "title": "Cruise layoffs, Feb 2025 (TechCrunch)",
+          "url": "https://techcrunch.com/2025/02/04/cruise-to-slash-workforce-by-50-after-gm-cuts-funding-to-robotaxi-operations"
+        },
+        {
+          "title": "Eyes-off driving plans (Axios)",
+          "url": "https://axios.com/2026/10/21/gm-technology-autonomous-self-driving"
+        },
+        {
+          "title": "GM Defense size (INDmoney)",
+          "url": "https://www.indmoney.com/blog/us-stocks/general-motors-defence-push-gm-stock-valuation"
+        }
+      ],
+      "asOf": "2026-12-01"
+    },
+    "Siemens Healthineers": {
+      "ownership": {
+        "type": "Public",
+        "detail": "Frankfurt: SHL · Erlangen, Germany · about 67% owned by Siemens AG"
+      },
+      "fortune": {
+        "rank": "Not ranked",
+        "note": "German company, so not on the US Fortune 500"
+      },
+      "revenue": {
+        "value": "€23.6B",
+        "period": "FY2026 (Sept 2026), about $26.5B; up 4.0% on a comparable basis"
+      },
+      "profit": {
+        "value": "~€3.8B",
+        "note": "adjusted operating profit (EBIT), 16.2% margin; net income was €1.64B for the first three quarters"
+      },
+      "employees": {
+        "value": "~75,000",
+        "note": "worldwide, Sept 2026; about one in five work in Diagnostics"
+      },
+      "revenueMix": [
+        {
+          "label": "Imaging",
+          "pct": 53,
+          "detail": "€12.5B, up 6.1%. MRI, CT, X-ray and molecular imaging scanners plus service contracts. The most profitable segment, with margins above 20%."
+        },
+        {
+          "label": "Precision Therapy",
+          "pct": 30,
+          "detail": "€7.0B, up 6.1%. Varian cancer radiation therapy systems and Advanced Therapies (image-guided surgery and intervention equipment)."
+        },
+        {
+          "label": "Diagnostics",
+          "pct": 17,
+          "detail": "€4.0B, down 4.8%. Laboratory analyzers and reagents (Atellica) and point-of-care tests. Shrinking because of pricing reforms in China and the retirement of older platforms; margin around 5%."
+        }
+      ],
+      "mixNote": "Fiscal 2026 segment revenue; growth rates are on a comparable basis. Tarrytown, NY is the Diagnostics base, so this role is probably in the segment being separated. Worth confirming with the recruiter.",
+      "roadmap": {
+        "current": [
+          "Carving out Diagnostics as a separate company, to be renamed Olyrian Diagnostics, ahead of a sale or spin-off",
+          "Separating from Siemens AG, which plans to hand 30% of the shares to its own shareholders; the company will then be called Healthineers",
+          "Moving lab customers onto the newer Atellica analyzers",
+          "Strong equipment orders in Imaging and cancer therapy"
+        ],
+        "future": [
+          "Comparable revenue growth of 4% to 5% expected for fiscal 2027",
+          "Siemens AG shareholders vote on the spin-off in February 2027",
+          "Olyrian Diagnostics standing alone by mid-2028",
+          "Carve-out and leftover overhead costs expected in the near term"
+        ]
+      },
+      "layoffs": [
+        {
+          "date": "2025",
+          "detail": "Closure of the Fast Track Diagnostics unit",
+          "size": "About 90"
+        },
+        {
+          "date": "2023–2024",
+          "detail": "Several rounds at the Flanders, NJ diagnostics plant as instrument manufacturing moved to Ireland",
+          "size": "Not found"
+        }
+      ],
+      "layoffNote": "Cuts in recent years have been concentrated in Diagnostics, as part of a multi-year restructuring. I found no large layoffs in Imaging or Precision Therapy.",
+      "competitors": [
+        "GE HealthCare",
+        "Philips",
+        "Canon Medical",
+        "United Imaging",
+        "Roche Diagnostics",
+        "Abbott",
+        "Danaher (Beckman Coulter)",
+        "Elekta",
+        "Accuray",
+        "Fujifilm"
+      ],
+      "grade": {
+        "letter": "B+",
+        "why": [
+          "Steady growth, a 16% operating margin and a strong order book in Imaging and cancer therapy, which are 83% of revenue",
+          "Marked down for two ownership changes at once: the split from Siemens AG and the Diagnostics carve-out",
+          "If this role is in Diagnostics, I would rate it closer to B-: that unit is shrinking, has absorbed the layoffs and will have a new owner or stand alone by mid-2028"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "Low",
+          "text": "Sells medical equipment, not loans. Hospitals can finance or lease equipment, largely through Siemens Financial Services, which belongs to parent Siemens AG and is not a Healthineers business line.",
+          "rev": "Not disclosed",
+          "profit": "Not disclosed",
+          "basis": "My estimate is negligible; no financing revenue is reported in the Healthineers segments."
+        },
+        "defense": {
+          "level": "None found",
+          "text": "No weapons or military systems. It does sell scanners and lab equipment to military and veterans' hospitals, as any medical supplier does. Parent Siemens AG has separate government technology businesses.",
+          "rev": "0%",
+          "profit": "0%",
+          "basis": ""
+        }
+      },
+      "sources": [
+        {
+          "title": "Q4 and fiscal 2026 results",
+          "url": "https://www.siemens-healthineers.com/press/releases/2026q4"
+        },
+        {
+          "title": "Segment revenue and name change (MassDevice)",
+          "url": "https://www.massdevice.com/siemens-healthineers-to-drop-siemens-from-name-spin-off-diagnostics/"
+        },
+        {
+          "title": "Olyrian Diagnostics announcement",
+          "url": "https://www.globenewswire.com/news-release/2026/11/05/3396018/0/en/siemens-healthineers-to-rebrand-in-vitro-diagnostics-business-as-olyrian-diagnostics.html"
+        },
+        {
+          "title": "Diagnostics carve-out (Reuters via Euronext)",
+          "url": "https://live.euronext.com/en/financial-news/siemens-healthineers-begins-carve-out-diagnostics-unit-amid-china-weakness"
+        },
+        {
+          "title": "Siemens AG spin-off plan",
+          "url": "https://press.siemens.com/global/en/pressrelease/siemens-plans-deconsolidate-siemens-healthineers"
+        },
+        {
+          "title": "Spin-off timeline",
+          "url": "https://everyspinoff.com/spin-offs/siemens-healthineers-30-stake-siemens/"
+        },
+        {
+          "title": "Q3 fiscal 2026 results (Investing.com)",
+          "url": "https://www.investing.com/news/earnings/siemens-healthineers-lifts-fy-eps-outlook-on-tariff-refunds-4826767"
+        },
+        {
+          "title": "Fast Track Diagnostics closure (MD+DI)",
+          "url": "https://www.mddionline.com/ma/siemens-ag-explores-spinoff-of-71-stake-in-healthineers-as-medtech-firms-continue-to-shed-weight"
+        },
+        {
+          "title": "New Jersey plant layoffs (NJBIZ)",
+          "url": "https://njbiz.com/siemens-plans-another-round-of-layoffs-in-morris-county/"
+        }
+      ],
+      "asOf": "2026-12-01"
     }
   }
 }
