@@ -55,6 +55,11 @@ The dashboard's **Pull now** button reads the company's live job board directly 
 and shows anything the morning sweep hasn't recorded yet with a *live* badge. It doesn't write to
 the repo; the next sweep will record those roles permanently.
 
+**Pull all now** (the icon at the far right of the header) can be cancelled with **Stop pull** in its
+progress window: board requests in flight are aborted and nothing half-read is applied. Boards that
+GitHub pulls are sent after a 4-second grace, so a stop inside that window sends nothing; after that,
+Stop also tries to cancel the Actions run (the Sync token needs Actions read/write for that).
+
 ## Privacy mode
 
 The eye button in the header opens a small menu with three choices: **Show everything**, **Hide pay only**

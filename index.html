@@ -246,6 +246,9 @@
   #pullDlg .ph .sum { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
   #pullDlg .x { margin-left: auto; border: 0; background: none; font-size: 20px; line-height: 1; color: var(--muted); padding: 2px 6px; }
   #pullDlg .x:hover { color: var(--text); }
+  #pullDlg .stop { margin-left: auto; font-size: 12.5px; padding: 4px 12px; }
+  #pullDlg .stop[hidden] { display: none; }
+  #pullDlg .stop:not([hidden]) + .x { margin-left: 0; }
   #pullDlg .overall { margin: 12px 20px 6px; height: 8px; }
   #pullDlg li.gh .bar.ind > i { background: var(--faint); }
   #pullDlg ul { list-style: none; margin: 0; padding: 6px 20px 16px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
@@ -537,7 +540,7 @@
   </header>
 
   <dialog id="pullDlg" aria-labelledby="pullTitle">
-    <div class="ph"><h3 id="pullTitle">Pulling live</h3><span class="sum" id="pullSum"></span><button class="x" id="pullClose" aria-label="Close" title="Close (the pull keeps going)">×</button></div>
+    <div class="ph"><h3 id="pullTitle">Pulling live</h3><span class="sum" id="pullSum"></span><button class="stop danger" id="pullStop" title="Stop the pull" hidden>Stop pull</button><button class="x" id="pullClose" aria-label="Close" title="Close (the pull keeps going)">×</button></div>
     <div class="bar overall"><i id="pullOverall"></i></div>
     <ul id="pullList"></ul>
     <p class="hint" id="pullHint" hidden></p>
@@ -1084,15 +1087,24 @@
   }
 
   const _fetch = window.fetch.bind(window);
-  const fetchT = (u, o = {}) => _fetch(u, { signal: AbortSignal.timeout(20000), ...o });
+  // "Stop pull" aborts pullStopCtl, which cancels every board request still in flight; stopGen lets a
+  // pull that was mid-way notice it was stopped and discard its half-read result.
+  let pullStopCtl = null, stopGen = 0;
+  const fetchT = (u, o = {}) => {
+    const t = AbortSignal.timeout(20000);
+    return _fetch(u, { signal: pullStopCtl && AbortSignal.any ? AbortSignal.any([t, pullStopCtl.signal]) : t, ...o });
+  };
   // Returns { status: 'ok', n } | { status: 'skip' } | { status: 'err', msg } so Pull all can report per company.
   async function pullNow(c, btn, quiet = false, prog) {
     const fn = LIVE[c.ats];
     if (!fn) { if (!quiet) toast(`Live pull isn't supported for ${c.ats} boards yet.`); return { status: 'skip' }; }
     let result;
+    const gen = stopGen;
     btn.disabled = true; btn.textContent = 'Pulling…';
     try {
-      const matched = applyCriteria(await fn(c, prog), c);
+      const raw = await fn(c, prog);
+      if (gen !== stopGen) throw new DOMException('stopped', 'AbortError');   // stopped part-way: don't apply a partial read
+      const matched = applyCriteria(raw, c);
       const known = new Set(data.jobs.filter(j => j.company === c.name).map(j => j.key));
       const nowOpen = new Set(matched.map(j => j.key));
       liveExtra[c.name] = matched.filter(j => !known.has(j.key)).map(j => ({ ...j, live: true, first_seen: new Date().toISOString() }));
@@ -1106,6 +1118,7 @@
       result = { status: 'ok', n };
       if (!quiet) toast(n ? `${c.name}: ${n} new role${n > 1 ? 's' : ''} not in this morning's sweep` : `${c.name}: nothing new since the sweep`);
     } catch (e) {
+      if (gen !== stopGen) return { status: 'stopped' };   // finally still resets the button
       result = { status: 'err', msg: e.name === 'TimeoutError' ? 'timed out' : e.message };
       if (!quiet) toast(`${c.name}: live pull failed (${e.message}). The board may block browser access; the daily sweep still works.`);
     } finally {
@@ -1789,7 +1802,7 @@
   } catch (_) {}
   // ------------------------------------------------- Pull all + progress modal --
   // The modal can be closed at any time; the pull keeps going and the header button
-  // (showing "Pulling n/N…") reopens it.
+  // (showing "Pulling n/N…") reopens it. "Stop pull" in the modal cancels the run.
   let pullRun = null;
   const pullDlg = $('#pullDlg');
   const closePull = () => pullDlg.close();
@@ -1818,6 +1831,21 @@
     const r = await api(`contents/${path}`, { method: 'PUT', body: JSON.stringify(body) });
     if (!r.ok) throw new Error(r.status === 401 || r.status === 403 ? 'token rejected' : `GitHub ${r.status}`);
   }
+  // Best effort: cancel the GitHub Actions run a stopped pull already started. Needs a token with Actions
+  // write access; returns 'cancelled' | 'denied' | 'none'.
+  async function cancelServerPull(since) {
+    for (let i = 0; i < 4; i++) {           // the run can take a few seconds to appear after the commit
+      const r = await api('actions/workflows/pull.yml/runs?event=push&per_page=5', { cache: 'no-store' });
+      if (!r.ok) return 'denied';
+      const live = ((await r.json()).workflow_runs || []).filter(w => w.status !== 'completed' && new Date(w.created_at) >= since);
+      if (live.length) {
+        const res = await Promise.all(live.map(w => api(`actions/runs/${w.id}/cancel`, { method: 'POST' })));
+        return res.every(x => x.ok) ? 'cancelled' : 'denied';
+      }
+      await new Promise(res => setTimeout(res, 3000));
+    }
+    return 'none';
+  }
   async function readServerData() {
     const r = await api(`contents/${DATA_URL.replace(/^\.?\//, '')}?ref=main`, { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } });
     if (!r.ok) throw new Error(`GitHub ${r.status}`);
@@ -1838,12 +1866,21 @@
     const hint = $('#pullHint'); hint.hidden = true;
     let done = 0, newTotal = 0, failed = 0;
     const total = companies.length;
+    const stop = pullStopCtl = new AbortController();
+    const stopped = () => stop.signal.aborted;
+    const wait = ms => new Promise(res => {       // a sleep that ends early when the pull is stopped
+      const t = setTimeout(res, ms);
+      stop.signal.addEventListener('abort', () => { clearTimeout(t); res(); }, { once: true });
+    });
+    const markStopped = (li, text = 'Stopped') => { setRow(li, 'skip', text, 0); li.querySelector('.st').title = text; };
+    const stopBtn = $('#pullStop'); stopBtn.hidden = false; stopBtn.disabled = false; stopBtn.textContent = 'Stop pull';
     const sum = () => {
-      $('#pullSum').textContent = `${done} of ${total} boards` + (newTotal ? ` · ${newTotal} new` : '') + (failed ? ` · ${failed} failed` : '');
+      $('#pullSum').textContent = (stopped() ? 'Stopped · ' : '') + `${done} of ${total} boards` + (newTotal ? ` · ${newTotal} new` : '') + (failed ? ` · ${failed} failed` : '');
       $('#pullOverall').style.width = (done / total * 100) + '%';
-      if (done < total) pullLabel(`Pulling ${done}/${total}… (click to see progress)`, true); else pullLabel('Pull all now');
+      if (done < total && !stopped()) pullLabel(`Pulling ${done}/${total}… (click to see progress)`, true); else pullLabel('Pull all now');
     };
     const finish = (li, r) => {
+      if (r.status === 'stopped') { markStopped(li); sum(); return; }
       done++;
       if (r.status === 'ok') { newTotal += r.n; setRow(li, r.n ? 'ok hasnew' : 'ok', r.n ? `${r.n} new` : 'Nothing new', 100); }
       else { failed++; setRow(li, 'err', `Failed: ${r.msg || 'error'}`, 100); }
@@ -1859,6 +1896,13 @@
     // --- boards the browser can read: three at a time
     const scratch = document.createElement('button');   // pullNow writes "Pulling…" here instead of the header button
     const queue = [...browser];
+    stopBtn.onclick = () => {
+      if (stopped()) return;
+      stopGen++; stop.abort();
+      stopBtn.disabled = true; stopBtn.textContent = 'Stopping…';
+      for (const c of queue.splice(0)) markStopped(rows.get(c.name));   // boards that hadn't started
+      $('#pullTitle').textContent = 'Stopping…'; sum();
+    };
     const worker = async () => {
       for (let c; (c = queue.shift());) {
         const li = rows.get(c.name);
@@ -1877,8 +1921,11 @@
         hint.textContent = `${server.length} board${server.length > 1 ? 's' : ''} (Workday, Phenom, Oracle…) block browser access and are pulled by GitHub instead. Turn on Sync (top right) on this device to include them.`;
         return;
       }
-      const t0 = Date.now() - 5000;           // small allowance for clock differences
       const names = server.map(c => c.name);
+      // Short grace before anything is sent, so an accidental click can be stopped without starting a GitHub run.
+      await wait(4000);
+      if (stopped()) { for (const c of server) markStopped(rows.get(c.name), 'Stopped (not sent)'); return; }
+      const t0 = Date.now() - 5000;           // small allowance for clock differences
       try { await requestServerPull(names); }
       catch (err) { for (const c of server) finish(rows.get(c.name), { status: 'err', msg: err.message }); return; }
       for (const c of server) setRow(rows.get(c.name), 'gh run', 'Running on GitHub…', null);
@@ -1886,8 +1933,9 @@
       const pending = new Set(names);
       const known = new Map(server.map(c => [c.name, new Set(data.jobs.filter(j => j.company === c.name).map(j => j.key))]));
       const deadline = Date.now() + 10 * 60000;
-      while (pending.size && Date.now() < deadline) {
-        await new Promise(r => setTimeout(r, 12000));
+      while (pending.size && Date.now() < deadline && !stopped()) {
+        await wait(12000);
+        if (stopped()) break;
         let fresh; try { fresh = await readServerData(); } catch (_) { continue; }
         for (const name of [...pending]) {
           const sc = fresh.companies.find(x => x.name === name);
@@ -1903,15 +1951,29 @@
         }
         if (!pending.size) render();
       }
+      if (stopped() && pending.size) {         // already sent: try to cancel the run on GitHub too
+        let how = 'denied'; try { how = await cancelServerPull(new Date(t0)); } catch (_) {}
+        for (const name of pending) markStopped(rows.get(name), how === 'cancelled' ? 'Stopped' : 'Finishing on GitHub');
+        hint.hidden = false;
+        hint.textContent = how === 'cancelled' ? 'The GitHub run for the Workday, Phenom and Oracle boards was cancelled.'
+          : how === 'none' ? 'No GitHub run was found to cancel; it may have already finished.'
+          : "GitHub had already started its part and your Sync token isn't allowed to cancel Actions runs, so that run will finish in the background. To let Stop cancel it too, give the token Actions read/write access.";
+        sum(); return;
+      }
       for (const name of pending) { done++; setRow(rows.get(name), 'gh', 'Still running on GitHub', null); }
       if (pending.size) { sum(); hint.textContent = 'GitHub is taking longer than usual. Results will be on the dashboard after the run finishes — refresh in a few minutes.'; }
     };
 
     try {
       await Promise.all([worker(), worker(), worker(), viaGitHub()]);
+      if (stopped()) {
+        $('#pullTitle').textContent = 'Pull stopped'; sum();
+        if (!pullDlg.open) toast(`Pull stopped after ${done} of ${total} boards.`);
+        return;
+      }
       $('#pullTitle').textContent = 'Pull finished';
       if (!pullDlg.open) toast(`Pull finished: ${newTotal ? newTotal + ' new role' + (newTotal > 1 ? 's' : '') : 'nothing new'} across ${total} boards` + (failed ? `, ${failed} failed` : '') + '.');
-    } finally { pullRun = null; pullLabel('Pull all now'); btn.disabled = false; render(); }
+    } finally { pullRun = null; if (pullStopCtl === stop) pullStopCtl = null; stopBtn.hidden = true; pullLabel('Pull all now'); btn.disabled = false; render(); }
   });
 
   fetch(DATA_URL + '?t=' + Date.now()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
