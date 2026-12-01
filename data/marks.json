@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:15:39.584Z",
+  "updated_at": "2026-12-01T18:16:45.610Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3254,6 +3254,21 @@
         "note": "guess: one Levels.fyi submission, base pay only; private company (paper equity)",
         "at": "2026-11-28T00:09:32.000Z"
       }
+    },
+    "workday:generalmotors.wd5/Careers_GM:JR-202624816": {
+      "at": "2026-12-01T18:16:44.094Z",
+      "added": "2026-12-01T18:16:44.094000",
+      "pos": 15,
+      "title": "Staff Product Manager, AV Ecosystem",
+      "company": "General Motors",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Staff-Product-Manager--AV-Ecosystem_JR-202624816-1",
+      "location": "Sunnyvale, California, United States of America; Remote - United States; Seattle, Washington, United States of America",
+      "work": "remote",
+      "min": 134700,
+      "max": 245000,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   }
 }
