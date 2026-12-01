@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:37:26.290Z",
+  "updated_at": "2026-12-01T21:37:34.407Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2897,6 +2897,24 @@
       "status": "archived",
       "at": "2026-12-01T21:37:24.779Z",
       "title": "Product Manager II (Recurring Jobs + Service Plans)",
+      "company": "Housecall Pro"
+    },
+    "greenhouse:housecall:6196665004": {
+      "status": "archived",
+      "at": "2026-12-01T21:37:31.262Z",
+      "title": "Senior Staff Product Manager (AI Software Factory)",
+      "company": "Housecall Pro"
+    },
+    "greenhouse:housecall:6205082004": {
+      "status": "archived",
+      "at": "2026-12-01T21:37:32.181Z",
+      "title": "Product Manager (Applied AI)",
+      "company": "Housecall Pro"
+    },
+    "greenhouse:housecall:6206487004": {
+      "status": "archived",
+      "at": "2026-12-01T21:37:32.895Z",
+      "title": "Senior Product Manager II (Growth)",
       "company": "Housecall Pro"
     }
   },
