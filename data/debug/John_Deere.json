@@ -1,32 +1,163 @@
 {
- "robots": {
-  "code": 200,
-  "len": 358,
-  "head": "User-agent: *\nDisallow: /\nAllow: /$\nAllow: /careers\nAllow: /api/apply\nAllow: /api/pcsx\nAllow: /candidate/login\nAllow: /login\nAllow: /events/candidate\nAllow: /events/open\nAllow: /api/events\nAllow: /careerhub/explore/jobs\nAllow: /api/career_hub\nAllow: /static/gen\nAllow: /gen\n\nSitemap: https://careers.deere.com/careers/sitemap_index.xml?domain=johndeere.com\n\n"
- },
  "pcsx": {
-  "code": 404,
-  "len": 14995,
-  "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=6.0\">\n    <meta name=\"description\" content=\"\">\n    <meta name=\"author\" content=\"\">\n      <meta property=\"csp-nonce\" content=\"1c09e382d8c7d855b0079530e33b32f8\" />\n    <meta HTTP-EQUIV=\"CACHE-CONTROL\" CONTENT=\"NO-CACHE\">\n    <meta name=\"robots\" content=\"noindex\">\n    <meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n    <meta name=\"_csrf\" content=\"IjUwOGQ2MjA4OGY1ZDhiMGZkMWIxMTg4MWU3MzIxNzA2MDRjYzc0NTMi.HfDJfA.p0ETvYjTOsWx1n4qZTeoicbiqM8\">\n    <link rel=\"chrome-webstore-item\" href=\"https://chrome.google.com/webstore/detail/ljdhjggpgnkjlfpbkodmafnomalmomnc\">\n\n  <script nonce=1c09e382d8c7d855b0079530e33b32f8>\n    window._EF_REPORT_JS_ERROR = 0;\n  </script>\n\n<link rel=\"icon\" href=\"https://static.vscdn.net/images/careers/demo/johndeere-sandbox/1657227620::jdlogo2.png\" sizes=\"32x32\">\n<link rel=\"icon\" href=\"https://static.vscdn.net/images/cropped-eightfold_logo_icon-192x192.png\" sizes=\"192x192\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://static.vscdn.net/images/cropped-eightfold_logo_icon-180x180.png\">\n<meta"
- },
- "v2": {
-  "code": 404,
-  "len": 14999,
-  "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=6.0\">\n    <meta name=\"description\" content=\"\">\n    <meta name=\"author\" content=\"\">\n      <meta property=\"csp-nonce\" content=\"8c685d01dd5ee2f4b0d2666373f2a458\" />\n    <meta HTTP-EQUIV=\"CACHE-CONTROL\" CONTENT=\"NO-CACHE\">\n    <meta name=\"robots\" content=\"noindex\">\n    <meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n    <meta name=\"_csrf\" content=\"IjUwOGQ2MjA4OGY1ZDhiMGZkMWIxMTg4MWU3MzIxNzA2MDRjYzc0NTMi.HfDJfA.p0ETvYjTOsWx1n4qZTeoicbiqM8\">\n    <link rel=\"chrome-webstore-item\" href=\"https://chrome.google.com/webstore/detail/ljdhjggpgnkjlfpbkodmafnomalmomnc\">\n\n  <script nonce=8c685d01dd5ee2f4b0d2666373f2a458>\n    window._EF_REPORT_JS_ERROR = 0;\n  </script>\n\n<link rel=\"icon\" href=\"https://static.vscdn.net/images/careers/demo/johndeere-sandbox/1657227620::jdlogo2.png\" sizes=\"32x32\">\n<link rel=\"icon\" href=\"https://static.vscdn.net/images/cropped-eightfold_logo_icon-192x192.png\" sizes=\"192x192\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://static.vscdn.net/images/cropped-eightfold_logo_icon-180x180.png\">\n<meta"
- },
- "v2b": {
-  "code": 403,
-  "len": 39,
-  "head": "{\"message\": \"Not authorized for PCSX\"}\n",
+  "code": 200,
+  "len": 18090,
+  "head": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"positions\": [{\"id\": 137483438685, \"displayJobId\": \"124335\", \"name\": \"Senior Engineer, Product Development\", \"locations\": [\"Silvis,Illinois,United States\"], \"standardizedLocations\": [\"Silvis, IL, US\"], \"postedTs\": 1793214308, \"solrScore\": null, \"stars\": 0, \"department\": \"Product Engineering (CA)\", \"creationTs\": 1789401878, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"124335\", \"positionUrl\": \"/careers/job/137483438685\"}, {\"id\": 137484298780, \"displayJobId\": \"125819\", \"name\": \"SR PRODUCT ENGINEER, TESTING\", \"locations\": [\"GROVETOWN,Georgia,United States\"], \"standardizedLocations\": [\"Grovetown, GA, US\"], \"postedTs\": 1794853715, \"solrScore\": null, \"stars\": 0, \"department\": \"Product Engineering (CA)\", \"creationTs\": 1793723860, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"125819\", \"positionUrl\": \"/careers/job/137484298780\"}, {\"id\": 137484470090, \"displayJobId\": \"126140\", \"name\": \"Product Engineer\", \"locations\": [\"HORICON,Wisconsin,United States\"], \"standardizedLocations\": [\"Horicon, WI, US\"], \"postedTs\": 1795020688, \"solrScore\": null, \"stars\": 0",
   "keys": [
-   "message"
+   "status",
+   "error",
+   "data",
+   "metadata"
   ],
   "data_keys": [
-   "message"
+   "positions",
+   "filterDef",
+   "count",
+   "sortBy",
+   "appliedFilters",
+   "debug",
+   "savedSearchMetadata",
+   "resultsMetaData"
   ],
-  "count": null,
-  "n": 0,
-  "sample": []
+  "count": 118,
+  "n": 10,
+  "sample": [
+   {
+    "id": 137483438685,
+    "displayJobId": "124335",
+    "name": "Senior Engineer, Product Development",
+    "locations": [
+     "Silvis,Illinois,United States"
+    ],
+    "standardizedLocations": [
+     "Silvis, IL, US"
+    ],
+    "postedTs": 1793214308,
+    "solrScore": null,
+    "stars": 0,
+    "department": "Product Engineering (CA)",
+    "creationTs": 1789401878,
+    "isHot": 0,
+    "workLocationOption": "onsite",
+    "locationFlexibility": null,
+    "atsJobId": "124335",
+    "positionUrl": "/careers/job/137483438685"
+   },
+   {
+    "id": 137484298780,
+    "displayJobId": "125819",
+    "name": "SR PRODUCT ENGINEER, TESTING",
+    "locations": [
+     "GROVETOWN,Georgia,United States"
+    ],
+    "standardizedLocations": [
+     "Grovetown, GA, US"
+    ],
+    "postedTs": 1794853715,
+    "solrScore": null,
+    "stars": 0,
+    "department": "Product Engineering (CA)",
+    "creationTs": 1793723860,
+    "isHot": 0,
+    "workLocationOption": "onsite",
+    "locationFlexibility": null,
+    "atsJobId": "125819",
+    "positionUrl": "/careers/job/137484298780"
+   }
+  ]
+ },
+ "detail": {
+  "code": 200,
+  "keys": [
+   "id",
+   "displayJobId",
+   "name",
+   "locations",
+   "standardizedLocations",
+   "postedTs",
+   "stars",
+   "department",
+   "creationTs",
+   "jobDescription",
+   "location",
+   "isHot",
+   "workLocationOption",
+   "locationFlexibility",
+   "atsJobId",
+   "positionUrl",
+   "publicUrl",
+   "jdHighlight",
+   "positionExtraDetails",
+   "positionUserActions"
+  ],
+  "desc_head": "<p>There are over 7 billion people on this planet. And by 2050, there will be 2 billion more... many moving into urban centers at an unprecedented rate. Making sure there is enough food, fiber and infrastructure for our rapidly growing world is what we're all about at John Deere. And it's why we're investing in our people and our technology like never before! Here the world's brightest minds are tackling the world's biggest challenges. If you believe one person can make the world a better place, we'll put you to work. RIGHT NOW.</p><h5> </h5><p><em> John Deere is an equal opportunity employer,"
+ },
+ "pcsx2": {
+  "code": 200,
+  "len": 17713,
+  "head": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"positions\": [{\"id\": 137483438685, \"displayJobId\": \"124335\", \"name\": \"Senior Engineer, Product Development\", \"locations\": [\"Silvis,Illinois,United States\"], \"standardizedLocations\": [\"Silvis, IL, US\"], \"postedTs\": 1793214308, \"solrScore\": null, \"stars\": 0, \"department\": \"Product Engineering (CA)\", \"creationTs\": 1789401878, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"124335\", \"positionUrl\": \"/careers/job/137483438685\"}, {\"id\": 137484298780, \"displayJobId\": \"125819\", \"name\": \"SR PRODUCT ENGINEER, TESTING\", \"locations\": [\"GROVETOWN,Georgia,United States\"], \"standardizedLocations\": [\"Grovetown, GA, US\"], \"postedTs\": 1794853715, \"solrScore\": null, \"stars\": 0, \"department\": \"Product Engineering (CA)\", \"creationTs\": 1793723860, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"125819\", \"positionUrl\": \"/careers/job/137484298780\"}, {\"id\": 137484470090, \"displayJobId\": \"126140\", \"name\": \"Product Engineer\", \"locations\": [\"HORICON,Wisconsin,United States\"], \"standardizedLocations\": [\"Horicon, WI, US\"], \"postedTs\": 1795020688, \"solrScore\": null, \"stars\": 0",
+  "keys": [
+   "status",
+   "error",
+   "data",
+   "metadata"
+  ],
+  "data_keys": [
+   "positions",
+   "filterDef",
+   "count",
+   "sortBy",
+   "appliedFilters",
+   "debug",
+   "savedSearchMetadata",
+   "resultsMetaData"
+  ],
+  "count": 180,
+  "n": 10,
+  "sample": [
+   {
+    "id": 137483438685,
+    "displayJobId": "124335",
+    "name": "Senior Engineer, Product Development",
+    "locations": [
+     "Silvis,Illinois,United States"
+    ],
+    "standardizedLocations": [
+     "Silvis, IL, US"
+    ],
+    "postedTs": 1793214308,
+    "solrScore": null,
+    "stars": 0,
+    "department": "Product Engineering (CA)",
+    "creationTs": 1789401878,
+    "isHot": 0,
+    "workLocationOption": "onsite",
+    "locationFlexibility": null,
+    "atsJobId": "124335",
+    "positionUrl": "/careers/job/137483438685"
+   },
+   {
+    "id": 137484298780,
+    "displayJobId": "125819",
+    "name": "SR PRODUCT ENGINEER, TESTING",
+    "locations": [
+     "GROVETOWN,Georgia,United States"
+    ],
+    "standardizedLocations": [
+     "Grovetown, GA, US"
+    ],
+    "postedTs": 1794853715,
+    "solrScore": null,
+    "stars": 0,
+    "department": "Product Engineering (CA)",
+    "creationTs": 1793723860,
+    "isHot": 0,
+    "workLocationOption": "onsite",
+    "locationFlexibility": null,
+    "atsJobId": "125819",
+    "positionUrl": "/careers/job/137484298780"
+   }
+  ]
  },
  "domain_hints": []
 }
