@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:02:27+00:00",
+  "generated_at": "2026-12-01T21:03:04+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -643,14 +643,12 @@
     },
     {
       "name": "Blue River Technology",
-      "ats": "unknown",
+      "ats": "greenhouse",
       "board": "bluerivertechnology",
       "url": "https://www.bluerivertechnology.com/careers/open-positions/",
-      "fetched_at": "2026-12-01T21:02:27+00:00",
-      "status": "ok",
-      "error": null,
-      "total_jobs": 0,
-      "matched": 0
+      "fetched_at": "2026-12-01T21:03:04+00:00",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
     }
   ],
   "jobs": [
