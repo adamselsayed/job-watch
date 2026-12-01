@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:16:45.610Z",
+  "updated_at": "2026-12-01T18:17:14.922Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2850,6 +2850,12 @@
       "at": "2026-12-01T18:15:38.067Z",
       "title": "Associate Global Product Manager, Acute Dispensing",
       "company": "BD"
+    },
+    "talentbrew:www.careers.ford.com/en:104040579792": {
+      "status": "archived",
+      "at": "2026-12-01T18:17:13.414Z",
+      "title": "Site Product Verification Mgr.",
+      "company": "Ford"
     }
   },
   "groups": {
