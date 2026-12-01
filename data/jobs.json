@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:03:50+00:00",
+  "generated_at": "2026-12-01T21:04:24+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -643,14 +643,14 @@
     },
     {
       "name": "Blue River Technology",
-      "ats": "probe",
-      "board": "bluerivertechnology",
+      "ats": "greenhouse",
+      "board": "bluerivertech",
       "url": "https://www.bluerivertechnology.com/careers/open-positions/",
-      "fetched_at": "2026-12-01T21:03:50+00:00",
+      "fetched_at": "2026-12-01T21:04:24+00:00",
       "status": "ok",
       "error": null,
-      "total_jobs": 0,
-      "matched": 0
+      "total_jobs": 13,
+      "matched": 2
     }
   ],
   "jobs": [
@@ -5410,6 +5410,32 @@
       "closed_at": null
     },
     {
+      "job_id": "8335581",
+      "req_id": "B3B-36R",
+      "title": "Sr Product Manager, Large Ag Autonomy",
+      "location": "Remote-US",
+      "location_detail": "Santa Clara, California, United States",
+      "department": "Autonomy (PC01662)",
+      "published_at": "2026-10-29T20:34:35-04:00",
+      "updated_at": "2026-11-02T15:30:17-05:00",
+      "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
+      "salary": {
+        "min": 142000,
+        "max": 250000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Blue River Technology",
+      "key": "greenhouse:bluerivertech:8335581",
+      "first_seen": "2026-12-01T21:04:24+00:00",
+      "last_seen": "2026-12-01T21:04:24+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
       "job_id": "CISCISGLOBAL2026133EXTERNALENGLOBAL",
       "req_id": "2026133",
       "title": "Principal Hardware Systems Architect - ASIC (Silicon One) Ecosystem Integration & Product Strategy (Hybrid)",
@@ -7183,6 +7209,32 @@
       "key": "greenhouse:toast:8134382",
       "first_seen": "2026-11-05T21:07:36+00:00",
       "last_seen": "2026-12-01T03:30:30+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "8241510",
+      "req_id": "B3B-33R",
+      "title": "Sr Product Manager, Autonomous Construction",
+      "location": "Remote-US",
+      "location_detail": "Santa Clara, California, United States",
+      "department": "Autonomy (PC01662)",
+      "published_at": "2026-09-29T20:15:12-04:00",
+      "updated_at": "2026-10-16T23:09:26-04:00",
+      "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
+      "salary": {
+        "min": 142000,
+        "max": 250000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Blue River Technology",
+      "key": "greenhouse:bluerivertech:8241510",
+      "first_seen": "2026-12-01T21:04:24+00:00",
+      "last_seen": "2026-12-01T21:04:24+00:00",
       "status": "open",
       "closed_at": null
     },
