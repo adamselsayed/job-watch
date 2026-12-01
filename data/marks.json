@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:28:25.252Z",
+  "updated_at": "2026-12-01T18:29:44.000Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3274,7 +3274,7 @@
       }
     },
     "workday:generalmotors.wd5/Careers_GM:JR-202624816": {
-      "at": "2026-12-01T18:22:29.258Z",
+      "at": "2026-12-01T18:29:44.000Z",
       "added": "2026-12-01T18:16:44.094000",
       "pos": 6,
       "title": "Staff Product Manager, AV Ecosystem",
@@ -3284,13 +3284,19 @@
       "work": "remote",
       "min": 134700,
       "max": 245000,
-      "bonusPct": null,
-      "equity": null,
+      "bonusPct": 15,
+      "equity": 34000,
       "vestYears": 4,
-      "stage": "pursuing"
+      "stage": "pursuing",
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "Levels.fyi average at GM L8, US: about $27K bonus and $8.6K stock a year on $181K base (Bay Area autonomy offers can run far higher)",
+        "at": "2026-12-01T18:29:44.000Z"
+      }
     },
     "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31962EXTERNALENGLOBAL": {
-      "at": "2026-12-01T18:28:23.741Z",
+      "at": "2026-12-01T18:29:44.000Z",
       "added": "2026-12-01T18:28:23.741000",
       "pos": 16,
       "title": "PPM Professional (Product Portfolio Manager)",
@@ -3300,9 +3306,15 @@
       "work": "hybrid",
       "min": 177780,
       "max": 244453,
-      "bonusPct": null,
-      "equity": null,
-      "vestYears": 4
+      "bonusPct": 10,
+      "equity": 0,
+      "vestYears": 4,
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "guess: no Levels.fyi product data for Siemens Healthineers; German medtech firms rarely grant stock at this level",
+        "at": "2026-12-01T18:29:44.000Z"
+      }
     }
   }
 }
