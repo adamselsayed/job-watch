@@ -1321,32 +1321,9 @@ def fetch_avature(company):
     return rows
 
 
-def fetch_probe(company):
-    """TEMP: find the Greenhouse board token behind a custom careers page."""
-    out = {}
-    try:
-        req = urllib.request.Request("https://www.bluerivertechnology.com/job/?gh_jid=8418287", headers=_WD_HEADERS)
-        with _WD_OPENER.open(req, timeout=60) as r:
-            h = r.read().decode("utf-8", "replace")
-        out["for"] = sorted(set(re.findall(r'(?:for=|boards/|job_board/js\?for=|greenhouse\.io/)([A-Za-z0-9_\-]+)', h)))[:20]
-        out["gh_ctx"] = [h[max(0, m.start() - 150): m.end() + 150] for m in re.finditer(r"greenhouse", h)][:6]
-    except Exception as e:      # noqa: BLE001
-        out["page_err"] = str(e)
-    tries = {}
-    for t in ["blueriver", "bluerivertech", "blueriverjobs", "blueriverautomation", "bluerivertechnologyinc", "brt"] + out.get("for", []):
-        try:
-            d = json.loads(urllib.request.urlopen(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs", timeout=30).read())
-            tries[t] = len(d.get("jobs", []))
-        except Exception as e:      # noqa: BLE001
-            tries[t] = str(e)[:40]
-    out["tries"] = tries
-    debug_dump(company, out)
-    return []
-
-
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
