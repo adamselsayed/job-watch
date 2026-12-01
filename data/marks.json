@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:17:14.922Z",
+  "updated_at": "2026-12-01T18:17:46.158Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2855,6 +2855,12 @@
       "status": "archived",
       "at": "2026-12-01T18:17:13.414Z",
       "title": "Site Product Verification Mgr.",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:104040580096": {
+      "status": "archived",
+      "at": "2026-12-01T18:17:44.985Z",
+      "title": "Product Development Technologist",
       "company": "Ford"
     }
   },
