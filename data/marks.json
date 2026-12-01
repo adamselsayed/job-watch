@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:37:21.068Z",
+  "updated_at": "2026-12-01T21:37:22.783Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2886,6 +2886,12 @@
       "at": "2026-12-01T21:30:44.483Z",
       "title": "Product Consultant - Large Earthmoving Products",
       "company": "John Deere"
+    },
+    "greenhouse:housecall:6196648004": {
+      "status": "archived",
+      "at": "2026-12-01T21:37:21.270Z",
+      "title": "Director, Product Management (Platform)",
+      "company": "Housecall Pro"
     }
   },
   "groups": {
