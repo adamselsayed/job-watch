@@ -328,3 +328,8 @@
   ats: greenhouse
   board: bluerivertech
   url: https://www.bluerivertechnology.com/careers/open-positions/
+
+- name: John Deere
+  ats: unknown
+  board: deere
+  url: https://careers.deere.com/careers
