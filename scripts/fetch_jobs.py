@@ -1321,54 +1321,63 @@ def fetch_avature(company):
     return rows
 
 
-def fetch_probe(company):
-    """TEMP: Eightfold endpoints."""
-    host = "careers.deere.com"
-    out = {}
+def fetch_eightfold(company):
+    """Eightfold "PCSX" career sites (e.g. https://careers.deere.com/careers).
+    board = careers host; domain = the site's Eightfold domain (from robots.txt's sitemap line, e.g. johndeere.com).
+    Searches US postings for `keyword` (default "product"), 10 per page, then reads each matching posting's description."""
+    host, dom = company["board"].strip("/"), company.get("domain") or company["board"]
+    base = f"https://{host}/api/pcsx"
     def get(u):
-        try:
-            req = urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA, "Accept": "application/json, text/plain, */*", "Referer": f"https://{host}/careers"})
+        def go():
+            req = urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA, "Accept": "application/json", "Referer": f"https://{host}/careers"})
             with _WD_OPENER.open(req, timeout=60) as r:
-                return r.status, r.read().decode("utf-8", "replace")
-        except urllib.error.HTTPError as e:
-            return e.code, e.read().decode("utf-8", "replace")
-        except Exception as e:      # noqa: BLE001
-            return None, str(e)
-    for label, u in [
-        ("pcsx", f"https://{host}/api/pcsx/search?domain=johndeere.com&query=product&location=United%20States&start=0&sort_by=relevance"),
-        ("pcsx2", f"https://{host}/api/pcsx/search?domain=johndeere.com&query=product&start=0"),
-    ]:
-        code, txt = get(u)
-        info = {"code": code, "len": len(txt), "head": txt[:1200]}
+                return json.loads(r.read().decode("utf-8", "replace"))
+        return _retry(go)
+    q = urllib.parse.quote(company.get("keyword") or "product")
+    rows, seen, start, total = [], set(), 0, None
+    while start < 2000:
+        d = get(f"{base}/search?domain={dom}&query={q}&location=United%20States&start={start}&sort_by=timestamp")
+        data = d.get("data") or {}
+        pos = data.get("positions") or []
+        total = data.get("count") if total is None else total
+        for p in pos:
+            pid = str(p.get("id"))
+            if pid in seen:
+                continue
+            seen.add(pid)
+            locs = p.get("standardizedLocations") or p.get("locations") or []
+            wl = (p.get("workLocationOption") or "").lower()
+            rows.append({"job_id": pid, "req_id": p.get("displayJobId") or p.get("atsJobId"), "title": p.get("name") or "",
+                         "location": locs[0] if locs else "", "location_detail": "; ".join(locs[1:]),
+                         "department": p.get("department") or "",
+                         "published_at": datetime.fromtimestamp(p["postedTs"], timezone.utc).isoformat() if p.get("postedTs") else None,
+                         "updated_at": None, "url": f"https://{host}{p.get('positionUrl') or '/careers/job/' + pid}", "salary": None,
+                         "_meta_text": f"workplacetype: {wl}" + (" remote" if wl == "remote" else ""), "_content": ""})
+        if not pos:
+            break
+        start += len(pos)
+        if total and start >= total:
+            break
+    for r in rows:
+        if not title_matches(r["title"]):
+            continue
         try:
-            d = json.loads(txt)
-            info["keys"] = list(d.keys())[:20]
-            data = d.get("data") or d
-            info["data_keys"] = list(data.keys())[:20] if isinstance(data, dict) else None
-            pos = (data.get("positions") if isinstance(data, dict) else None) or []
-            info["count"] = data.get("count") if isinstance(data, dict) else None
-            info["n"] = len(pos)
-            info["sample"] = pos[:2]
-        except Exception:
-            pass
-        out[label] = info
-        if label == "pcsx" and info.get("sample"):
-            pid = info["sample"][0].get("id")
-            c2, t2 = get(f"https://{host}/api/pcsx/position_details?position_id={pid}&domain=johndeere.com&hl=en")
-            try:
-                dd = json.loads(t2); dd = dd.get("data") or dd
-                out["detail"] = {"code": c2, "keys": list(dd.keys())[:40], "desc_head": str(dd.get("jobDescription") or dd.get("job_description") or "")[:600]}
-            except Exception:
-                out["detail"] = {"code": c2, "head": t2[:400]}
-    code, h = get(f"https://{host}/careers")
-    out["domain_hints"] = sorted(set(re.findall(r'domain["\']?\s*[:=]\s*["\']([a-z0-9.\-]+)["\']', h)))[:10]
-    debug_dump(company, out)
-    return []
+            dd = get(f"{base}/position_details?position_id={r['job_id']}&domain={dom}&hl=en")
+            dd = dd.get("data") or dd
+            r["_content"] = strip_html(dd.get("jobDescription") or "")
+            r["salary"] = salary_from_text(r["_content"])
+            if dd.get("publicUrl"):
+                r["url"] = dd["publicUrl"]
+        except Exception as e:      # noqa: BLE001
+            log(f"[{company['name']}] detail fetch failed for {r['job_id']}: {e}")
+    debug_dump(company, {"total": total, "rows": len(rows),
+                         "kept": [{k: v for k, v in r.items() if k != "_content"} for r in rows if title_matches(r["title"])][:40]})
+    return rows
 
 
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
