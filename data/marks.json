@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:29:44.000Z",
+  "updated_at": "2026-12-01T21:30:45.993Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2868,6 +2868,24 @@
       "at": "2026-12-01T18:18:50.863Z",
       "title": "Staff Product Manager",
       "company": "Rivian"
+    },
+    "eightfold:careers.deere.com:137484553802": {
+      "status": "archived",
+      "at": "2026-12-01T21:30:44.483Z",
+      "title": "Product Consultant - Large Earthmoving Products",
+      "company": "John Deere"
+    },
+    "eightfold:careers.deere.com:137483654013": {
+      "status": "archived",
+      "at": "2026-12-01T21:30:44.483Z",
+      "title": "Product Consultant - Large Earthmoving Products (Excavators)",
+      "company": "John Deere"
+    },
+    "eightfold:careers.deere.com:137483652298": {
+      "status": "archived",
+      "at": "2026-12-01T21:30:44.483Z",
+      "title": "Product Consultant - Large Earthmoving Products",
+      "company": "John Deere"
     }
   },
   "groups": {
