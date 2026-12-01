@@ -1321,9 +1321,48 @@ def fetch_avature(company):
     return rows
 
 
+def fetch_probe(company):
+    """TEMP: Eightfold endpoints."""
+    host = "careers.deere.com"
+    out = {}
+    def get(u):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA, "Accept": "application/json, text/plain, */*", "Referer": f"https://{host}/careers"})
+            with _WD_OPENER.open(req, timeout=60) as r:
+                return r.status, r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            return e.code, e.read().decode("utf-8", "replace")
+        except Exception as e:      # noqa: BLE001
+            return None, str(e)
+    for label, u in [
+        ("robots", f"https://{host}/robots.txt"),
+        ("pcsx", f"https://{host}/api/pcsx/search?domain=deere.com&query=product&location=United%20States&start=0&sort_by=relevance"),
+        ("v2", f"https://{host}/api/apply/v2/jobs?domain=deere.com&start=0&num=10&query=product&location=United%20States&sort_by=relevance"),
+        ("v2b", f"https://{host}/api/apply/v2/jobs?domain=johndeere.com&start=0&num=10&query=product&sort_by=relevance"),
+    ]:
+        code, txt = get(u)
+        info = {"code": code, "len": len(txt), "head": txt[:2500] if label == "robots" else txt[:1200]}
+        try:
+            d = json.loads(txt)
+            info["keys"] = list(d.keys())[:20]
+            data = d.get("data") or d
+            info["data_keys"] = list(data.keys())[:20] if isinstance(data, dict) else None
+            pos = (data.get("positions") if isinstance(data, dict) else None) or d.get("positions") or []
+            info["count"] = (data.get("count") if isinstance(data, dict) else None) or d.get("count")
+            info["n"] = len(pos)
+            info["sample"] = pos[:2]
+        except Exception:
+            pass
+        out[label] = info
+    code, h = get(f"https://{host}/careers")
+    out["domain_hints"] = sorted(set(re.findall(r'domain["\']?\s*[:=]\s*["\']([a-z0-9.\-]+)["\']', h)))[:10]
+    debug_dump(company, out)
+    return []
+
+
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
