@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:37:22.783Z",
+  "updated_at": "2026-12-01T21:37:26.290Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2891,6 +2891,12 @@
       "status": "archived",
       "at": "2026-12-01T21:37:21.270Z",
       "title": "Director, Product Management (Platform)",
+      "company": "Housecall Pro"
+    },
+    "greenhouse:housecall:6190537004": {
+      "status": "archived",
+      "at": "2026-12-01T21:37:24.779Z",
+      "title": "Product Manager II (Recurring Jobs + Service Plans)",
       "company": "Housecall Pro"
     }
   },
