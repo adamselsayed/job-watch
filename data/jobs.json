@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:10:43+00:00",
+  "generated_at": "2026-12-01T21:11:23+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -654,10 +654,10 @@
     },
     {
       "name": "John Deere",
-      "ats": "unknown",
+      "ats": "probe",
       "board": "deere",
       "url": "https://careers.deere.com/careers",
-      "fetched_at": "2026-12-01T21:10:43+00:00",
+      "fetched_at": "2026-12-01T21:11:23+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,

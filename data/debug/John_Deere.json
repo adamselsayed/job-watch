@@ -1,0 +1,32 @@
+{
+ "robots": {
+  "code": 200,
+  "len": 358,
+  "head": "User-agent: *\nDisallow: /\nAllow: /$\nAllow: /careers\nAllow: /api/apply\nAllow: /api/pcsx\nAllow: /candidate/login\nAllow: /login\nAllow: /events/candidate\nAllow: /events/open\nAllow: /api/events\nAllow: /careerhub/explore/jobs\nAllow: /api/career_hub\nAllow: /static/gen\nAllow: /gen\n\nSitemap: https://careers.deere.com/careers/sitemap_index.xml?domain=johndeere.com\n\n"
+ },
+ "pcsx": {
+  "code": 404,
+  "len": 14995,
+  "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=6.0\">\n    <meta name=\"description\" content=\"\">\n    <meta name=\"author\" content=\"\">\n      <meta property=\"csp-nonce\" content=\"1c09e382d8c7d855b0079530e33b32f8\" />\n    <meta HTTP-EQUIV=\"CACHE-CONTROL\" CONTENT=\"NO-CACHE\">\n    <meta name=\"robots\" content=\"noindex\">\n    <meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n    <meta name=\"_csrf\" content=\"IjUwOGQ2MjA4OGY1ZDhiMGZkMWIxMTg4MWU3MzIxNzA2MDRjYzc0NTMi.HfDJfA.p0ETvYjTOsWx1n4qZTeoicbiqM8\">\n    <link rel=\"chrome-webstore-item\" href=\"https://chrome.google.com/webstore/detail/ljdhjggpgnkjlfpbkodmafnomalmomnc\">\n\n  <script nonce=1c09e382d8c7d855b0079530e33b32f8>\n    window._EF_REPORT_JS_ERROR = 0;\n  </script>\n\n<link rel=\"icon\" href=\"https://static.vscdn.net/images/careers/demo/johndeere-sandbox/1657227620::jdlogo2.png\" sizes=\"32x32\">\n<link rel=\"icon\" href=\"https://static.vscdn.net/images/cropped-eightfold_logo_icon-192x192.png\" sizes=\"192x192\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://static.vscdn.net/images/cropped-eightfold_logo_icon-180x180.png\">\n<meta"
+ },
+ "v2": {
+  "code": 404,
+  "len": 14999,
+  "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=6.0\">\n    <meta name=\"description\" content=\"\">\n    <meta name=\"author\" content=\"\">\n      <meta property=\"csp-nonce\" content=\"8c685d01dd5ee2f4b0d2666373f2a458\" />\n    <meta HTTP-EQUIV=\"CACHE-CONTROL\" CONTENT=\"NO-CACHE\">\n    <meta name=\"robots\" content=\"noindex\">\n    <meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n    <meta name=\"_csrf\" content=\"IjUwOGQ2MjA4OGY1ZDhiMGZkMWIxMTg4MWU3MzIxNzA2MDRjYzc0NTMi.HfDJfA.p0ETvYjTOsWx1n4qZTeoicbiqM8\">\n    <link rel=\"chrome-webstore-item\" href=\"https://chrome.google.com/webstore/detail/ljdhjggpgnkjlfpbkodmafnomalmomnc\">\n\n  <script nonce=8c685d01dd5ee2f4b0d2666373f2a458>\n    window._EF_REPORT_JS_ERROR = 0;\n  </script>\n\n<link rel=\"icon\" href=\"https://static.vscdn.net/images/careers/demo/johndeere-sandbox/1657227620::jdlogo2.png\" sizes=\"32x32\">\n<link rel=\"icon\" href=\"https://static.vscdn.net/images/cropped-eightfold_logo_icon-192x192.png\" sizes=\"192x192\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://static.vscdn.net/images/cropped-eightfold_logo_icon-180x180.png\">\n<meta"
+ },
+ "v2b": {
+  "code": 403,
+  "len": 39,
+  "head": "{\"message\": \"Not authorized for PCSX\"}\n",
+  "keys": [
+   "message"
+  ],
+  "data_keys": [
+   "message"
+  ],
+  "count": null,
+  "n": 0,
+  "sample": []
+ },
+ "domain_hints": []
+}
