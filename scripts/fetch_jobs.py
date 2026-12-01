@@ -1335,25 +1335,31 @@ def fetch_probe(company):
         except Exception as e:      # noqa: BLE001
             return None, str(e)
     for label, u in [
-        ("robots", f"https://{host}/robots.txt"),
-        ("pcsx", f"https://{host}/api/pcsx/search?domain=deere.com&query=product&location=United%20States&start=0&sort_by=relevance"),
-        ("v2", f"https://{host}/api/apply/v2/jobs?domain=deere.com&start=0&num=10&query=product&location=United%20States&sort_by=relevance"),
-        ("v2b", f"https://{host}/api/apply/v2/jobs?domain=johndeere.com&start=0&num=10&query=product&sort_by=relevance"),
+        ("pcsx", f"https://{host}/api/pcsx/search?domain=johndeere.com&query=product&location=United%20States&start=0&sort_by=relevance"),
+        ("pcsx2", f"https://{host}/api/pcsx/search?domain=johndeere.com&query=product&start=0"),
     ]:
         code, txt = get(u)
-        info = {"code": code, "len": len(txt), "head": txt[:2500] if label == "robots" else txt[:1200]}
+        info = {"code": code, "len": len(txt), "head": txt[:1200]}
         try:
             d = json.loads(txt)
             info["keys"] = list(d.keys())[:20]
             data = d.get("data") or d
             info["data_keys"] = list(data.keys())[:20] if isinstance(data, dict) else None
-            pos = (data.get("positions") if isinstance(data, dict) else None) or d.get("positions") or []
-            info["count"] = (data.get("count") if isinstance(data, dict) else None) or d.get("count")
+            pos = (data.get("positions") if isinstance(data, dict) else None) or []
+            info["count"] = data.get("count") if isinstance(data, dict) else None
             info["n"] = len(pos)
             info["sample"] = pos[:2]
         except Exception:
             pass
         out[label] = info
+        if label == "pcsx" and info.get("sample"):
+            pid = info["sample"][0].get("id")
+            c2, t2 = get(f"https://{host}/api/pcsx/position_details?position_id={pid}&domain=johndeere.com&hl=en")
+            try:
+                dd = json.loads(t2); dd = dd.get("data") or dd
+                out["detail"] = {"code": c2, "keys": list(dd.keys())[:40], "desc_head": str(dd.get("jobDescription") or dd.get("job_description") or "")[:600]}
+            except Exception:
+                out["detail"] = {"code": c2, "head": t2[:400]}
     code, h = get(f"https://{host}/careers")
     out["domain_hints"] = sorted(set(re.findall(r'domain["\']?\s*[:=]\s*["\']([a-z0-9.\-]+)["\']', h)))[:10]
     debug_dump(company, out)
