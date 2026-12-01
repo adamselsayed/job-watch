@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:57:01+00:00",
+  "generated_at": "2026-12-01T21:02:27+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -640,6 +640,17 @@
       "error": null,
       "total_jobs": 32,
       "matched": 3
+    },
+    {
+      "name": "Blue River Technology",
+      "ats": "unknown",
+      "board": "bluerivertechnology",
+      "url": "https://www.bluerivertechnology.com/careers/open-positions/",
+      "fetched_at": "2026-12-01T21:02:27+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     }
   ],
   "jobs": [
