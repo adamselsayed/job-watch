@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:22:30.760Z",
+  "updated_at": "2026-12-01T18:28:25.252Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3288,6 +3288,21 @@
       "equity": null,
       "vestYears": 4,
       "stage": "pursuing"
+    },
+    "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31962EXTERNALENGLOBAL": {
+      "at": "2026-12-01T18:28:23.741Z",
+      "added": "2026-12-01T18:28:23.741000",
+      "pos": 16,
+      "title": "PPM Professional (Product Portfolio Manager)",
+      "company": "Siemens Healthineers",
+      "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSR31962EXTERNALENGLOBAL/PPM-Professional-Product-Portfolio-Manager",
+      "location": "Tarrytown, New York, United States of America",
+      "work": "hybrid",
+      "min": 177780,
+      "max": 244453,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   }
 }
