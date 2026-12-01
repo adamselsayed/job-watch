@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:30:45.993Z",
+  "updated_at": "2026-12-01T21:37:21.068Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3182,26 +3182,8 @@
       }
     },
     "greenhouse:housecall:6196648004": {
-      "at": "2026-12-01T18:22:29.258Z",
-      "added": "2026-11-27T05:14:27.625000",
-      "pos": 9,
-      "title": "Director, Product Management (Platform)",
-      "company": "Housecall Pro",
-      "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6196648004",
-      "location": "United States",
-      "work": "remote",
-      "min": 175000,
-      "max": 210000,
-      "bonusPct": 10,
-      "equity": 240000,
-      "vestYears": 4,
-      "stage": "pursuing",
-      "est": {
-        "bonus": true,
-        "equity": true,
-        "note": "guess from one 2022 Levels.fyi Director submission ($170K base, $255K total); private company (paper equity)",
-        "at": "2026-11-28T00:09:32.000Z"
-      }
+      "removed": true,
+      "at": "2026-12-01T21:37:19.553Z"
     },
     "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030510": {
       "at": "2026-12-01T18:22:29.258Z",
