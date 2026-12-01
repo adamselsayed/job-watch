@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:12:02+00:00",
+  "generated_at": "2026-12-01T21:12:49+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -654,14 +654,15 @@
     },
     {
       "name": "John Deere",
-      "ats": "probe",
-      "board": "deere",
+      "ats": "eightfold",
+      "board": "careers.deere.com",
+      "domain": "johndeere.com",
       "url": "https://careers.deere.com/careers",
-      "fetched_at": "2026-12-01T21:12:02+00:00",
+      "fetched_at": "2026-12-01T21:12:49+00:00",
       "status": "ok",
       "error": null,
-      "total_jobs": 0,
-      "matched": 0
+      "total_jobs": 118,
+      "matched": 3
     }
   ],
   "jobs": [
@@ -3217,6 +3218,32 @@
       "key": "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026152655EXTERNALENUS",
       "first_seen": "2026-11-21T02:22:39+00:00",
       "last_seen": "2026-12-01T17:57:01+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "137484553802",
+      "req_id": "126296",
+      "title": "Product Consultant - Large Earthmoving Products",
+      "location": "Davenport, IA, US",
+      "location_detail": "",
+      "department": "Marketing and Sales (CA)",
+      "published_at": "2026-11-19T21:20:07+00:00",
+      "updated_at": null,
+      "url": "https://careers.deere.com/careers/job/137484553802",
+      "salary": {
+        "min": 77628,
+        "max": 116436,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "onsite",
+      "remote_confidence": "medium",
+      "company": "John Deere",
+      "key": "eightfold:careers.deere.com:137484553802",
+      "first_seen": "2026-12-01T21:12:49+00:00",
+      "last_seen": "2026-12-01T21:12:49+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7140,6 +7167,58 @@
       "key": "smartrecruiters:ServiceNow:744000153034225",
       "first_seen": "2026-10-30T05:47:56+00:00",
       "last_seen": "2026-12-01T03:30:30+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "137483654013",
+      "req_id": "124738",
+      "title": "Product Consultant - Large Earthmoving Products (Excavators)",
+      "location": "Moline, IL, US",
+      "location_detail": "",
+      "department": "Product and Process Mgmt (CA)",
+      "published_at": "2026-10-01T18:27:59+00:00",
+      "updated_at": null,
+      "url": "https://careers.deere.com/careers/job/137483654013",
+      "salary": {
+        "min": 93324,
+        "max": 139980,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "onsite",
+      "remote_confidence": "medium",
+      "company": "John Deere",
+      "key": "eightfold:careers.deere.com:137483654013",
+      "first_seen": "2026-12-01T21:12:49+00:00",
+      "last_seen": "2026-12-01T21:12:49+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "137483652298",
+      "req_id": "124737",
+      "title": "Product Consultant - Large Earthmoving Products",
+      "location": "Moline, IL, US",
+      "location_detail": "",
+      "department": "Product and Process Mgmt (CA)",
+      "published_at": "2026-10-01T18:25:20+00:00",
+      "updated_at": null,
+      "url": "https://careers.deere.com/careers/job/137483652298",
+      "salary": {
+        "min": 93324,
+        "max": 139980,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "onsite",
+      "remote_confidence": "medium",
+      "company": "John Deere",
+      "key": "eightfold:careers.deere.com:137483652298",
+      "first_seen": "2026-12-01T21:12:49+00:00",
+      "last_seen": "2026-12-01T21:12:49+00:00",
       "status": "open",
       "closed_at": null
     },
