@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:43:49.943Z",
+  "updated_at": "2026-12-02T23:44:00.529Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3258,26 +3258,8 @@
       "at": "2026-12-01T21:37:19.553Z"
     },
     "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030510": {
-      "at": "2026-12-01T18:22:29.258Z",
-      "added": "2026-11-27T05:37:25.178000",
-      "pos": 12,
-      "title": "Senior Product Manager, Digital Twin Automation and Robotics",
-      "company": "NVIDIA",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager--Digital-Twin-Automation-and-Robotics_JR2030510",
-      "location": "US, CA, Santa Clara, United States of America",
-      "work": "",
-      "min": 157500,
-      "max": 312000,
-      "bonusPct": 0,
-      "equity": 257000,
-      "vestYears": 4,
-      "stage": "pursuing",
-      "est": {
-        "bonus": true,
-        "equity": true,
-        "note": "Levels.fyi average at IC4 Senior PM, US: about $64K stock a year, almost no bonus (IC5 averages about $163K a year)",
-        "at": "2026-11-28T00:09:32.000Z"
-      }
+      "removed": true,
+      "at": "2026-12-02T23:43:59.028Z"
     },
     "greenhouse:chargepoint:8890370002": {
       "at": "2026-12-02T23:43:45.049Z",
