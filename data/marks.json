@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:39:30.081Z",
+  "updated_at": "2026-12-02T23:43:33.331Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3050,7 +3050,7 @@
       "stage": "interview"
     },
     "greenhouse:chargepoint:8807454002": {
-      "at": "2026-12-01T17:59:15.150Z",
+      "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-11-21T02:24:16.938000",
       "title": "Staff Product Manager, Fleet Software",
       "company": "ChargePoint",
@@ -3062,7 +3062,7 @@
       "bonusPct": 0,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 2,
+      "pos": 3,
       "est": {
         "bonus": false,
         "equity": true,
@@ -3072,7 +3072,7 @@
       "stage": "discussion"
     },
     "talentbrew:jobs.bd.com/en:103567025056": {
-      "at": "2026-12-01T17:59:20.512Z",
+      "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-11-21T02:24:27.338000",
       "title": "Associate Director, Lead Product Manager",
       "company": "BD",
@@ -3084,7 +3084,7 @@
       "bonusPct": 15,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 5,
+      "pos": 6,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3167,9 +3167,9 @@
       "stage": "interview"
     },
     "lever:field-ai:8a953c26-d093-4fa2-88ea-9a5e810b2ef3": {
-      "at": "2026-12-01T17:59:20.512Z",
+      "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-11-22T06:03:14.404000",
-      "pos": 4,
+      "pos": 5,
       "title": "Senior Product Manager, Core Platform (Customer Portal & Data Delivery)",
       "company": "FieldAI",
       "url": "https://jobs.lever.co/field-ai/8a953c26-d093-4fa2-88ea-9a5e810b2ef3",
@@ -3280,9 +3280,9 @@
       }
     },
     "greenhouse:chargepoint:8890370002": {
-      "at": "2026-12-01T17:59:20.512Z",
+      "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-11-27T05:45:03.955000",
-      "pos": 3,
+      "pos": 4,
       "title": "Staff Product Manager, Residential Charging & Home Energy Management",
       "company": "ChargePoint",
       "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8890370002",
@@ -3346,9 +3346,9 @@
       }
     },
     "workday:generalmotors.wd5/Careers_GM:JR-202624816": {
-      "at": "2026-12-02T23:39:28.580Z",
+      "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-12-01T18:16:44.094000",
-      "pos": 6,
+      "pos": 2,
       "title": "Staff Product Manager, AV Ecosystem",
       "company": "General Motors",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Staff-Product-Manager--AV-Ecosystem_JR-202624816-1",
@@ -3372,9 +3372,9 @@
       "at": "2026-12-02T22:11:44.195Z"
     },
     "greenhouse:bluerivertech:8241510": {
-      "at": "2026-12-02T03:52:00.495Z",
+      "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-12-02T03:52:00.495000",
-      "pos": 16,
+      "pos": 15,
       "title": "Sr Product Manager, Autonomous Construction",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
@@ -3387,9 +3387,9 @@
       "vestYears": 4
     },
     "greenhouse:bluerivertech:8335581": {
-      "at": "2026-12-02T03:52:01.415Z",
+      "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-12-02T03:52:01.415000",
-      "pos": 17,
+      "pos": 16,
       "title": "Sr Product Manager, Large Ag Autonomy",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
@@ -3402,9 +3402,9 @@
       "vestYears": 4
     },
     "talentbrew:jobs.bd.com/en:101619708224": {
-      "at": "2026-12-02T21:59:37.786Z",
+      "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-12-02T21:59:37.786000",
-      "pos": 18,
+      "pos": 17,
       "title": "Sr Global Product Manager",
       "company": "BD",
       "url": "https://jobs.bd.com/en/job/san-diego/sr-global-product-manager/159/101619708224",
