@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:00:58.371Z",
+  "updated_at": "2026-12-02T21:01:01.184Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2934,6 +2934,12 @@
       "at": "2026-12-02T21:00:56.855Z",
       "title": "Engr 2, Product Development",
       "company": "BD"
+    },
+    "talentbrew:www.careers.ford.com/en:104044456880": {
+      "status": "archived",
+      "at": "2026-12-02T21:00:59.668Z",
+      "title": "Product Development Test Technician",
+      "company": "Ford"
     }
   },
   "groups": {
