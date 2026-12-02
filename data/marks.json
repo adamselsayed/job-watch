@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:00:45.193Z",
+  "updated_at": "2026-12-02T21:00:58.371Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2927,6 +2927,12 @@
       "status": "archived",
       "at": "2026-12-02T21:00:43.939Z",
       "title": "Combination Product Service Operations Manager",
+      "company": "BD"
+    },
+    "talentbrew:jobs.bd.com/en:104063310000": {
+      "status": "archived",
+      "at": "2026-12-02T21:00:56.855Z",
+      "title": "Engr 2, Product Development",
       "company": "BD"
     }
   },
