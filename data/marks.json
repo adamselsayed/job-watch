@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:02:49.221Z",
+  "updated_at": "2026-12-02T21:59:39.312Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3414,6 +3414,21 @@
       "work": "remote",
       "min": 142000,
       "max": 250000,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
+    },
+    "talentbrew:jobs.bd.com/en:101619708224": {
+      "at": "2026-12-02T21:59:37.786Z",
+      "added": "2026-12-02T21:59:37.786000",
+      "pos": 18,
+      "title": "Sr Global Product Manager",
+      "company": "BD",
+      "url": "https://jobs.bd.com/en/job/san-diego/sr-global-product-manager/159/101619708224",
+      "location": "San Diego, California, United States of America",
+      "work": "",
+      "min": 146000,
+      "max": 233600,
       "bonusPct": null,
       "equity": null,
       "vestYears": 4
