@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:52:02.931Z",
+  "updated_at": "2026-12-02T21:00:18.614Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2916,6 +2916,12 @@
       "at": "2026-12-01T21:37:32.895Z",
       "title": "Senior Product Manager II (Growth)",
       "company": "Housecall Pro"
+    },
+    "greenhouse:doordashusa:8131068": {
+      "status": "archived",
+      "at": "2026-12-02T21:00:17.101Z",
+      "title": "Associate Manager, Foundational Products -  Strategy & Operations",
+      "company": "DoorDash"
     }
   },
   "groups": {
