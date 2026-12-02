@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:01:41.820Z",
+  "updated_at": "2026-12-02T21:02:49.221Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2951,6 +2951,12 @@
       "status": "archived",
       "at": "2026-12-02T21:01:40.305Z",
       "title": "Technical Product Manager - Senior CAD Integrations and OEM Partnerships",
+      "company": "Siemens"
+    },
+    "avature:jobs.siemens.com/en_US/externaljobs:529732": {
+      "status": "archived",
+      "at": "2026-12-02T21:02:47.705Z",
+      "title": "Product Manager, Platform Services",
       "company": "Siemens"
     }
   },
