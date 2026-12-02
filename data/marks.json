@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:43:46.550Z",
+  "updated_at": "2026-12-02T23:43:49.943Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3072,7 +3072,7 @@
       "stage": "discussion"
     },
     "talentbrew:jobs.bd.com/en:103567025056": {
-      "at": "2026-12-02T23:43:40.990Z",
+      "at": "2026-12-02T23:43:48.440Z",
       "added": "2026-11-21T02:24:27.338000",
       "title": "Associate Director, Lead Product Manager",
       "company": "BD",
@@ -3084,7 +3084,7 @@
       "bonusPct": 15,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 4,
+      "pos": 5,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3232,9 +3232,9 @@
       "stage": "pursuing"
     },
     "greenhouse:housecall:6270748004": {
-      "at": "2026-12-02T23:43:45.049Z",
+      "at": "2026-12-02T23:43:48.440Z",
       "added": "2026-11-27T05:07:32.650000",
-      "pos": 5,
+      "pos": 4,
       "title": "Senior Product Manager",
       "company": "Housecall Pro",
       "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6270748004",
