@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:43:39.432Z",
+  "updated_at": "2026-12-02T23:43:42.492Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3050,7 +3050,7 @@
       "stage": "interview"
     },
     "greenhouse:chargepoint:8807454002": {
-      "at": "2026-12-02T23:43:37.932Z",
+      "at": "2026-12-02T23:43:40.990Z",
       "added": "2026-11-21T02:24:16.938000",
       "title": "Staff Product Manager, Fleet Software",
       "company": "ChargePoint",
@@ -3062,7 +3062,7 @@
       "bonusPct": 0,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 4,
+      "pos": 5,
       "est": {
         "bonus": false,
         "equity": true,
@@ -3072,7 +3072,7 @@
       "stage": "discussion"
     },
     "talentbrew:jobs.bd.com/en:103567025056": {
-      "at": "2026-12-02T23:43:31.828Z",
+      "at": "2026-12-02T23:43:40.990Z",
       "added": "2026-11-21T02:24:27.338000",
       "title": "Associate Director, Lead Product Manager",
       "company": "BD",
@@ -3084,7 +3084,7 @@
       "bonusPct": 15,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 6,
+      "pos": 4,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3280,9 +3280,9 @@
       }
     },
     "greenhouse:chargepoint:8890370002": {
-      "at": "2026-12-02T23:43:37.932Z",
+      "at": "2026-12-02T23:43:40.990Z",
       "added": "2026-11-27T05:45:03.955000",
-      "pos": 5,
+      "pos": 6,
       "title": "Staff Product Manager, Residential Charging & Home Energy Management",
       "company": "ChargePoint",
       "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8890370002",
