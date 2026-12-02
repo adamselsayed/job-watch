@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:43:42.492Z",
+  "updated_at": "2026-12-02T23:43:46.550Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3050,7 +3050,7 @@
       "stage": "interview"
     },
     "greenhouse:chargepoint:8807454002": {
-      "at": "2026-12-02T23:43:40.990Z",
+      "at": "2026-12-02T23:43:45.049Z",
       "added": "2026-11-21T02:24:16.938000",
       "title": "Staff Product Manager, Fleet Software",
       "company": "ChargePoint",
@@ -3062,7 +3062,7 @@
       "bonusPct": 0,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 5,
+      "pos": 6,
       "est": {
         "bonus": false,
         "equity": true,
@@ -3145,9 +3145,9 @@
       "stage": "interview"
     },
     "smartrecruiters:Experian:744000152972234": {
-      "at": "2026-12-01T18:22:29.258Z",
+      "at": "2026-12-02T23:43:45.049Z",
       "added": "2026-11-22T05:47:55.857000",
-      "pos": 7,
+      "pos": 8,
       "title": "Director, Product Management (Remote)",
       "company": "Experian",
       "url": "https://jobs.experian.com/job/director-product-management-remote-in-united-states-jid-6279",
@@ -3232,9 +3232,9 @@
       "stage": "pursuing"
     },
     "greenhouse:housecall:6270748004": {
-      "at": "2026-12-01T18:22:29.258Z",
+      "at": "2026-12-02T23:43:45.049Z",
       "added": "2026-11-27T05:07:32.650000",
-      "pos": 8,
+      "pos": 5,
       "title": "Senior Product Manager",
       "company": "Housecall Pro",
       "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6270748004",
@@ -3280,9 +3280,9 @@
       }
     },
     "greenhouse:chargepoint:8890370002": {
-      "at": "2026-12-02T23:43:40.990Z",
+      "at": "2026-12-02T23:43:45.049Z",
       "added": "2026-11-27T05:45:03.955000",
-      "pos": 6,
+      "pos": 7,
       "title": "Staff Product Manager, Residential Charging & Home Energy Management",
       "company": "ChargePoint",
       "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8890370002",
