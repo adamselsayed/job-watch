@@ -901,6 +901,11 @@
 "first_seen": "2026-12-01",
 "posted": "2026-12-01"
 },
+"jibe:careers.rivian.com:39254": {
+"company": "Rivian",
+"first_seen": "2026-12-02",
+"posted": "2026-12-02"
+},
 "lever:field-ai:8a953c26-d093-4fa2-88ea-9a5e810b2ef3": {
 "company": "FieldAI",
 "first_seen": "2026-11-06",
@@ -1876,6 +1881,11 @@
 "first_seen": "2026-11-11",
 "posted": "2026-10-05"
 },
+"talentbrew:jobs.bd.com/en:101619708224": {
+"company": "BD",
+"first_seen": "2026-12-02",
+"posted": "2026-12-02"
+},
 "talentbrew:jobs.bd.com/en:101955694992": {
 "company": "BD",
 "first_seen": "2026-11-11",
@@ -2471,6 +2481,11 @@
 "first_seen": "2026-12-02",
 "posted": "2026-12-01"
 },
+"talentbrew:www.careers.ford.com/en:104097306336": {
+"company": "Ford",
+"first_seen": "2026-12-02",
+"posted": "2026-12-02"
+},
 "talentbrew:www.careers.ford.com/en:98847422048": {
 "company": "Ford",
 "first_seen": "2026-11-05",
@@ -2660,6 +2675,11 @@
 "company": "General Motors",
 "first_seen": "2026-11-16",
 "posted": "2026-11-16"
+},
+"workday:generalmotors.wd5/Careers_GM:JR-202624518": {
+"company": "General Motors",
+"first_seen": "2026-12-02",
+"posted": "2026-12-02"
 },
 "workday:generalmotors.wd5/Careers_GM:JR-202624816": {
 "company": "General Motors",
@@ -3152,5 +3172,5 @@
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-12-02T11:55:32+00:00"
+"updated_at": "2026-12-02T21:35:21+00:00"
 }
