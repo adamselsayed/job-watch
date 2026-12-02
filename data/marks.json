@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:37:34.407Z",
+  "updated_at": "2026-12-02T03:52:02.931Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3064,7 +3064,7 @@
       "bonusPct": 20,
       "equity": 100000,
       "vestYears": 4,
-      "pos": 15,
+      "pos": 14,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3149,7 +3149,7 @@
     "ashby:propel:8583576c-0768-414f-960d-b85408ff316a": {
       "at": "2026-12-01T18:22:29.258Z",
       "added": "2026-11-22T07:14:10.090000",
-      "pos": 14,
+      "pos": 13,
       "title": "Forward Deployed Product Manager",
       "company": "Propel",
       "url": "https://jobs.ashbyhq.com/propel/8583576c-0768-414f-960d-b85408ff316a",
@@ -3170,7 +3170,7 @@
     "workable:busright:1B13C5DAD8": {
       "at": "2026-12-01T18:22:29.258Z",
       "added": "2026-11-23T20:30:17.545000",
-      "pos": 10,
+      "pos": 9,
       "title": "Head of Product",
       "company": "BusRight",
       "url": "https://apply.workable.com/busright/j/1B13C5DAD8/",
@@ -3218,7 +3218,7 @@
     "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030510": {
       "at": "2026-12-01T18:22:29.258Z",
       "added": "2026-11-27T05:37:25.178000",
-      "pos": 13,
+      "pos": 12,
       "title": "Senior Product Manager, Digital Twin Automation and Robotics",
       "company": "NVIDIA",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager--Digital-Twin-Automation-and-Robotics_JR2030510",
@@ -3262,7 +3262,7 @@
     "greenhouse:onxmaps:4725528006": {
       "at": "2026-12-01T18:22:29.258Z",
       "added": "2026-11-27T06:25:12.572000",
-      "pos": 11,
+      "pos": 10,
       "title": "Head of Product, Angling",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4725528006",
@@ -3284,7 +3284,7 @@
     "greenhouse:onxmaps:4722280006": {
       "at": "2026-12-01T18:22:29.258Z",
       "added": "2026-11-27T06:27:09.380000",
-      "pos": 12,
+      "pos": 11,
       "title": "Product Launch Manager",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4722280006",
@@ -3328,7 +3328,7 @@
     "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31962EXTERNALENGLOBAL": {
       "at": "2026-12-01T18:29:44.000Z",
       "added": "2026-12-01T18:28:23.741000",
-      "pos": 16,
+      "pos": 15,
       "title": "PPM Professional (Product Portfolio Manager)",
       "company": "Siemens Healthineers",
       "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSR31962EXTERNALENGLOBAL/PPM-Professional-Product-Portfolio-Manager",
@@ -3345,6 +3345,36 @@
         "note": "guess: no Levels.fyi product data for Siemens Healthineers; German medtech firms rarely grant stock at this level",
         "at": "2026-12-01T18:29:44.000Z"
       }
+    },
+    "greenhouse:bluerivertech:8241510": {
+      "at": "2026-12-02T03:52:00.495Z",
+      "added": "2026-12-02T03:52:00.495000",
+      "pos": 16,
+      "title": "Sr Product Manager, Autonomous Construction",
+      "company": "Blue River Technology",
+      "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
+      "location": "Remote-US",
+      "work": "remote",
+      "min": 142000,
+      "max": 250000,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
+    },
+    "greenhouse:bluerivertech:8335581": {
+      "at": "2026-12-02T03:52:01.415Z",
+      "added": "2026-12-02T03:52:01.415000",
+      "pos": 17,
+      "title": "Sr Product Manager, Large Ag Autonomy",
+      "company": "Blue River Technology",
+      "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
+      "location": "Remote-US",
+      "work": "remote",
+      "min": 142000,
+      "max": 250000,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   }
 }
