@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:01:29.500Z",
+  "updated_at": "2026-12-02T21:01:41.820Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2946,6 +2946,12 @@
       "at": "2026-12-02T21:01:27.985Z",
       "title": "Product Manager, Inbound",
       "company": "Ford"
+    },
+    "avature:jobs.siemens.com/en_US/externaljobs:530432": {
+      "status": "archived",
+      "at": "2026-12-02T21:01:40.305Z",
+      "title": "Technical Product Manager - Senior CAD Integrations and OEM Partnerships",
+      "company": "Siemens"
     }
   },
   "groups": {
