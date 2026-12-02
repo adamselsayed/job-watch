@@ -161,6 +161,11 @@
 "first_seen": "2026-11-02",
 "posted": "2026-06-10"
 },
+"greenhouse:doordashusa:8131068": {
+"company": "DoorDash",
+"first_seen": "2026-12-02",
+"posted": "2026-08-14"
+},
 "greenhouse:doordashusa:8160170": {
 "company": "DoorDash",
 "first_seen": "2026-11-02",
@@ -1931,6 +1936,16 @@
 "first_seen": "2026-12-01",
 "posted": "2026-12-01"
 },
+"talentbrew:jobs.bd.com/en:104043551056": {
+"company": "BD",
+"first_seen": "2026-12-02",
+"posted": "2026-12-01"
+},
+"talentbrew:jobs.bd.com/en:104063310000": {
+"company": "BD",
+"first_seen": "2026-12-02",
+"posted": "2026-12-01"
+},
 "talentbrew:jobs.bd.com/en:97521822000": {
 "company": "BD",
 "first_seen": "2026-11-11",
@@ -2241,6 +2256,11 @@
 "first_seen": "2026-11-05",
 "posted": "2026-09-21"
 },
+"talentbrew:www.careers.ford.com/en:101004770528": {
+"company": "Ford",
+"first_seen": "2026-12-02",
+"posted": "2026-12-01"
+},
 "talentbrew:www.careers.ford.com/en:101290417456": {
 "company": "Ford",
 "first_seen": "2026-11-05",
@@ -2444,6 +2464,11 @@
 "talentbrew:www.careers.ford.com/en:104040580096": {
 "company": "Ford",
 "first_seen": "2026-12-01",
+"posted": "2026-12-01"
+},
+"talentbrew:www.careers.ford.com/en:104044456880": {
+"company": "Ford",
+"first_seen": "2026-12-02",
 "posted": "2026-12-01"
 },
 "talentbrew:www.careers.ford.com/en:98847422048": {
@@ -3127,5 +3152,5 @@
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-12-01T21:12:54+00:00"
+"updated_at": "2026-12-02T11:55:32+00:00"
 }
