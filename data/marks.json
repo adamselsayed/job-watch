@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:56:19.626Z",
+  "updated_at": "2026-12-03T07:56:46.760Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3401,19 +3401,8 @@
       "vestYears": 4
     },
     "phenom:www.jobs-ups.com/us/en:UPBUPSGLOBALR26044376EXTERNALENUS": {
-      "at": "2026-12-03T07:56:18.540Z",
-      "added": "2026-12-03T07:56:18.540000",
-      "pos": 17,
-      "title": "AI Product Director, UPS Digital – Cognitive Logistics Solutions",
-      "company": "UPS",
-      "url": "https://www.jobs-ups.com/us/en/job/UPBUPSGLOBALR26044376EXTERNALENUS/AI-Product-Director-UPS-Digital-Cognitive-Logistics-Solutions",
-      "location": "ALPHARETTA, Georgia, United States of America",
-      "work": "",
-      "min": null,
-      "max": null,
-      "bonusPct": null,
-      "equity": null,
-      "vestYears": 4
+      "removed": true,
+      "at": "2026-12-03T07:56:45.253Z"
     }
   }
 }
