@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:59:01.972Z",
+  "updated_at": "2026-12-03T20:02:30.577Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3074,7 +3074,7 @@
       "bonusPct": 0,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 6,
+      "pos": 5,
       "est": {
         "bonus": false,
         "equity": true,
@@ -3096,7 +3096,7 @@
       "bonusPct": 15,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 5,
+      "pos": 4,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3118,7 +3118,7 @@
       "bonusPct": 20,
       "equity": 100000,
       "vestYears": 4,
-      "pos": 15,
+      "pos": 14,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3141,7 +3141,7 @@
     "smartrecruiters:Experian:744000152972234": {
       "at": "2026-12-02T23:43:45.049Z",
       "added": "2026-11-22T05:47:55.857000",
-      "pos": 8,
+      "pos": 7,
       "title": "Director, Product Management (Remote)",
       "company": "Experian",
       "url": "https://jobs.experian.com/job/director-product-management-remote-in-united-states-jid-6279",
@@ -3163,7 +3163,7 @@
     "lever:field-ai:8a953c26-d093-4fa2-88ea-9a5e810b2ef3": {
       "at": "2026-12-02T23:43:37.932Z",
       "added": "2026-11-22T06:03:14.404000",
-      "pos": 3,
+      "pos": 2,
       "title": "Senior Product Manager, Core Platform (Customer Portal & Data Delivery)",
       "company": "FieldAI",
       "url": "https://jobs.lever.co/field-ai/8a953c26-d093-4fa2-88ea-9a5e810b2ef3",
@@ -3185,7 +3185,7 @@
     "ashby:propel:8583576c-0768-414f-960d-b85408ff316a": {
       "at": "2026-12-03T01:48:36.886Z",
       "added": "2026-11-22T07:14:10.090000",
-      "pos": 14,
+      "pos": 13,
       "title": "Forward Deployed Product Manager",
       "company": "Propel",
       "url": "https://jobs.ashbyhq.com/propel/8583576c-0768-414f-960d-b85408ff316a",
@@ -3206,7 +3206,7 @@
     "workable:busright:1B13C5DAD8": {
       "at": "2026-12-01T18:22:29.258Z",
       "added": "2026-11-23T20:30:17.545000",
-      "pos": 9,
+      "pos": 8,
       "title": "Head of Product",
       "company": "BusRight",
       "url": "https://apply.workable.com/busright/j/1B13C5DAD8/",
@@ -3228,7 +3228,7 @@
     "greenhouse:housecall:6270748004": {
       "at": "2026-12-03T01:49:02.620Z",
       "added": "2026-11-27T05:07:32.650000",
-      "pos": 4,
+      "pos": 3,
       "title": "Senior Product Manager",
       "company": "Housecall Pro",
       "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6270748004",
@@ -3258,7 +3258,7 @@
     "greenhouse:chargepoint:8890370002": {
       "at": "2026-12-02T23:43:45.049Z",
       "added": "2026-11-27T05:45:03.955000",
-      "pos": 7,
+      "pos": 6,
       "title": "Staff Product Manager, Residential Charging & Home Energy Management",
       "company": "ChargePoint",
       "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8890370002",
@@ -3280,7 +3280,7 @@
     "greenhouse:onxmaps:4725528006": {
       "at": "2026-12-01T18:22:29.258Z",
       "added": "2026-11-27T06:25:12.572000",
-      "pos": 10,
+      "pos": 9,
       "title": "Head of Product, Angling",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4725528006",
@@ -3302,7 +3302,7 @@
     "greenhouse:onxmaps:4722280006": {
       "at": "2026-12-01T18:22:29.258Z",
       "added": "2026-11-27T06:27:09.380000",
-      "pos": 11,
+      "pos": 10,
       "title": "Product Launch Manager",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4722280006",
@@ -3324,7 +3324,7 @@
     "workday:generalmotors.wd5/Careers_GM:JR-202624816": {
       "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-12-01T18:16:44.094000",
-      "pos": 2,
+      "pos": 1,
       "title": "Staff Product Manager, AV Ecosystem",
       "company": "General Motors",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Staff-Product-Manager--AV-Ecosystem_JR-202624816-1",
@@ -3350,7 +3350,7 @@
     "greenhouse:bluerivertech:8241510": {
       "at": "2026-12-03T01:48:33.661Z",
       "added": "2026-12-02T03:52:00.495000",
-      "pos": 12,
+      "pos": 11,
       "title": "Sr Product Manager, Autonomous Construction",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
@@ -3366,7 +3366,7 @@
     "greenhouse:bluerivertech:8335581": {
       "at": "2026-12-03T01:48:36.886Z",
       "added": "2026-12-02T03:52:01.415000",
-      "pos": 13,
+      "pos": 12,
       "title": "Sr Product Manager, Large Ag Autonomy",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
@@ -3382,7 +3382,7 @@
     "talentbrew:jobs.bd.com/en:101619708224": {
       "at": "2026-12-03T01:48:33.661Z",
       "added": "2026-12-02T21:59:37.786000",
-      "pos": 16,
+      "pos": 15,
       "title": "Sr Global Product Manager",
       "company": "BD",
       "url": "https://jobs.bd.com/en/job/san-diego/sr-global-product-manager/159/101619708224",
@@ -3397,6 +3397,21 @@
     "phenom:www.jobs-ups.com/us/en:UPBUPSGLOBALR26044376EXTERNALENUS": {
       "removed": true,
       "at": "2026-12-03T07:56:45.253Z"
+    },
+    "ashby:rivianvw.tech:05f82a54-7e35-436b-8438-afd55ad4f6f4": {
+      "at": "2026-12-03T20:02:29.063Z",
+      "added": "2026-12-03T20:02:29.063000",
+      "pos": 16,
+      "title": "Sr. Product Manager, Mapping",
+      "company": "Rivian & VW Group Technologies",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/05f82a54-7e35-436b-8438-afd55ad4f6f4",
+      "location": "Palo Alto, California",
+      "work": "hybrid",
+      "min": 132100,
+      "max": 181600,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   }
 }
