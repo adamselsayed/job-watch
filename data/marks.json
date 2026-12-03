@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T01:48:38.388Z",
+  "updated_at": "2026-12-03T01:48:57.163Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3232,7 +3232,7 @@
       "stage": "pursuing"
     },
     "greenhouse:housecall:6270748004": {
-      "at": "2026-12-02T23:43:48.440Z",
+      "at": "2026-12-03T01:48:55.662Z",
       "added": "2026-11-27T05:07:32.650000",
       "pos": 4,
       "title": "Senior Product Manager",
@@ -3242,12 +3242,12 @@
       "work": "remote",
       "min": 156000,
       "max": 198500,
-      "bonusPct": 0,
+      "bonusPct": 10,
       "equity": 60000,
       "vestYears": 4,
       "stage": "pursuing",
       "est": {
-        "bonus": true,
+        "bonus": false,
         "equity": true,
         "note": "guess: Levels.fyi PM and Senior PM submissions show base pay only; private company (paper equity)",
         "at": "2026-11-28T00:09:32.000Z"
