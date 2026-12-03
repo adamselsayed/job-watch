@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:02:30.577Z",
+  "updated_at": "2026-12-03T20:02:35.962Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2970,6 +2970,12 @@
       "at": "2026-12-03T19:59:00.460Z",
       "title": "Senior Product Manager, International Payments",
       "company": "Toast"
+    },
+    "ashby:cognition:09006ded-b59f-4967-aec4-62b54f0ee787": {
+      "status": "archived",
+      "at": "2026-12-03T20:02:34.450Z",
+      "title": "Integrated Campaign Manager, Product Launches",
+      "company": "Cognition"
     }
   },
   "groups": {
