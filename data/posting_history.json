@@ -956,6 +956,11 @@
 "first_seen": "2026-11-20",
 "posted": "2026-11-20"
 },
+"oracle:fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1:44609": {
+"company": "Hertz",
+"first_seen": "2026-12-03",
+"posted": "2026-12-03"
+},
 "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026143646EXTERNALENUS": {
 "company": "AutoNation",
 "first_seen": "2026-11-02",
@@ -2531,6 +2536,21 @@
 "first_seen": "2026-12-02",
 "posted": "2026-12-02"
 },
+"talentbrew:www.careers.ford.com/en:104134618832": {
+"company": "Ford",
+"first_seen": "2026-12-03",
+"posted": "2026-12-03"
+},
+"talentbrew:www.careers.ford.com/en:104145715360": {
+"company": "Ford",
+"first_seen": "2026-12-03",
+"posted": "2026-12-03"
+},
+"talentbrew:www.careers.ford.com/en:104145718944": {
+"company": "Ford",
+"first_seen": "2026-12-03",
+"posted": "2026-12-03"
+},
 "talentbrew:www.careers.ford.com/en:98847422048": {
 "company": "Ford",
 "first_seen": "2026-11-05",
@@ -2810,6 +2830,11 @@
 "company": "Hitachi",
 "first_seen": "2026-11-13",
 "posted": "2026-11-12"
+},
+"workday:hitachi.wd1/hitachi:R0152346": {
+"company": "Hitachi",
+"first_seen": "2026-12-03",
+"posted": "2026-12-03"
 },
 "workday:hitachi.wd1/hitachi:R0153200": {
 "company": "Hitachi",
@@ -3237,5 +3262,5 @@
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-12-03T19:11:15+00:00"
+"updated_at": "2026-12-03T23:05:07+00:00"
 }
