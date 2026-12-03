@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:58:05.954Z",
+  "updated_at": "2026-12-03T22:58:28.505Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3036,6 +3036,12 @@
       "at": "2026-12-03T22:58:04.441Z",
       "title": "Technical Product Manager - Senior - Charlotte, NC",
       "company": "Siemens"
+    },
+    "smartrecruiters:Experian:744000164907409": {
+      "status": "archived",
+      "at": "2026-12-03T22:58:26.993Z",
+      "title": "Product Manager, Healthcare Platforms & Integrations",
+      "company": "Experian"
     }
   },
   "groups": {
