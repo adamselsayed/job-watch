@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T01:48:57.163Z",
+  "updated_at": "2026-12-03T01:49:04.122Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3232,7 +3232,7 @@
       "stage": "pursuing"
     },
     "greenhouse:housecall:6270748004": {
-      "at": "2026-12-03T01:48:55.662Z",
+      "at": "2026-12-03T01:49:02.620Z",
       "added": "2026-11-27T05:07:32.650000",
       "pos": 4,
       "title": "Senior Product Manager",
@@ -3242,7 +3242,7 @@
       "work": "remote",
       "min": 156000,
       "max": 198500,
-      "bonusPct": 10,
+      "bonusPct": 20,
       "equity": 60000,
       "vestYears": 4,
       "stage": "pursuing",
