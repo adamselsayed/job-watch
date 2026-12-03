@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:10:57.522Z",
+  "updated_at": "2026-12-03T21:11:03.212Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3450,7 +3450,7 @@
       "vestYears": 4
     },
     "greenhouse:toast:8259263": {
-      "at": "2026-12-03T21:10:56.010Z",
+      "at": "2026-12-03T21:11:01.710Z",
       "added": "2026-12-03T21:10:56.010000",
       "pos": 17,
       "title": "Principal Product Manager,  Kitchen Commercial Lead",
@@ -3462,7 +3462,8 @@
       "max": 304000,
       "bonusPct": null,
       "equity": null,
-      "vestYears": 4
+      "vestYears": 4,
+      "stage": "discussion"
     }
   }
 }
