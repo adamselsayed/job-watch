@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:56:46.760Z",
+  "updated_at": "2026-12-03T18:47:05.842Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3123,26 +3123,8 @@
       "at": "2026-11-23T20:25:22.599Z"
     },
     "greenhouse:toast:8226770": {
-      "at": "2026-11-27T05:02:46.725Z",
-      "added": "2026-11-22T05:34:22.692000",
-      "pos": 1,
-      "title": "Product Lead, New Ventures",
-      "company": "Toast",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8226770",
-      "location": "Remote, USA",
-      "work": "remote",
-      "min": 190000,
-      "max": 304000,
-      "bonusPct": 15,
-      "equity": 207000,
-      "vestYears": 4,
-      "est": {
-        "bonus": false,
-        "equity": true,
-        "note": "Levels.fyi average stock at L5 (highest level listed), US",
-        "at": "2026-11-22T06:05:05.877Z"
-      },
-      "stage": "interview"
+      "removed": true,
+      "at": "2026-12-03T18:47:04.341Z"
     },
     "smartrecruiters:Experian:744000152972234": {
       "at": "2026-12-02T23:43:45.049Z",
