@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:20:21.897Z",
+  "updated_at": "2026-12-03T20:20:27.496Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2999,6 +2999,12 @@
       "status": "archived",
       "at": "2026-12-03T20:20:20.381Z",
       "title": "Global Non-Acute Dispensing Product Manager",
+      "company": "BD"
+    },
+    "talentbrew:jobs.bd.com/en:99855918272": {
+      "status": "archived",
+      "at": "2026-12-03T20:20:25.981Z",
+      "title": "Manager, Technical Product Integration",
       "company": "BD"
     }
   },
