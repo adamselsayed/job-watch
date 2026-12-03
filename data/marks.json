@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:20:27.496Z",
+  "updated_at": "2026-12-03T21:10:57.522Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3445,6 +3445,21 @@
       "work": "hybrid",
       "min": 132100,
       "max": 181600,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
+    },
+    "greenhouse:toast:8259263": {
+      "at": "2026-12-03T21:10:56.010Z",
+      "added": "2026-12-03T21:10:56.010000",
+      "pos": 17,
+      "title": "Principal Product Manager,  Kitchen Commercial Lead",
+      "company": "Toast",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8259263",
+      "location": "Remote, US",
+      "work": "remote",
+      "min": 190000,
+      "max": 304000,
       "bonusPct": null,
       "equity": null,
       "vestYears": 4
