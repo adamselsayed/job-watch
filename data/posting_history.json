@@ -16,6 +16,11 @@
 "first_seen": "2026-11-01",
 "posted": "2026-05-29"
 },
+"ashby:cognition:09006ded-b59f-4967-aec4-62b54f0ee787": {
+"company": "Cognition",
+"first_seen": "2026-12-03",
+"posted": "2026-12-03"
+},
 "ashby:cognition:60ac2393-2727-4c88-953b-013e7bb418f8": {
 "company": "Cognition",
 "first_seen": "2026-11-01",
@@ -40,6 +45,11 @@
 "company": "Propel",
 "first_seen": "2026-11-22",
 "posted": "2026-11-17"
+},
+"ashby:rivianvw.tech:05f82a54-7e35-436b-8438-afd55ad4f6f4": {
+"company": "Rivian & VW Group Technologies",
+"first_seen": "2026-12-03",
+"posted": "2026-12-02"
 },
 "ashby:rivianvw.tech:139da227-1906-48c0-81e1-19ddb5d2bad4": {
 "company": "Rivian & VW Group Technologies",
@@ -105,6 +115,11 @@
 "company": "John Deere",
 "first_seen": "2026-12-01",
 "posted": "2026-11-19"
+},
+"eightfold:careers.deere.com:137484829551": {
+"company": "John Deere",
+"first_seen": "2026-12-03",
+"posted": "2026-12-03"
 },
 "greenhouse:ayahealthcare:8055580": {
 "company": "Aya Healthcare",
@@ -451,6 +466,11 @@
 "first_seen": "2026-11-06",
 "posted": "2026-11-06"
 },
+"greenhouse:samsara:8404531": {
+"company": "Samsara",
+"first_seen": "2026-12-03",
+"posted": "2026-11-25"
+},
 "greenhouse:scoutmotors:5046782007": {
 "company": "Scout Motors",
 "first_seen": "2026-11-09",
@@ -585,6 +605,11 @@
 "company": "Toast",
 "first_seen": "2026-11-14",
 "posted": "2026-11-13"
+},
+"greenhouse:toast:8397045": {
+"company": "Toast",
+"first_seen": "2026-12-03",
+"posted": "2026-12-02"
 },
 "greenhouse:toast:8402925": {
 "company": "Toast",
@@ -1475,6 +1500,11 @@
 "company": "Experian",
 "first_seen": "2026-11-24",
 "posted": "2026-11-23"
+},
+"smartrecruiters:Experian:744000164907409": {
+"company": "Experian",
+"first_seen": "2026-12-03",
+"posted": "2026-12-02"
 },
 "smartrecruiters:ServiceNow:744000108296495": {
 "company": "ServiceNow",
@@ -2516,6 +2546,11 @@
 "first_seen": "2026-11-23",
 "posted": "2026-11-13"
 },
+"workable:lawnstarter:0B298EEA92": {
+"company": "LawnStarter",
+"first_seen": "2026-12-03",
+"posted": "2026-12-02"
+},
 "workable:lawnstarter:2C5975F13F": {
 "company": "LawnStarter",
 "first_seen": "2026-11-17",
@@ -3186,11 +3221,16 @@
 "first_seen": "2026-11-25",
 "posted": "2026-11-24"
 },
+"workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030667": {
+"company": "NVIDIA",
+"first_seen": "2026-12-03",
+"posted": "2026-12-02"
+},
 "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030763": {
 "company": "NVIDIA",
 "first_seen": "2026-11-30",
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-12-03T06:29:59+00:00"
+"updated_at": "2026-12-03T15:59:17+00:00"
 }
