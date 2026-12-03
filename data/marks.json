@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:18:33.648Z",
+  "updated_at": "2026-12-03T20:18:41.341Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2981,6 +2981,12 @@
       "status": "archived",
       "at": "2026-12-03T20:18:32.130Z",
       "title": "Tech I, Product Support/Repair – (1st Shift – 5:30am to 2:00pm)",
+      "company": "BD"
+    },
+    "talentbrew:jobs.bd.com/en:100419356960": {
+      "status": "archived",
+      "at": "2026-12-03T20:18:39.826Z",
+      "title": "Program Manager, Product Development",
       "company": "BD"
     }
   },
