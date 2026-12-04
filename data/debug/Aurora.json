@@ -1,5 +1,23 @@
 {
- "html_hits": [],
- "js_hits": [],
- "n_scripts": 2
+ "gh:aurora": "HTTP Error 404: Not Found",
+ "lever:aurora": "HTTP Error 404: Not Found",
+ "ashby:aurora": "HTTP Error 404: Not Found",
+ "gh:auroratech": "HTTP Error 404: Not Found",
+ "lever:auroratech": "HTTP Error 404: Not Found",
+ "ashby:auroratech": "HTTP Error 404: Not Found",
+ "gh:aurorainnovationinc": "HTTP Error 404: Not Found",
+ "lever:aurorainnovationinc": "HTTP Error 404: Not Found",
+ "ashby:aurorainnovationinc": "HTTP Error 404: Not Found",
+ "gh:aurorainnovation": "HTTP Error 404: Not Found",
+ "lever:aurorainnovation": "HTTP Error 404: Not Found",
+ "ashby:aurorainnovation": "HTTP Error 404: Not Found",
+ "gh:auroradriver": "HTTP Error 404: Not Found",
+ "lever:auroradriver": "HTTP Error 404: Not Found",
+ "ashby:auroradriver": "HTTP Error 404: Not Found",
+ "around_loading": "15-.003.707-2.75 2.73 2.75 2.732.002.707-.907.914Z\"/>\n</svg></span></button></div><p class=\"section-job-board__search-hint\"> To search for a phrase put it in quotes, for example: <br>&quot;Truck Operations Specialist&quot; </p><button class=\"filter-toggle section-job-board__filter-toggle\"><!----><div class=\"filter-toggle__button\"><span class=\"u-visually-hidden\">Filters</span><span class=\"svg icon svg--filter filter-toggle__icon\" style=\"width:20px;height:20px;\">\n  <svg\n    width=\"20\"\n    height=\"20\"\n    viewBox=\"0 0 20 20\"\n    fill=\"none\"\n    xmlns=\"http://www.w3.org/2000/svg\"\n  >\n    <path\n      fill-rule=\"evenodd\"\n      clip-rule=\"evenodd\"\n      d=\"M3 6H10V8H3V6Z\"\n      fill=\"white\"\n    />\n    <path\n      fill-rule=\"evenodd\"\n      clip-rule=\"evenodd\"\n      d=\"M13 6L17 6V8L13 8V6Z\"\n      fill=\"white\"\n    />\n    <path\n      fill-rule=\"evenodd\"\n      clip-rule=\"evenodd\"\n      d=\"M14 4L14 10L12 10L12 4L14 4Z\"\n      fill=\"white\"\n    />\n    <path\n      fill-rule=\"evenodd\"\n      clip-rule=\"evenodd\"\n      d=\"M17 12H10V14H17V12Z\"\n      fill=\"white\"\n    />\n    <path\n      fill-rule=\"evenodd\"\n      clip-rule=\"evenodd\"\n      d=\"M7 12L3 12L3 14H7L7 12Z\"\n      fill=\"white\"\n    />\n    <path\n      fill-rule=\"evenodd\"\n      clip-rule=\"evenodd\"\n      d=\"M8 10L8 16L6 16L6 10L8 10Z\"\n      fill=\"white\"\n    />\n  </svg>\n\n</span></div></button><p class=\"section-job-board__subheading\">Filter positions</p><!----><!----></div><div class=\"section-job-board__list\"><p class=\"section-job-board__message\"> Loading positions… </p></div></div></section><div class=\"section-carousel\" __typename=\"SectionCarousel\" internaltitle=\"Do the defining work of your career.\" id=\"do-the-defining-work-of-your-career\"><div class=\"section-carousel__grid\"><div class=\"section-carousel__header\"><p class=\"scramble-text section-carousel__eyebrow\"><!--[--><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><!--]--></p><div class=\"slide-reveal-text\"><!--[--><h2 class=\"section-carousel__title\">Do the defining work\nof your career.</h2><!--]--></div><div class=\"slide-reveal-text\"><!--[--><p class=\"section-carousel__copy\">We celebrate Aurorans’ unique skills and diverse perspectives, and foster an environment where we make industry",
+ "scripts": [
+  "/sw.js",
+  "/_nuxt/N-KULpOO.js"
+ ],
+ "inline_fetch": []
 }
