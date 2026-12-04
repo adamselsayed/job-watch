@@ -1376,26 +1376,28 @@ def fetch_eightfold(company):
 
 
 def fetch_probe(company):
-    """TEMP: find the job source behind a JS-rendered careers page."""
-    def get(u):
-        req = urllib.request.Request(u, headers=_WD_HEADERS)
-        with _WD_OPENER.open(req, timeout=60) as r:
-            return r.read().decode("utf-8", "replace")
-    h = get(company["url"])
-    out = {"html_hits": sorted(set(re.findall(r'(?:greenhouse|lever\.co|ashbyhq|workday|smartrecruiters|jobvite|rippling|workable|bamboohr)[^"\'\s<>]{0,80}', h)))[:20]}
-    srcs = [u if u.startswith("http") else "https://aurora.tech" + u for u in re.findall(r'<script[^>]+src="([^"]+)"', h)]
-    hits = []
-    for u in srcs[:40]:
+    """TEMP: try likely board tokens."""
+    out = {}
+    def tryj(u):
         try:
-            js = get(u)
-        except Exception:
-            continue
-        for m in re.finditer(r'(?:greenhouse|lever\.co|ashbyhq|myworkdayjobs|smartrecruiters|jobvite|rippling|workable|bamboohr)[^"\'`\s]{0,100}', js):
-            hits.append(u.split("/")[-1][:40] + ": " + js[max(0, m.start() - 100): m.end() + 60])
-            if len(hits) > 15:
-                break
-    out["js_hits"] = hits
-    out["n_scripts"] = len(srcs)
+            d = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA}), timeout=30).read())
+            return d
+        except Exception as e:      # noqa: BLE001
+            return str(e)[:50]
+    for t in ["aurora", "auroratech", "aurorainnovationinc", "aurorainnovation", "auroradriver"]:
+        d = tryj(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs")
+        out[f"gh:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
+        d = tryj(f"https://api.lever.co/v0/postings/{t}?mode=json")
+        out[f"lever:{t}"] = len(d) if isinstance(d, list) else d
+        d = tryj(f"https://api.ashbyhq.com/posting-api/job-board/{t}")
+        out[f"ashby:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
+    req = urllib.request.Request(company["url"], headers=_WD_HEADERS)
+    with _WD_OPENER.open(req, timeout=60) as r:
+        h = r.read().decode("utf-8", "replace")
+    i = h.find("Loading positions")
+    out["around_loading"] = h[max(0, i - 1500): i + 800] if i >= 0 else ""
+    out["scripts"] = re.findall(r'<script[^>]*src="([^"]+)"', h)
+    out["inline_fetch"] = [x[:300] for x in re.findall(r'fetch\([^)]{0,200}\)', h)][:8]
     debug_dump(company, out)
     return []
 
