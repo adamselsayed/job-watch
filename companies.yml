@@ -415,6 +415,6 @@
   exclude: support, acquisition, high school, security   # Garmin posts dozens of Product Support Specialist roles
 
 - name: Hipcamp
-  ats: unknown
+  ats: probe
   board: hipcamp
   url: https://www.hipcamp.com/en-US/about#careers
