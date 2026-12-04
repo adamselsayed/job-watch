@@ -1460,7 +1460,9 @@ def main(only=None):
 
     for c in companies:
         if c not in companies_to_fetch:
-            company_status.append(prev_companies.get(c["name"], {**c, "status": "never fetched"}))
+            # keep the last fetch result, but always take settings (industry, url, exclude...) from companies.yml
+            prev_c = prev_companies.get(c["name"])
+            company_status.append({**prev_c, **c} if prev_c else {**c, "status": "never fetched"})
             continue
         adapter = ADAPTERS.get(c["ats"])
         status = {**c, "fetched_at": ts}
