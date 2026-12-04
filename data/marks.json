@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:28:48.021Z",
+  "updated_at": "2026-12-04T22:30:06.857Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3511,6 +3511,21 @@
       "equity": null,
       "vestYears": 4,
       "stage": "discussion"
+    },
+    "avature:jobs.siemens.com/en_US/externaljobs:531273": {
+      "at": "2026-12-04T22:30:05.522Z",
+      "added": "2026-12-04T22:30:05.522000",
+      "pos": 18,
+      "title": "Senior Teamcenter Platform Product Manager (Remote Position, US Based)",
+      "company": "Siemens",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531273",
+      "location": "United States",
+      "work": "remote",
+      "min": null,
+      "max": null,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   }
 }
