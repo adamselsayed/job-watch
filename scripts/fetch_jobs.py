@@ -1375,9 +1375,34 @@ def fetch_eightfold(company):
     return rows
 
 
+def fetch_probe(company):
+    """TEMP: find the job source behind a JS-rendered careers page."""
+    def get(u):
+        req = urllib.request.Request(u, headers=_WD_HEADERS)
+        with _WD_OPENER.open(req, timeout=60) as r:
+            return r.read().decode("utf-8", "replace")
+    h = get(company["url"])
+    out = {"html_hits": sorted(set(re.findall(r'(?:greenhouse|lever\.co|ashbyhq|workday|smartrecruiters|jobvite|rippling|workable|bamboohr)[^"\'\s<>]{0,80}', h)))[:20]}
+    srcs = [u if u.startswith("http") else "https://aurora.tech" + u for u in re.findall(r'<script[^>]+src="([^"]+)"', h)]
+    hits = []
+    for u in srcs[:40]:
+        try:
+            js = get(u)
+        except Exception:
+            continue
+        for m in re.finditer(r'(?:greenhouse|lever\.co|ashbyhq|myworkdayjobs|smartrecruiters|jobvite|rippling|workable|bamboohr)[^"\'`\s]{0,100}', js):
+            hits.append(u.split("/")[-1][:40] + ": " + js[max(0, m.start() - 100): m.end() + 60])
+            if len(hits) > 15:
+                break
+    out["js_hits"] = hits
+    out["n_scripts"] = len(srcs)
+    debug_dump(company, out)
+    return []
+
+
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
