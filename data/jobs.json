@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:27:02+00:00",
+  "generated_at": "2026-12-04T06:27:52+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -761,17 +761,38 @@
     },
     {
       "name": "Hipcamp",
-      "ats": "probe",
-      "board": "hipcamp",
+      "ats": "rippling",
+      "board": "join-the-hipcamp-team",
       "url": "https://www.hipcamp.com/en-US/about#careers",
-      "fetched_at": "2026-12-04T06:27:02+00:00",
+      "fetched_at": "2026-12-04T06:27:52+00:00",
       "status": "ok",
       "error": null,
-      "total_jobs": 0,
-      "matched": 0
+      "total_jobs": 2,
+      "matched": 1
     }
   ],
   "jobs": [
+    {
+      "job_id": "0d1f6529-5804-46e6-85bc-e78e71484ba8",
+      "req_id": null,
+      "title": "Sr. Product Manager",
+      "location": "Remote (United States)",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://ats.rippling.com/join-the-hipcamp-team/jobs/0d1f6529-5804-46e6-85bc-e78e71484ba8",
+      "salary": null,
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Hipcamp",
+      "key": "rippling:join-the-hipcamp-team:0d1f6529-5804-46e6-85bc-e78e71484ba8",
+      "first_seen": "2026-12-04T06:27:52+00:00",
+      "last_seen": "2026-12-04T06:27:52+00:00",
+      "status": "open",
+      "closed_at": null
+    },
     {
       "job_id": "34004",
       "req_id": "34004",
