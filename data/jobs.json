@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:47:09+00:00",
+  "generated_at": "2026-12-04T06:48:07+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -811,11 +811,10 @@
     {
       "name": "Outdoorsy",
       "industry": "Outdoor & Recreation",
-      "ats": "probe",
+      "ats": "workable",
       "board": "outdoorsy",
-      "tokens": "outdoorsy, outdoorsyinc, outdoorsy-inc, roamly",
       "url": "https://www.outdoorsy.com/jobs",
-      "fetched_at": "2026-12-04T06:46:45+00:00",
+      "fetched_at": "2026-12-04T06:48:07+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
@@ -824,7 +823,7 @@
     {
       "name": "RVshare",
       "industry": "Outdoor & Recreation",
-      "ats": "unknown",
+      "ats": "manual",
       "board": "rvshare",
       "url": "https://rvshare.com/careers",
       "fetched_at": "2026-12-04T06:47:09+00:00",
