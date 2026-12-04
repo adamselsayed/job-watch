@@ -1376,29 +1376,28 @@ def fetch_eightfold(company):
 
 
 def fetch_probe(company):
-    """TEMP: try likely board tokens."""
-    out = {}
-    def tryj(u):
+    """TEMP: follow Nuxt chunks for the job-board API."""
+    def get(u):
+        req = urllib.request.Request(u, headers=_WD_HEADERS)
+        with _WD_OPENER.open(req, timeout=60) as r:
+            return r.read().decode("utf-8", "replace")
+    todo, done, hits = ["/_nuxt/N-KULpOO.js"], set(), []
+    while todo and len(done) < 80:
+        u = todo.pop(0)
+        if u in done:
+            continue
+        done.add(u)
         try:
-            d = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA}), timeout=30).read())
-            return d
-        except Exception as e:      # noqa: BLE001
-            return str(e)[:50]
-    for t in ["aurora", "auroratech", "aurorainnovationinc", "aurorainnovation", "auroradriver"]:
-        d = tryj(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs")
-        out[f"gh:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
-        d = tryj(f"https://api.lever.co/v0/postings/{t}?mode=json")
-        out[f"lever:{t}"] = len(d) if isinstance(d, list) else d
-        d = tryj(f"https://api.ashbyhq.com/posting-api/job-board/{t}")
-        out[f"ashby:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
-    req = urllib.request.Request(company["url"], headers=_WD_HEADERS)
-    with _WD_OPENER.open(req, timeout=60) as r:
-        h = r.read().decode("utf-8", "replace")
-    i = h.find("Loading positions")
-    out["around_loading"] = h[max(0, i - 1500): i + 800] if i >= 0 else ""
-    out["scripts"] = re.findall(r'<script[^>]*src="([^"]+)"', h)
-    out["inline_fetch"] = [x[:300] for x in re.findall(r'fetch\([^)]{0,200}\)', h)][:8]
-    debug_dump(company, out)
+            js = get("https://aurora.tech" + u)
+        except Exception:
+            continue
+        for m in re.findall(r'["\'`]\./([A-Za-z0-9_\-]+\.js)["\'`]', js):
+            todo.append("/_nuxt/" + m)
+        for m in re.finditer(r'(job-board|jobBoard|job_board|positions|greenhouse|lever|ashby|workday|/api/[A-Za-z0-9/_\-]+|https://[a-z0-9.\-]+\.(?:io|com|co|tech)/[^"\'`\s]{0,60})', js):
+            ctx = js[max(0, m.start() - 120): m.end() + 120]
+            if re.search(r"positions|job", ctx, re.I):
+                hits.append(u.split("/")[-1] + ": " + ctx)
+    debug_dump(company, {"chunks": len(done), "hits": hits[:60]})
     return []
 
 
