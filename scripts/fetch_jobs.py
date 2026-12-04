@@ -1438,28 +1438,9 @@ def fetch_breezy(company):
     return out
 
 
-def fetch_probe(company):
-    """TEMP: try likely board tokens for a company whose careers page blocks automated reads."""
-    out = {}
-    def tryj(u):
-        try:
-            return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA, "Accept": "application/json"}), timeout=30).read())
-        except Exception as e:      # noqa: BLE001
-            return str(e)[:40]
-    for t in company.get("tokens", company["board"]).split(","):
-        t = t.strip()
-        d = tryj(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs"); out[f"gh:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
-        d = tryj(f"https://api.lever.co/v0/postings/{t}?mode=json"); out[f"lever:{t}"] = len(d) if isinstance(d, list) else d
-        d = tryj(f"https://api.ashbyhq.com/posting-api/job-board/{t}"); out[f"ashby:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
-        d = tryj(f"https://{t}.breezy.hr/json"); out[f"breezy:{t}"] = len(d) if isinstance(d, list) else d
-        d = tryj(f"https://apply.workable.com/api/v1/widget/accounts/{t}"); out[f"workable:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
-    debug_dump(company, out)
-    return []
-
-
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "probe": fetch_probe, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --

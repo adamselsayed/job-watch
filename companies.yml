@@ -442,14 +442,13 @@
 
 - name: Outdoorsy
   industry: Outdoor & Recreation
-  ats: probe
+  ats: workable   # Workable account 'outdoorsy' (no openings when added; careers page blocks automated reads)
   board: outdoorsy
-  tokens: outdoorsy, outdoorsyinc, outdoorsy-inc, roamly
   url: https://www.outdoorsy.com/jobs
 
 - name: RVshare
   industry: Outdoor & Recreation
-  ats: unknown
+  ats: manual   # careers page lists jobs itself (none open when added) and errors for automated reads
   board: rvshare
   url: https://rvshare.com/careers
 
