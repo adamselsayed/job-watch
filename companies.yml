@@ -412,3 +412,4 @@
   ats: jibe
   board: careers.garmin.com
   url: https://careers.garmin.com/jobs
+  exclude: support, acquisition, high school, security   # Garmin posts dozens of Product Support Specialist roles

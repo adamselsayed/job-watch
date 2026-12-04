@@ -1154,9 +1154,14 @@ def fetch_jibe(company):
     for w in items:
         j = w.get("data") if isinstance(w, dict) and isinstance(w.get("data"), dict) else w
         title = j.get("title", "") or ""
-        loc = j.get("location_name") or j.get("full_location") or ", ".join(x for x in (j.get("city"), j.get("state"), j.get("country")) if x)
+        # Prefer the structured city/state/country (location_name can be a bare site name like "Olathe").
+        loc = ", ".join(x for x in (j.get("city"), j.get("state"), j.get("country")) if x) or j.get("full_location") or j.get("location_name")
         content = strip_html(j.get("description") or "")
         meta = " ".join(f"{k}: {v}" for k, v in j.items() if isinstance(v, str) and k.lower() in ("category", "employment_type", "remote", "workplace_type", "work_location_type", "location_type"))
+        for tg in ("tags6", "tags5", "tags4"):      # Jibe sites often carry On-site / Hybrid / Remote in a tags list
+            vals = [str(x) for x in (j.get(tg) or []) if re.search(r"on-?site|hybrid|remote", str(x), re.I)]
+            if vals:
+                meta += " workplacetype: " + " ".join(vals).lower() + (" remote" if any(re.search(r"remote", v, re.I) for v in vals) else "")
         posted = j.get("posted_date") or j.get("create_date") or j.get("update_date") or None
         out.append({
             "job_id": str(j.get("req_id") or j.get("id") or j.get("slug")),
@@ -1164,7 +1169,7 @@ def fetch_jibe(company):
             "title": title, "location": loc or "", "location_detail": "",
             "department": ", ".join(x.strip() for x in (j.get("category") if isinstance(j.get("category"), list) else [j.get("category") or j.get("department") or ""]) if x),
             "published_at": posted, "updated_at": j.get("update_date"),
-            "url": f"https://{host}/careers-home/jobs/{j.get('req_id') or j.get('slug')}?lang=en-us",
+            "url": ((j.get("meta_data") or {}).get("canonical_url") or f"https://{host}/careers-home/jobs/{j.get('req_id') or j.get('slug')}?lang=en-us"),
             "salary": salary_from_text(content),
             "_meta_text": meta, "_content": content,
         })
