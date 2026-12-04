@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:55:13.223Z",
+  "updated_at": "2026-12-04T23:58:22.277Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3069,7 +3069,8 @@
       "General Motors",
       "CVS Health",
       "UPS",
-      "Hertz"
+      "Hertz",
+      "Rivian & VW Group Technologies"
     ],
     "tertiary": [
       "onX",
@@ -3122,7 +3123,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-04T23:55:11.711Z"
+    "at": "2026-12-04T23:58:20.767Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
