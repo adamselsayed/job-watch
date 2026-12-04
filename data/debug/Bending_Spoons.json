@@ -99,105 +99,1313 @@
  ],
  "titles": [
   [
-   null,
-   null
+   "Bookkeeper",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Accounting & Finance"
+   ]
   ],
   [
-   null,
-   null
+   "Legal counsel, product & commercial",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Legal "
+   ]
   ],
   [
-   null,
-   null
+   "Graduate sales & account manager",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Sales"
+   ]
   ],
   [
-   null,
-   null
+   "IT support specialist",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Operations"
+   ]
   ],
   [
-   null,
-   null
+   "Trust & safety specialist",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Operations"
+   ]
   ],
   [
-   null,
-   null
+   "IT team assistant",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Operations"
+   ]
   ],
   [
-   null,
-   null
+   "Sales & account manager",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Sales"
+   ]
   ],
   [
-   null,
-   null
+   "Trust & safety manager",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Operations"
+   ]
   ],
   [
-   null,
-   null
+   "Legal counsel, corporate",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Legal "
+   ]
   ],
   [
-   null,
-   null
+   "Legal counsel, US",
+   [
+    {
+     "title": "New York (NY)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Boston (MA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Miami (FL)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Atlanta (GA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [
+    {
+     "isoCode": "US",
+     "name": "United States",
+     "phoneCode": "+1",
+     "enablesRemoteWork": true,
+     "euMember": false,
+     "eligibleForVisaSponsorship": true
+    }
+   ],
+   [
+    "Legal "
+   ]
   ],
   [
-   null,
-   null
+   "Senior tax manager, US",
+   [
+    {
+     "title": "Atlanta (GA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Miami (FL)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "New York (NY)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [
+    {
+     "isoCode": "US",
+     "name": "United States",
+     "phoneCode": "+1",
+     "enablesRemoteWork": true,
+     "euMember": false,
+     "eligibleForVisaSponsorship": true
+    }
+   ],
+   [
+    "Accounting & Finance"
+   ]
   ],
   [
-   null,
-   null
+   "Business development representative",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Sales"
+   ]
   ],
   [
-   null,
-   null
+   "Product manager, summer intern",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Product & Marketing"
+   ]
   ],
   [
-   null,
-   null
+   "Growth manager, summer intern",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Product & Marketing"
+   ]
   ],
   [
-   null,
-   null
+   "Senior sales & account manager",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Sales"
+   ]
   ],
   [
-   null,
-   null
+   "Software engineer, summer intern",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "AI & Engineering"
+   ]
   ],
   [
-   null,
-   null
+   "People administration manager, US",
+   [
+    {
+     "title": "Atlanta (GA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Boston (MA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Miami (FL)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "New York (NY)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "People"
+   ]
   ],
   [
-   null,
-   null
+   "Graduate software engineer, US",
+   [
+    {
+     "title": "Atlanta (GA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Boston (MA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Miami (FL)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "New York (NY)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "AI & Engineering"
+   ]
   ],
   [
-   null,
-   null
+   "Law enforcement specialist, US",
+   [
+    {
+     "title": "New York (NY)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Atlanta (GA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Miami (FL)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [
+    {
+     "isoCode": "US",
+     "name": "United States",
+     "phoneCode": "+1",
+     "enablesRemoteWork": true,
+     "euMember": false,
+     "eligibleForVisaSponsorship": true
+    }
+   ],
+   [
+    "Legal "
+   ]
   ],
   [
-   null,
-   null
+   "Legal counsel, employment",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Legal "
+   ]
   ],
   [
-   null,
-   null
+   "AI & privacy counsel",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Legal "
+   ]
   ],
   [
-   null,
-   null
+   "Legal counsel, intellectual property",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Legal "
+   ]
   ],
   [
-   null,
-   null
+   "Legal counsel, compliance",
+   [
+    {
+     "title": "Milan (Italy)",
+     "country": {
+      "isoCode": "IT",
+      "name": "Italy",
+      "phoneCode": "+39",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "London (UK)",
+     "country": {
+      "isoCode": "GB",
+      "name": "United Kingdom",
+      "phoneCode": "+44",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Madrid (Spain)",
+     "country": {
+      "isoCode": "ES",
+      "name": "Spain",
+      "phoneCode": "+34",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Warsaw (Poland)",
+     "country": {
+      "isoCode": "PL",
+      "name": "Poland",
+      "phoneCode": "+48",
+      "enablesRemoteWork": true,
+      "euMember": true,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "Legal "
+   ]
   ],
   [
-   null,
-   null
+   "Security engineer, US",
+   [
+    {
+     "title": "Atlanta (GA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Boston (MA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Miami (FL)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "New York (NY)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [],
+   [
+    "AI & Engineering"
+   ]
   ],
   [
-   null,
-   null
+   "Associate general counsel, US",
+   [
+    {
+     "title": "New York (NY)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Atlanta (GA)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    },
+    {
+     "title": "Miami (FL)",
+     "country": {
+      "isoCode": "US",
+      "name": "United States",
+      "phoneCode": "+1",
+      "enablesRemoteWork": true,
+      "euMember": false,
+      "eligibleForVisaSponsorship": true
+     }
+    }
+   ],
+   false,
+   [
+    {
+     "isoCode": "US",
+     "name": "United States",
+     "phoneCode": "+1",
+     "enablesRemoteWork": true,
+     "euMember": false,
+     "eligibleForVisaSponsorship": true
+    }
+   ],
+   [
+    "Legal "
+   ]
   ]
  ],
- "api": []
+ "job_links": [],
+ "route_hints": [],
+ "route_js": [
+  "/positions/",
+  "/positions/[id]",
+  "/positions/[id]/apply"
+ ],
+ "api": [
+  "/api/public/applications/",
+  "/api/public/entry-points/",
+  "/api/public/pre-applications/",
+  "https://athena.public.bendingspoons.com",
+  "https://bendingspoons.com/",
+  "https://bendingspoons.com/careers",
+  "https://bendingspoons.com/documents/Bending%20Spoons%E2%80%94Media%20Kit.zip",
+  "https://bendingspoons.com/events",
+  "https://jobs.bendingspoons.com/",
+  "https://jobs.bendingspoons.com/faq#Remote%20work%20and%20relocation",
+  "https://rolemodel2.bendingspoons.com/api",
+  "https://support.bendingspoons.com/",
+  "https://support.bendingspoons.com/compliance"
+ ]
 }
