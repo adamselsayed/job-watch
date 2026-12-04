@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:26:16+00:00",
+  "generated_at": "2026-12-04T06:27:02+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -761,12 +761,14 @@
     },
     {
       "name": "Hipcamp",
-      "ats": "unknown",
+      "ats": "probe",
       "board": "hipcamp",
       "url": "https://www.hipcamp.com/en-US/about#careers",
-      "fetched_at": "2026-12-04T06:26:16+00:00",
-      "status": "error",
-      "error": "HTTP Error 406: Not Acceptable"
+      "fetched_at": "2026-12-04T06:27:02+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     }
   ],
   "jobs": [
