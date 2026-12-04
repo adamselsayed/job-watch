@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:46:45+00:00",
+  "generated_at": "2026-12-04T06:47:09+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -827,7 +827,9 @@
       "ats": "unknown",
       "board": "rvshare",
       "url": "https://rvshare.com/careers",
-      "status": "never fetched"
+      "fetched_at": "2026-12-04T06:47:09+00:00",
+      "status": "error",
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "name": "The Dyrt",
