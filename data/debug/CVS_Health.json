@@ -1,0 +1,1398 @@
+{
+ "first_page": {
+  "keys": [
+   "refineSearch"
+  ],
+  "rs_keys": [
+   "status",
+   "hits",
+   "totalHits",
+   "data",
+   "eid"
+  ],
+  "data_keys": [
+   "jobs",
+   "aggregations",
+   "SEARCH_CONFIG",
+   "suggestions",
+   "ui_skills_selection"
+  ],
+  "totalHits": 931,
+  "sample": [
+   {
+    "subCategory": "Digital Product, Design & Operations",
+    "ml_skills": [
+     "salesforce",
+     "epic ehr",
+     "healthcare software engineering",
+     "data engineering",
+     "data pipeline development",
+     "api integration",
+     "agile delivery",
+     "product management",
+     "system architecture",
+     "sprint planning",
+     "release management",
+     "system reliability",
+     "data integrity",
+     "operational technology metrics",
+     "patient retention analytics",
+     "healthcare attribution models",
+     "cross-functional team leadership",
+     "hl7/fhir integrations",
+     "clinical worklist automation",
+     "patient journey mapping",
+     "data/ai solution engineering",
+     "mentoring",
+     "stakeholder management",
+     "operational partnership"
+    ],
+    "remote": "Remote",
+    "type": "Full time",
+    "descriptionTeaser": "We are currently hiring a Lead Director Product Membership to drive digital product strategy and technical architecture for CVS Health’s Membership, Engagement, and Retention domain. Lead a cross-functional team to optimize patient retention and service recovery. Ideal for experienced healthcare software leaders with expertise in CRM, data engineering, and operational technology.",
+    "state": "Florida",
+    "siteType": "external",
+    "multi_category": [
+     "Innovation and Technology"
+    ],
+    "reqId": "R1081048",
+    "city": "Work at Home",
+    "latitude": "30.43826",
+    "multi_location": [
+     "Work at Home, Florida, United States",
+     "Work At Home, Alabama, United States",
+     "Work At Home, Arkansas, United States",
+     "Work At Home, Arizona, United States",
+     "Work At Home, California, United States",
+     "Work At Home, Colorado, United States",
+     "Work At Home, Connecticut, United States",
+     "Work At Home, District of Columbia, United States",
+     "Work At Home, Delaware, United States",
+     "Work At Home, Georgia, United States",
+     "Work At Home, Iowa, United States",
+     "Work At Home, Idaho, United States",
+     "Work At Home, Illinois, United States",
+     "Work At Home, Indiana, United States",
+     "Work At Home, Kansas, United States",
+     "Work At Home, Kentucky, United States",
+     "Work At Home, Louisiana, United States",
+     "Work At Home, Massachusetts, United States",
+     "Work At Home, Maryland, United States",
+     "Work At Home, Maine, United States",
+     "Work At Home, Michigan, United States",
+     "Work At Home, Minnesota, United States",
+     "Work At Home, Missouri, United States",
+     "Work At Home, Mississippi, United States",
+     "Work At Home, Montana, United States",
+     "Work At Home, North Carolina, United States",
+     "Work At Home, North Dakota, United States",
+     "Work At Home, Nebraska, United States",
+     "Work At Home, New Hampshire, United States",
+     "Work At Home, New Jersey, United States",
+     "Work At Home, New Mexico, United States",
+     "Work At Home, Nevada, United States",
+     "Work At Home, New York, United States",
+     "Work At Home, Ohio, United States",
+     "Work At Home, Oklahoma, United States",
+     "Work At Home, Oregon, United States",
+     "Work At Home, Pennsylvania, United States",
+     "Work At Home, Rhode Island, United States",
+     "Work At Home, South Carolina, United States",
+     "Work At Home, South Dakota, United States",
+     "Work At Home, Tennessee, United States",
+     "Work At Home, Texas, United States",
+     "Work At Home, Utah, United States",
+     "Work At Home, Virginia, United States",
+     "Work At Home, Vermont, United States",
+     "Work At Home, Washington, United States",
+     "Work At Home, Wisconsin, United States",
+     "Work At Home, West Virginia, United States",
+     "Work At Home, Wyoming, United States"
+    ],
+    "address": "Work At Home",
+    "applyUrl": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Work-from-home/Lead-Director-Product-Membership_R1081048/apply",
+    "ml_job_parser": {
+     "descriptionTeaser": "We are currently hiring a Lead Director Product Membership to drive digital product strategy and technical architecture for CVS Health’s Membership, Engagement, and Retention domain. Lead a cross-functional team to optimize patient retention and service recovery. Ideal for experienced healthcare software leaders with expertise in CRM, data engineering, and operational technology.",
+     "descriptionTeaser_first200": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues wh...",
+     "descriptionTeaser_keyword": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who c...",
+     "descriptionTeaser_ats": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who c"
+    },
+    "externalApply": true,
+    "cityState": "Work at Home, Florida",
+    "country": "United States",
+    "indeedApplyTags": true,
+    "visibilityType": "External",
+    "longitude": "-84.28073",
+    "jobId": "R1081048",
+    "locale": "en_US",
+    "title": "Lead Director Product Membership",
+    "jobSeqNo": "CVSCHLUSR1081048EXTERNALENUS",
+    "postedDate": "2026-11-06T00:00:00.000+0000",
+    "dateCreated": "2026-10-29T14:49:43.721+0000",
+    "cityStateCountry": "Work at Home, Florida, United States",
+    "jobVisibility": [
+     "external"
+    ],
+    "location": "Work at Home, Florida, United States",
+    "category": "Innovation and Technology",
+    "isMultiLocation": true,
+    "multi_location_array": [
+     {
+      "latlong": {
+       "lon": -84.28073,
+       "lat": 30.43826
+      },
+      "location": "Work at Home, Florida, United States"
+     },
+     {
+      "latlong": {
+       "lon": -86.29997,
+       "lat": 32.36681
+      },
+      "location": "Work At Home, Alabama, United States"
+     },
+     {
+      "latlong": {
+       "lon": -92.28959,
+       "lat": 34.74648
+      },
+      "location": "Work At Home, Arkansas, United States"
+     },
+     {
+      "latlong": {
+       "lon": -112.07404,
+       "lat": 33.44838
+      },
+      "location": "Work At Home, Arizona, United States"
+     },
+     {
+      "latlong": {
+       "lon": -121.4944,
+       "lat": 38.58157
+      },
+      "location": "Work At Home, California, United States"
+     },
+     {
+      "latlong": {
+       "lon": -105.00111,
+       "lat": 39.73778
+      },
+      "location": "Work At Home, Colorado, United States"
+     },
+     {
+      "latlong": {
+       "lon": -72.6749,
+       "lat": 41.76689
+      },
+      "location": "Work At Home, Connecticut, United States"
+     },
+     {
+      "latlong": {
+       "lon": -77.02137,
+       "lat": 38.91206
+      },
+      "location": "Work At Home, District of Columbia, United States"
+     },
+     {
+      "latlong": {
+       "lon": -75.4975,
+       "lat": 39.1602
+      },
+      "location": "Work At Home, Delaware, United States"
+     },
+     {
+      "latlong": {
+       "lon": -84.38965,
+       "lat": 33.75427
+      },
+      "location": "Work At Home, Georgia, United States"
+     },
+     {
+      "latlong": {
+       "lon": -93.60911,
+       "lat": 41.60054
+      },
+      "location": "Work At Home, Iowa, United States"
+     },
+     {
+      "latlong": {
+       "lon": -116.18984,
+       "lat": 43.63239
+      },
+      "location": "Work At Home, Idaho, United States"
+     },
+     {
+      "latlong": {
+       "lon": -89.64371,
+       "lat": 39.80172
+      },
+      "location": "Work At Home, Illinois, United States"
+     },
+     {
+      "latlong": {
+       "lon": -86.15804,
+       "lat": 39.76838
+      },
+      "location": "Work At Home, Indiana, United States"
+     },
+     {
+      "latlong": {
+       "lon": -95.67804,
+       "lat": 39.04833
+      },
+      "location": "Work At Home, Kansas, United States"
+     },
+     {
+      "latlong": {
+       "lon": -84.87328,
+       "lat": 38.20091
+      },
+      "location": "Work At Home, Kentucky, United States"
+     },
+     {
+      "latlong": {
+       "lon": -91.18094,
+       "lat": 30.43769
+      },
+      "location": "Work At Home, Louisiana, United States"
+     },
+     {
+      "latlong": {
+       "lon": -71.05977,
+       "lat": 42.35843
+      },
+      "location": "Work At Home, Massachusetts, United States"
+     },
+     {
+      "latlong": {
+       "lon": -76.54663,
+       "lat": 38.99178
+      },
+      "location": "Work At Home, Maryland, United States"
+     },
+     {
+      "latlong": {
+       "lon": -69.77949,
+       "lat": 44.31062
+      },
+      "location": "Work At Home, Maine, United States"
+     },
+     {
+      "latlong": {
+       "lon": -84.55553,
+       "lat": 42.73253
+      },
+      "location": "Work At Home, Michigan, United States"
+     },
+     {
+      "latlong": {
+       "lon": -93.09327,
+       "lat": 44.94441
+      },
+      "location": "Work At Home, Minnesota, United States"
+     },
+     {
+      "latlong": {
+       "lon": -92.17352,
+       "lat": 38.5767
+      },
+      "location": "Work At Home, Missouri, United States"
+     },
+     {
+      "latlong": {
+       "lon": -90.18481,
+       "lat": 32.29876
+      },
+      "location": "Work At Home, Mississippi, United States"
+     },
+     {
+      "latlong": {
+       "lon": -112.03611,
+       "lat": 46.59271
+      },
+      "location": "Work At Home, Montana, United States"
+     },
+     {
+      "latlong": {
+       "lon": -78.63861,
+       "lat": 35.7721
+      },
+      "location": "Work At Home, North Carolina, United States"
+     },
+     {
+      "latlong": {
+       "lon": -100.78374,
+       "lat": 46.80833
+      },
+      "location": "Work At Home, North Dakota, United States"
+     },
+     {
+      "latlong": {
+       "lon": -96.66696,
+       "lat": 40.8
+      },
+      "location": "Work At Home, Nebraska, United States"
+     },
+     {
+      "latlong": {
+       "lon": -71.53757,
+       "lat": 43.20814
+      },
+      "location": "Work At Home, New Hampshire, United States"
+     },
+     {
+      "latlong": {
+       "lon": -74.74294,
+       "lat": 40.21705
+      },
+      "location": "Work At Home, New Jersey, United States"
+     },
+     {
+      "latlong": {
+       "lon": -105.9378,
+       "lat": 35.68698
+      },
+      "location": "Work At Home, New Mexico, United States"
+     },
+     {
+      "latlong": {
+       "lon": -119.7674,
+       "lat": 39.1638
+      },
+      "location": "Work At Home, Nevada, United States"
+     },
+     {
+      "latlong": {
+       "lon": -74.00597,
+       "lat": 40.71427
+      },
+      "location": "Work At Home, New York, United States"
+     },
+     {
+      "latlong": {
+       "lon": -82.99879,
+       "lat": 39.96118
+      },
+      "location": "Work At Home, Ohio, United States"
+     },
+     {
+      "latlong": {
+       "lon": -97.51643,
+       "lat": 35.46756
+      },
+      "location": "Work At Home, Oklahoma, United States"
+     },
+     {
+      "latlong": {
+       "lon": -122.98343,
+       "lat": 44.95012
+      },
+      "location": "Work At Home, Oregon, United States"
+     },
+     {
+      "latlong": {
+       "lon": -76.88803,
+       "lat": 40.26842
+      },
+      "location": "Work At Home, Pennsylvania, United States"
+     },
+     {
+      "latlong": {
+       "lon": -71.52367,
+       "lat": 41.99038
+      },
+      "location": "Work At Home, Rhode Island, United States"
+     },
+     {
+      "latlong": {
+       "lon": -81.03481,
+       "lat": 34.00071
+      },
+      "location": "Work At Home, South Carolina, United States"
+     },
+     {
+      "latlong": {
+       "lon": -100.35097,
+       "lat": 44.36832
+      },
+      "location": "Work At Home, South Dakota, United States"
+     },
+     {
+      "latlong": {
+       "lon": -86.78444,
+       "lat": 36.16589
+      },
+      "location": "Work At Home, Tennessee, United States"
+     },
+     {
+      "latlong": {
+       "lon": -97.74306,
+       "lat": 30.26715
+      },
+      "location": "Work At Home, Texas, United States"
+     },
+     {
+      "latlong": {
+       "lon": -111.89105,
+       "lat": 40.76078
+      },
+      "location": "Work At Home, Utah, United States"
+     },
+     {
+      "latlong": {
+       "lon": -77.46026,
+       "lat": 37.55376
+      },
+      "location": "Work At Home, Virginia, United States"
+     },
+     {
+      "latlong": {
+       "lon": -72.57539,
+       "lat": 44.26006
+      },
+      "location": "Work At Home, Vermont, United States"
+     },
+     {
+      "latlong": {
+       "lon": -122.9007,
+       "lat": 47.03787
+      },
+      "location": "Work At Home, Washington, United States"
+     },
+     {
+      "latlong": {
+       "lon": -89.40123,
+       "lat": 43.07305
+      },
+      "location": "Work At Home, Wisconsin, United States"
+     },
+     {
+      "latlong": {
+       "lon": -81.63262,
+       "lat": 38.34982
+      },
+      "location": "Work At Home, West Virginia, United States"
+     },
+     {
+      "latlong": {
+       "lon": -104.82025,
+       "lat": 41.13998
+      },
+      "location": "Work At Home, Wyoming, United States"
+     }
+    ],
+    "isMultiCategory": false,
+    "multi_category_array": [
+     {
+      "category": "Innovation and Technology"
+     }
+    ],
+    "badge": ""
+   },
+   {
+    "subCategory": "Data and Analytics",
+    "ml_skills": [
+     "epic platform management",
+     "healthcare informatics",
+     "product lifecycle management",
+     "user research",
+     "workflow design",
+     "agile methodologies",
+     "change management",
+     "data privacy compliance",
+     "value based care",
+     "medicare/medicare advantage",
+     "jira",
+     "confluence",
+     "rally",
+     "lucidchart",
+     "business intelligence",
+     "stakeholder management",
+     "executive reporting",
+     "risk management",
+     "vendor evaluation",
+     "product strategy",
+     "clinical workflow design",
+     "outpatient care"
+    ],
+    "remote": "Remote",
+    "type": "Full time",
+    "descriptionTeaser": "We are looking for a Senior Product Manager to lead product strategy and execution for the Epic electronic health record platform, focusing on clinical workflows and informatics tools. Drive adoption and quality across enterprise informatics initiatives. Ideal for experienced professionals with deep Epic expertise and a background in healthcare informatics or operations.",
+    "state": "Massachusetts",
+    "siteType": "external",
+    "multi_category": [
+     "Innovation and Technology"
+    ],
+    "reqId": "R1104240",
+    "city": "Work at Home",
+    "latitude": "42.35843",
+    "multi_location": [
+     "Work at Home, Massachusetts, United States",
+     "Work At Home, Alabama, United States",
+     "Work At Home, Arkansas, United States",
+     "Work At Home, Arizona, United States",
+     "Work At Home, California, United States",
+     "Work At Home, Colorado, United States",
+     "Work At Home, Connecticut, United States",
+     "Work At Home, District of Columbia, United States",
+     "Work At Home, Delaware, United States",
+     "Work At Home, Florida, United States",
+     "Work At Home, Georgia, United States",
+     "Work At Home, Iowa, United States",
+     "Work At Home, Idaho, United States",
+     "Work At Home, Illinois, United States",
+     "Work At Home, Indiana, United States",
+     "Work At Home, Kansas, United States",
+     "Work At Home, Kentucky, United States",
+     "Work At Home, Louisiana, United States",
+     "Work At Home, Maryland, United States",
+     "Work At Home, Maine, United States",
+     "Work At Home, Michigan, United States",
+     "Work At Home, Minnesota, United States",
+     "Work At Home, Missouri, United States",
+     "Work At Home, Mississippi, United States",
+     "Work At Home, Montana, United States",
+     "Work At Home, North Carolina, United States",
+     "Work At Home, North Dakota, United States",
+     "Work At Home, Nebraska, United States",
+     "Work At Home, New Hampshire, United States",
+     "Work At Home, New Jersey, United States",
+     "Work At Home, New Mexico, United States",
+     "Work At Home, Nevada, United States",
+     "Work At Home, New York, United States",
+     "Work At Home, Ohio, United States",
+     "Work At Home, Oklahoma, United States",
+     "Work At Home, Oregon, United States",
+     "Work At Home, Pennsylvania, United States",
+     "Work At Home, Rhode Island, United States",
+     "Work At Home, South Carolina, United States",
+     "Work At Home, South Dakota, United States",
+     "Work At Home, Tennessee, United States",
+     "Work At Home, Texas, United States",
+     "Work At Home, Utah, United States",
+     "Work At Home, Virginia, United States",
+     "Work At Home, Vermont, United States",
+     "Work At Home, Washington, United States",
+     "Work At Home, Wisconsin, United States",
+     "Work At Home, West Virginia, United States",
+     "Work At Home, Wyoming, United States"
+    ],
+    "address": "Work At Home",
+    "applyUrl": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MA---Work-from-home/Senior-Product-Manager--Informatics--Center-Operations_R1104240/apply",
+    "ml_job_parser": {
+     "descriptionTeaser": "We are looking for a Senior Product Manager to lead product strategy and execution for the Epic electronic health record platform, focusing on clinical workflows and informatics tools. Drive adoption and quality across enterprise informatics initiatives. Ideal for experienced professionals with deep Epic expertise and a background in healthcare informatics or operations.",
+     "descriptionTeaser_first200": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues wh...",
+     "descriptionTeaser_keyword": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who c...",
+     "descriptionTeaser_ats": "We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who c"
+    },
+    "externalApply": true,
+    "cityState": "Work at Home, Massachusetts",
+    "country": "United States",
+    "indeedApplyTags": true,
+    "visibilityType": "External",
+    "longitude": "-71.05977",
+    "jobId": "R1104240",
+    "locale": "en_US",
+    "title": "Senior Product Manager- Informatics- Center Operations",
+    "jobSeqNo": "CVSCHLUSR1104240EXTERNALENUS",
+    "postedDate": "2026-11-18T00:00:00.000+0000",
+    "dateCreated": "2026-11-16T18:46:44.379+0000",
+    "cityStateCountry": "Work at Home, Massachusetts, United States",
+    "jobVisibility": [
+     "external"
+    ],
+    "location": "Work at Home, Massachusetts, United States",
+    "category": "Innovation and Technology",
+    "isMultiLocation": true,
+    "multi_location_array": [
+     {
+      "latlong": {
+       "lon": -71.05977,
+       "lat": 42.35843
+      },
+      "location": "Work at Home, Massachusetts, United States"
+     },
+     {
+      "latlong": {
+       "lon": -86.29997,
+       "lat": 32.36681
+      },
+      "location": "Work At Home, Alabama, United States"
+     },
+     {
+      "latlong": {
+       "lon": -92.28959,
+       "lat": 34.74648
+      },
+      "location": "Work At Home, Arkansas, United States"
+     },
+     {
+      "latlong": {
+       "lon": -112.07404,
+       "lat": 33.44838
+      },
+      "location": "Work At Home, Arizona, United States"
+     },
+     {
+      "latlong": {
+       "lon": -121.4944,
+       "lat": 38.58157
+      },
+      "location": "Work At Home, California, United States"
+     },
+     {
+      "latlong": {
+       "lon": -105.00111,
+       "lat": 39.73778
+      },
+      "location": "Work At Home, Colorado, United States"
+     },
+     {
+      "latlong": {
+       "lon": -72.6749,
+       "lat": 41.76689
+      },
+      "location": "Work At Home, Connecticut, United States"
+     },
+     {
+      "latlong": {
+       "lon": -77.02137,
+       "lat": 38.91206
+      },
+      "location": "Work At Home, District of Columbia, United States"
+     },
+     {
+      "latlong": {
+       "lon": -75.4975,
+       "lat": 39.1602
+      },
+      "location": "Work At Home, Delaware, United States"
+     },
+     {
+      "latlong": {
+       "lon": -84.28073,
+       "lat": 30.43826
+      },
+      "location": "Work At Home, Florida, United States"
+     },
+     {
+      "latlong": {
+       "lon": -84.38965,
+       "lat": 33.75427
+      },
+      "location": "Work At Home, Georgia, United States"
+     },
+     {
+      "latlong": {
+       "lon": -93.60911,
+       "lat": 41.60054
+      },
+      "location": "Work At Home, Iowa, United States"
+     },
+     {
+      "latlong": {
+       "lon": -116.18984,
+       "lat": 43.63239
+      },
+      "location": "Work At Home, Idaho, United States"
+     },
+     {
+      "latlong": {
+       "lon": -89.64371,
+       "lat": 39.80172
+      },
+      "location": "Work At Home, Illinois, United States"
+     },
+     {
+      "latlong": {
+       "lon": -86.15804,
+       "lat": 39.76838
+      },
+      "location": "Work At Home, Indiana, United States"
+     },
+     {
+      "latlong": {
+       "lon": -95.67804,
+       "lat": 39.04833
+      },
+      "location": "Work At Home, Kansas, United States"
+     },
+     {
+      "latlong": {
+       "lon": -84.87328,
+       "lat": 38.20091
+      },
+      "location": "Work At Home, Kentucky, United States"
+     },
+     {
+      "latlong": {
+       "lon": -91.18094,
+       "lat": 30.43769
+      },
+      "location": "Work At Home, Louisiana, United States"
+     },
+     {
+      "latlong": {
+       "lon": -76.54663,
+       "lat": 38.99178
+      },
+      "location": "Work At Home, Maryland, United States"
+     },
+     {
+      "latlong": {
+       "lon": -69.77949,
+       "lat": 44.31062
+      },
+      "location": "Work At Home, Maine, United States"
+     },
+     {
+      "latlong": {
+       "lon": -84.55553,
+       "lat": 42.73253
+      },
+      "location": "Work At Home, Michigan, United States"
+     },
+     {
+      "latlong": {
+       "lon": -93.09327,
+       "lat": 44.94441
+      },
+      "location": "Work At Home, Minnesota, United States"
+     },
+     {
+      "latlong": {
+       "lon": -92.17352,
+       "lat": 38.5767
+      },
+      "location": "Work At Home, Missouri, United States"
+     },
+     {
+      "latlong": {
+       "lon": -90.18481,
+       "lat": 32.29876
+      },
+      "location": "Work At Home, Mississippi, United States"
+     },
+     {
+      "latlong": {
+       "lon": -112.03611,
+       "lat": 46.59271
+      },
+      "location": "Work At Home, Montana, United States"
+     },
+     {
+      "latlong": {
+       "lon": -78.63861,
+       "lat": 35.7721
+      },
+      "location": "Work At Home, North Carolina, United States"
+     },
+     {
+      "latlong": {
+       "lon": -100.78374,
+       "lat": 46.80833
+      },
+      "location": "Work At Home, North Dakota, United States"
+     },
+     {
+      "latlong": {
+       "lon": -96.66696,
+       "lat": 40.8
+      },
+      "location": "Work At Home, Nebraska, United States"
+     },
+     {
+      "latlong": {
+       "lon": -71.53757,
+       "lat": 43.20814
+      },
+      "location": "Work At Home, New Hampshire, United States"
+     },
+     {
+      "latlong": {
+       "lon": -74.74294,
+       "lat": 40.21705
+      },
+      "location": "Work At Home, New Jersey, United States"
+     },
+     {
+      "latlong": {
+       "lon": -105.9378,
+       "lat": 35.68698
+      },
+      "location": "Work At Home, New Mexico, United States"
+     },
+     {
+      "latlong": {
+       "lon": -119.7674,
+       "lat": 39.1638
+      },
+      "location": "Work At Home, Nevada, United States"
+     },
+     {
+      "latlong": {
+       "lon": -74.00597,
+       "lat": 40.71427
+      },
+      "location": "Work At Home, New York, United States"
+     },
+     {
+      "latlong": {
+       "lon": -82.99879,
+       "lat": 39.96118
+      },
+      "location": "Work At Home, Ohio, United States"
+     },
+     {
+      "latlong": {
+       "lon": -97.51643,
+       "lat": 35.46756
+      },
+      "location": "Work At Home, Oklahoma, United States"
+     },
+     {
+      "latlong": {
+       "lon": -122.98343,
+       "lat": 44.95012
+      },
+      "location": "Work At Home, Oregon, United States"
+     },
+     {
+      "latlong": {
+       "lon": -76.88803,
+       "lat": 40.26842
+      },
+      "location": "Work At Home, Pennsylvania, United States"
+     },
+     {
+      "latlong": {
+       "lon": -71.52367,
+       "lat": 41.99038
+      },
+      "location": "Work At Home, Rhode Island, United States"
+     },
+     {
+      "latlong": {
+       "lon": -81.03481,
+       "lat": 34.00071
+      },
+      "location": "Work At Home, South Carolina, United States"
+     },
+     {
+      "latlong": {
+       "lon": -100.35097,
+       "lat": 44.36832
+      },
+      "location": "Work At Home, South Dakota, United States"
+     },
+     {
+      "latlong": {
+       "lon": -86.78444,
+       "lat": 36.16589
+      },
+      "location": "Work At Home, Tennessee, United States"
+     },
+     {
+      "latlong": {
+       "lon": -97.74306,
+       "lat": 30.26715
+      },
+      "location": "Work At Home, Texas, United States"
+     },
+     {
+      "latlong": {
+       "lon": -111.89105,
+       "lat": 40.76078
+      },
+      "location": "Work At Home, Utah, United States"
+     },
+     {
+      "latlong": {
+       "lon": -77.46026,
+       "lat": 37.55376
+      },
+      "location": "Work At Home, Virginia, United States"
+     },
+     {
+      "latlong": {
+       "lon": -72.57539,
+       "lat": 44.26006
+      },
+      "location": "Work At Home, Vermont, United States"
+     },
+     {
+      "latlong": {
+       "lon": -122.9007,
+       "lat": 47.03787
+      },
+      "location": "Work At Home, Washington, United States"
+     },
+     {
+      "latlong": {
+       "lon": -89.40123,
+       "lat": 43.07305
+      },
+      "location": "Work At Home, Wisconsin, United States"
+     },
+     {
+      "latlong": {
+       "lon": -81.63262,
+       "lat": 38.34982
+      },
+      "location": "Work At Home, West Virginia, United States"
+     },
+     {
+      "latlong": {
+       "lon": -104.82025,
+       "lat": 41.13998
+      },
+      "location": "Work At Home, Wyoming, United States"
+     }
+    ],
+    "isMultiCategory": false,
+    "multi_category_array": [
+     {
+      "category": "Innovation and Technology"
+     }
+    ],
+    "badge": ""
+   }
+  ]
+ },
+ "scanned": 931,
+ "kept": 23,
+ "kept_rows": [
+  {
+   "job_id": "CVSCHLUSR1081048EXTERNALENUS",
+   "req_id": "R1081048",
+   "title": "Lead Director Product Membership",
+   "location": "Work at Home, Florida, United States",
+   "location_detail": "Work at Home, Florida, United States; Work At Home, Alabama, United States; Work At Home, Arkansas, United States; Work At Home, Arizona, United States; Work At Home, California, United States; Work At Home, Colorado, United States; Work At Home, Connecticut, United States; Work At Home, District of Columbia, United States; Work At Home, Delaware, United States; Work At Home, Georgia, United States; Work At Home, Iowa, United States; Work At Home, Idaho, United States; Work At Home, Illinois, United States; Work At Home, Indiana, United States; Work At Home, Kansas, United States; Work At Home, Kentucky, United States; Work At Home, Louisiana, United States; Work At Home, Massachusetts, United States; Work At Home, Maryland, United States; Work At Home, Maine, United States; Work At Home, Michigan, United States; Work At Home, Minnesota, United States; Work At Home, Missouri, United States; Work At Home, Mississippi, United States; Work At Home, Montana, United States; Work At Home, North Carolina, United States; Work At Home, North Dakota, United States; Work At Home, Nebraska, United States; Work At Home, New Hampshire, United States; Work At Home, New Jersey, United States; Work At Home, New Mexico, United States; Work At Home, Nevada, United States; Work At Home, New York, United States; Work At Home, Ohio, United States; Work At Home, Oklahoma, United States; Work At Home, Oregon, United States; Work At Home, Pennsylvania, United States; Work At Home, Rhode Island, United States; Work At Home, South Carolina, United States; Work At Home, South Dakota, United States; Work At Home, Tennessee, United States; Work At Home, Texas, United States; Work At Home, Utah, United States; Work At Home, Virginia, United States; Work At Home, Vermont, United States; Work At Home, Washington, United States; Work At Home, Wisconsin, United States; Work At Home, West Virginia, United States; Work At Home, Wyoming, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-06T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1081048EXTERNALENUS/Lead-Director-Product-Membership",
+   "salary": {
+    "min": 144200,
+    "max": 288400,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1104240EXTERNALENUS",
+   "req_id": "R1104240",
+   "title": "Senior Product Manager- Informatics- Center Operations",
+   "location": "Work at Home, Massachusetts, United States",
+   "location_detail": "Work at Home, Massachusetts, United States; Work At Home, Alabama, United States; Work At Home, Arkansas, United States; Work At Home, Arizona, United States; Work At Home, California, United States; Work At Home, Colorado, United States; Work At Home, Connecticut, United States; Work At Home, District of Columbia, United States; Work At Home, Delaware, United States; Work At Home, Florida, United States; Work At Home, Georgia, United States; Work At Home, Iowa, United States; Work At Home, Idaho, United States; Work At Home, Illinois, United States; Work At Home, Indiana, United States; Work At Home, Kansas, United States; Work At Home, Kentucky, United States; Work At Home, Louisiana, United States; Work At Home, Maryland, United States; Work At Home, Maine, United States; Work At Home, Michigan, United States; Work At Home, Minnesota, United States; Work At Home, Missouri, United States; Work At Home, Mississippi, United States; Work At Home, Montana, United States; Work At Home, North Carolina, United States; Work At Home, North Dakota, United States; Work At Home, Nebraska, United States; Work At Home, New Hampshire, United States; Work At Home, New Jersey, United States; Work At Home, New Mexico, United States; Work At Home, Nevada, United States; Work At Home, New York, United States; Work At Home, Ohio, United States; Work At Home, Oklahoma, United States; Work At Home, Oregon, United States; Work At Home, Pennsylvania, United States; Work At Home, Rhode Island, United States; Work At Home, South Carolina, United States; Work At Home, South Dakota, United States; Work At Home, Tennessee, United States; Work At Home, Texas, United States; Work At Home, Utah, United States; Work At Home, Virginia, United States; Work At Home, Vermont, United States; Work At Home, Washington, United States; Work At Home, Wisconsin, United States; Work At Home, West Virginia, United States; Work At Home, Wyoming, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-18T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1104240EXTERNALENUS/Senior-Product-Manager-Informatics-Center-Operations",
+   "salary": {
+    "min": 67900,
+    "max": 199144,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1050178EXTERNALENUS",
+   "req_id": "R1050178",
+   "title": "Executive Director-Digital Product - Medical Cost Initiatives",
+   "location": "Work at Home, New York, United States",
+   "location_detail": "Work at Home, New York, United States; Work At Home, Alabama, United States; Work At Home, Arkansas, United States; Work At Home, Arizona, United States; Work At Home, California, United States; Work At Home, Colorado, United States; Work At Home, Connecticut, United States; Work At Home, District of Columbia, United States; Work At Home, Delaware, United States; Work At Home, Florida, United States; Work At Home, Georgia, United States; Work At Home, Iowa, United States; Work At Home, Idaho, United States; Work At Home, Illinois, United States; Work At Home, Indiana, United States; Work At Home, Kansas, United States; Work At Home, Kentucky, United States; Work At Home, Louisiana, United States; Work At Home, Massachusetts, United States; Work At Home, Maryland, United States; Work At Home, Maine, United States; Work At Home, Michigan, United States; Work At Home, Minnesota, United States; Work At Home, Missouri, United States; Work At Home, Mississippi, United States; Work At Home, Montana, United States; Work At Home, North Carolina, United States; Work At Home, North Dakota, United States; Work At Home, Nebraska, United States; Work At Home, New Hampshire, United States; Work At Home, New Jersey, United States; Work At Home, New Mexico, United States; Work At Home, Nevada, United States; Work At Home, Ohio, United States; Work At Home, Oklahoma, United States; Work At Home, Oregon, United States; Work At Home, Pennsylvania, United States; Work At Home, Rhode Island, United States; Work At Home, South Carolina, United States; Work At Home, South Dakota, United States; Work At Home, Tennessee, United States; Work At Home, Texas, United States; Work At Home, Utah, United States; Work At Home, Virginia, United States; Work At Home, Vermont, United States; Work At Home, Washington, United States; Work At Home, Wisconsin, United States; Work At Home, West Virginia, United States; Work At Home, Wyoming, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-10-30T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1050178EXTERNALENUS/Executive-Director-Digital-Product-Medical-Cost-Initiatives",
+   "salary": {
+    "min": 175100,
+    "max": 334750,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1080859EXTERNALENUS",
+   "req_id": "R1080859",
+   "title": "Executive Director Digital Product Growth and Membership",
+   "location": "Work at Home, Florida, United States",
+   "location_detail": "Work at Home, Florida, United States; Work At Home, Alabama, United States; Work At Home, Arkansas, United States; Work At Home, Arizona, United States; Work At Home, California, United States; Work At Home, Colorado, United States; Work At Home, Connecticut, United States; Work At Home, District of Columbia, United States; Work At Home, Delaware, United States; Work At Home, Georgia, United States; Work At Home, Iowa, United States; Work At Home, Idaho, United States; Work At Home, Illinois, United States; Work At Home, Indiana, United States; Work At Home, Kansas, United States; Work At Home, Kentucky, United States; Work At Home, Louisiana, United States; Work At Home, Massachusetts, United States; Work At Home, Maryland, United States; Work At Home, Maine, United States; Work At Home, Michigan, United States; Work At Home, Minnesota, United States; Work At Home, Missouri, United States; Work At Home, Mississippi, United States; Work At Home, Montana, United States; Work At Home, North Carolina, United States; Work At Home, North Dakota, United States; Work At Home, Nebraska, United States; Work At Home, New Hampshire, United States; Work At Home, New Jersey, United States; Work At Home, New Mexico, United States; Work At Home, Nevada, United States; Work At Home, New York, United States; Work At Home, Ohio, United States; Work At Home, Oklahoma, United States; Work At Home, Oregon, United States; Work At Home, Pennsylvania, United States; Work At Home, Rhode Island, United States; Work At Home, South Carolina, United States; Work At Home, South Dakota, United States; Work At Home, Tennessee, United States; Work At Home, Texas, United States; Work At Home, Utah, United States; Work At Home, Virginia, United States; Work At Home, Vermont, United States; Work At Home, Washington, United States; Work At Home, Wisconsin, United States; Work At Home, West Virginia, United States; Work At Home, Wyoming, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-06T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1080859EXTERNALENUS/Executive-Director-Digital-Product-Growth-and-Membership",
+   "salary": {
+    "min": 175100,
+    "max": 334750,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1029565EXTERNALENUS",
+   "req_id": "R1029565",
+   "title": "Senior Technical Product Manager - ServiceNow HRSD",
+   "location": "Scottsdale, Arizona, United States",
+   "location_detail": "9501 East Shea Boulevard, Scottsdale, Arizona,United States; Work At Home, Montgomery, Alabama,United States; Work At Home, Little Rock, Arkansas,United States; Work At Home, Phoenix, Arizona,United States; Work At Home, Sacramento, California,United States; Work At Home, Denver, Colorado,United States; Work At Home, Hartford, Connecticut,United States; Work At Home, Washington Dc, District of Columbia,United States; Work At Home, Dover, Delaware,United States; Work At Home, Tallahassee, Florida,United States; Work At Home, Atlanta, Georgia,United States; Work At Home, Des Moines, Iowa,United States; Work At Home, Boise, Idaho,United States; Work At Home, Springfield, Illinois,United States; Work At Home, Indianapolis, Indiana,United States; Work At Home, Topeka, Kansas,United States; Work At Home, Frankfort, Kentucky,United States; Work At Home, Baton Rouge, Louisiana,United States; Work At Home, Boston, Massachusetts,United States; Work At Home, Annapolis, Maryland,United States; Work At Home, Augusta, Maine,United States; Work At Home, Lansing, Michigan,United States; Work At Home, Saint Paul, Minnesota,United States; Work At Home, Jefferson City, Missouri,United States; Work At Home, Jackson, Mississippi,United States; Work At Home, Helena, Montana,United States; Work At Home, Raleigh, North Carolina,United States; Work At Home, Bismarck, North Dakota,United States; Work At Home, Lincoln, Nebraska,United States; Work At Home, Concord, New Hampshire,United States; Work At Home, Trenton, New Jersey,United States; Work At Home, Santa Fe, New Mexico,United States; Work At Home, Carson City, Nevada,United States; Work At Home, Albany, New York,United States; Work At Home, Columbus, Ohio,United States; Work At Home, Oklahoma City, Oklahoma,United States; Work At Home, Salem, Oregon,United States; Work At Home, Harrisburg, Pennsylvania,United States; Work At Home, Providence, Rhode Island,United States; Work At Home, Columbia, South Carolina,United States; Work At Home, Pierre, South Dakota,United States; Work At Home, Nashville, Tennessee,United States; Work At Home, Austin, Texas,United States; 4055 Valley View Lane, Farmers Branch, Texas,United States; Work At Home, Salt Lake City, Utah,United States; Work At Home, Richmond, Virginia,United States; Work At Home, Montpelier, Vermont,United States; Work At Home, Olympia, Washington,United States; Work At Home, Madison, Wisconsin,United States; Work At Home, Charleston, West Virginia,United States; Work At Home, Cheyenne, Wyoming,United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-12-02T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1029565EXTERNALENUS/Senior-Technical-Product-Manager-ServiceNow-HRSD",
+   "salary": {
+    "min": 106605,
+    "max": 284280,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote/Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR0851827EXTERNALENUS",
+   "req_id": "R0851827",
+   "title": "Senior Product Manager (Data Governance Platform)",
+   "location": "Annapolis, Maryland, United States",
+   "location_detail": "Work At Home, Annapolis, Maryland,United States; Work At Home, Hartford, Connecticut,United States; Work At Home, Providence, Rhode Island,United States; Work At Home, Austin, Texas,United States; Work At Home, Richmond, Virginia,United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-16T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR0851827EXTERNALENUS/Senior-Product-Manager-Data-Governance-Platform",
+   "salary": {
+    "min": 118450,
+    "max": 260590,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote/Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1109748EXTERNALENUS",
+   "req_id": "R1109748",
+   "title": "Lead Director - Technical Product",
+   "location": "New York, New York, United States",
+   "location_detail": "161 Avenue of the Americas, New York, New York,United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-25T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1109748EXTERNALENUS/Lead-Director-Technical-Product",
+   "salary": {
+    "min": 144200,
+    "max": 288400,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR0935951EXTERNALENUS",
+   "req_id": "R0935951",
+   "title": "Sr. Manager Healthcare Digital Product",
+   "location": "Work at Home, Connecticut, United States",
+   "location_detail": "Work at Home, Connecticut, United States; Work At Home, Arizona, United States; Work At Home, Georgia, United States; Work At Home, Illinois, United States; Work At Home, Massachusetts, United States; Work At Home, New York, United States; Work At Home, Rhode Island, United States; Work At Home, Texas, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-16T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR0935951EXTERNALENUS/Sr-Manager-Healthcare-Digital-Product",
+   "salary": {
+    "min": 118450,
+    "max": 284280,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1077542EXTERNALENUS",
+   "req_id": "R1077542",
+   "title": "Senior Platform and Data Product Manager – CVS Media Exchange (CMX)",
+   "location": "Wellesley, Massachusetts, United States",
+   "location_detail": "93 Worcester St, Wellesley, Massachusetts,United States; 525 West Monroe Street, Chicago, Illinois,United States; 116 Huntington Avenue, Boston, Massachusetts,United States; 161 Avenue of the Americas, New York, New York,United States; One CVS Drive, Woonsocket, Rhode Island,United States",
+   "department": "Corporate",
+   "published_at": "2026-11-12T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1077542EXTERNALENUS/Senior-Platform-and-Data-Product-Manager-CVS-Media-Exchange-CMX",
+   "salary": {
+    "min": 82940,
+    "max": 199144,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote/Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1067677EXTERNALENUS",
+   "req_id": "R1067677",
+   "title": "Director of Audience and Programmatic Products - CVS Media Exchange (CMX)",
+   "location": "Wellesley, Massachusetts, United States",
+   "location_detail": "93 Worcester St, Wellesley, Massachusetts,United States; 525 West Monroe Street, Chicago, Illinois,United States; 161 Avenue of the Americas, New York, New York,United States; One CVS Drive, Woonsocket, Rhode Island,United States",
+   "department": "Corporate",
+   "published_at": "2026-11-30T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1067677EXTERNALENUS/Director-of-Audience-and-Programmatic-Products-CVS-Media-Exchange-CMX",
+   "salary": {
+    "min": 100000,
+    "max": 231540,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote/Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1080649EXTERNALENUS",
+   "req_id": "R1080649",
+   "title": "Lead Director, Digital Product",
+   "location": "Hartford, Connecticut, United States",
+   "location_detail": "151 Farmington Avenue, Hartford, Connecticut,United States; Work At Home, Providence, Rhode Island,United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-23T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1080649EXTERNALENUS/Lead-Director-Digital-Product",
+   "salary": {
+    "min": 144200,
+    "max": 288400,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1054125EXTERNALENUS",
+   "req_id": "R1054125",
+   "title": "Lead Director, Software Product Management",
+   "location": "Work at Home, Arizona, United States",
+   "location_detail": "Work at Home, Arizona, United States; Work At Home, Connecticut, United States; Work At Home, Illinois, United States; Work At Home, Massachusetts, United States; Work At Home, Texas, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-10-02T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1054125EXTERNALENUS/Lead-Director-Software-Product-Management",
+   "salary": {
+    "min": 144200,
+    "max": 288400,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1077481EXTERNALENUS",
+   "req_id": "R1077481",
+   "title": "Clinical Technology Product Manager – CareConnect, Interoperability",
+   "location": "Hartford, Connecticut, United States",
+   "location_detail": "Work At Home, Hartford, Connecticut,United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-12-02T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1077481EXTERNALENUS/Clinical-Technology-Product-Manager-CareConnect-Interoperability",
+   "salary": {
+    "min": 130295,
+    "max": 260590,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote/Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1109415EXTERNALENUS",
+   "req_id": "R1109415",
+   "title": "Executive Director, Strategy and Business Development - Commercial Product",
+   "location": "Hartford, Connecticut, United States",
+   "location_detail": "151 Farmington Avenue, Hartford, Connecticut,United States",
+   "department": "Corporate",
+   "published_at": "2026-12-01T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1109415EXTERNALENUS/Executive-Director-Strategy-and-Business-Development-Commercial-Product",
+   "salary": {
+    "min": 131500,
+    "max": 303195,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1113872EXTERNALENUS",
+   "req_id": "R1113872",
+   "title": "Manager, Product Management, Diagnostic & Preventive Services",
+   "location": "Work at Home, New York, United States",
+   "location_detail": "Work at Home, New York, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-30T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1113872EXTERNALENUS/Manager-Product-Management-Diagnostic-Preventive-Services",
+   "salary": {
+    "min": 101970,
+    "max": 203940,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1014559EXTERNALENUS",
+   "req_id": "R1014559",
+   "title": "Lead Director - Retail Analytics Technical Product",
+   "location": "Work at Home, New York, United States",
+   "location_detail": "Work at Home, New York, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-30T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1014559EXTERNALENUS/Lead-Director-Retail-Analytics-Technical-Product",
+   "salary": {
+    "min": 144200,
+    "max": 288400,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1093381EXTERNALENUS",
+   "req_id": "R1093381",
+   "title": "Managing Senior Counsel, Health100 Products and Services",
+   "location": "Hartford, Connecticut, United States",
+   "location_detail": "151 Farmington Avenue, Hartford, Connecticut,United States; One CVS Drive, Woonsocket, Rhode Island,United States",
+   "department": "Corporate",
+   "published_at": "2026-11-19T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1093381EXTERNALENUS/Managing-Senior-Counsel-Health100-Products-and-Services",
+   "salary": {
+    "min": 175100,
+    "max": 334750,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote/Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1097996EXTERNALENUS",
+   "req_id": "R1097996",
+   "title": "Senior Analyst - Pharmacy Product",
+   "location": "Woonsocket, Rhode Island, United States",
+   "location_detail": "One CVS Drive, Woonsocket, Rhode Island,United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-30T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1097996EXTERNALENUS/Senior-Analyst-Pharmacy-Product",
+   "salary": {
+    "min": 79310,
+    "max": 158620,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1113598EXTERNALENUS",
+   "req_id": "R1113598",
+   "title": "Vice President, Product Management & Enablement",
+   "location": "Work at Home, Rhode Island, United States",
+   "location_detail": "Work at Home, Rhode Island, United States",
+   "department": "Corporate",
+   "published_at": "2026-11-30T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1113598EXTERNALENUS/Vice-President-Product-Management-Enablement",
+   "salary": null,
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1067847EXTERNALENUS",
+   "req_id": "R1067847",
+   "title": "Senior Product Manager — Conversational AI for Care Navigation",
+   "location": "Boston, Massachusetts, United States",
+   "location_detail": "Work At Home, Boston, Massachusetts,United States; Work At Home, Providence, Rhode Island,United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-09T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1067847EXTERNALENUS/Senior-Product-Manager-Conversational-AI-for-Care-Navigation",
+   "salary": {
+    "min": 130295,
+    "max": 260590,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote/Hybrid",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1108238EXTERNALENUS",
+   "req_id": "R1108238",
+   "title": "Digital Product Senior Manager",
+   "location": "Work at Home, Texas, United States",
+   "location_detail": "Work at Home, Texas, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-12-03T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1108238EXTERNALENUS/Digital-Product-Senior-Manager",
+   "salary": {
+    "min": 118450,
+    "max": 236900,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1112580EXTERNALENUS",
+   "req_id": "R1112580",
+   "title": "Product Manager, Person Data Platform",
+   "location": "Work at Home, Texas, United States",
+   "location_detail": "Work at Home, Texas, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-11-30T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1112580EXTERNALENUS/Product-Manager-Person-Data-Platform",
+   "salary": {
+    "min": 92700,
+    "max": 185400,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  },
+  {
+   "job_id": "CVSCHLUSR1076817EXTERNALENUS",
+   "req_id": "R1076817",
+   "title": "Sr. Manager, Digital Product - Partner Channel Scheduling",
+   "location": "Work at Home, Texas, United States",
+   "location_detail": "Work at Home, Texas, United States",
+   "department": "Innovation and Technology",
+   "published_at": "2026-10-20T00:00:00.000+0000",
+   "updated_at": null,
+   "url": "https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1076817EXTERNALENUS/Sr-Manager-Digital-Product-Partner-Channel-Scheduling",
+   "salary": {
+    "min": 118450,
+    "max": 236900,
+    "currency": "USD",
+    "source": "description"
+   },
+   "_meta_text": "type: Full time workplace: Remote",
+   "_content_head": " We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one pers"
+  }
+ ]
+}
