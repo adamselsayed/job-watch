@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:46:19+00:00",
+  "generated_at": "2026-12-04T06:46:45+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -813,11 +813,13 @@
       "industry": "Outdoor & Recreation",
       "ats": "probe",
       "board": "outdoorsy",
+      "tokens": "outdoorsy, outdoorsyinc, outdoorsy-inc, roamly",
       "url": "https://www.outdoorsy.com/jobs",
-      "fetched_at": "2026-12-04T06:45:19+00:00",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden",
-      "tokens": "outdoorsy, outdoorsyinc, outdoorsy-inc, roamly"
+      "fetched_at": "2026-12-04T06:46:45+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "RVshare",
