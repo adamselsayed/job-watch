@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:44:24+00:00",
+  "generated_at": "2026-12-04T06:44:54+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -802,7 +802,11 @@
       "ats": "greenhouse",
       "board": "goprojobs",
       "url": "https://job-boards.greenhouse.io/goprojobs",
-      "status": "never fetched"
+      "fetched_at": "2026-12-04T06:44:54+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "Outdoorsy",
