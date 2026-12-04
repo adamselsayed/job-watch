@@ -409,6 +409,6 @@
   url: https://aurora.tech/careers
 
 - name: Garmin
-  ats: unknown
-  board: garmin
+  ats: jibe
+  board: careers.garmin.com
   url: https://careers.garmin.com/jobs
