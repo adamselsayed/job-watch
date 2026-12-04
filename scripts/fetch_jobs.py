@@ -1376,28 +1376,18 @@ def fetch_eightfold(company):
 
 
 def fetch_probe(company):
-    """TEMP: follow Nuxt chunks for the job-board API."""
-    def get(u):
-        req = urllib.request.Request(u, headers=_WD_HEADERS)
-        with _WD_OPENER.open(req, timeout=60) as r:
-            return r.read().decode("utf-8", "replace")
-    todo, done, hits = ["/_nuxt/N-KULpOO.js"], set(), []
-    while todo and len(done) < 80:
-        u = todo.pop(0)
-        if u in done:
-            continue
-        done.add(u)
+    """TEMP: read Aurora's Ashby org slug."""
+    req = urllib.request.Request(company["url"], headers=_WD_HEADERS)
+    with _WD_OPENER.open(req, timeout=60) as r:
+        h = r.read().decode("utf-8", "replace")
+    out = {"slug": re.findall(r'ashbyOrgSlug["\']?\s*[:=]\s*["\']([^"\']+)', h)}
+    for t in out["slug"][:3]:
         try:
-            js = get("https://aurora.tech" + u)
-        except Exception:
-            continue
-        for m in re.findall(r'["\'`]\./([A-Za-z0-9_\-]+\.js)["\'`]', js):
-            todo.append("/_nuxt/" + m)
-        for m in re.finditer(r'(job-board|jobBoard|job_board|positions|greenhouse|lever|ashby|workday|/api/[A-Za-z0-9/_\-]+|https://[a-z0-9.\-]+\.(?:io|com|co|tech)/[^"\'`\s]{0,60})', js):
-            ctx = js[max(0, m.start() - 120): m.end() + 120]
-            if re.search(r"positions|job", ctx, re.I):
-                hits.append(u.split("/")[-1] + ": " + ctx)
-    debug_dump(company, {"chunks": len(done), "hits": hits[:60]})
+            d = json.loads(urllib.request.urlopen(f"https://api.ashbyhq.com/posting-api/job-board/{t}", timeout=30).read())
+            out[t] = len(d.get("jobs", []))
+        except Exception as e:      # noqa: BLE001
+            out[t] = str(e)[:50]
+    debug_dump(company, out)
     return []
 
 
