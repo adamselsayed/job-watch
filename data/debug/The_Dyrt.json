@@ -1,0 +1,51 @@
+{
+ "count": 3,
+ "sample": {
+  "id": "7f5a982da427",
+  "friendly_id": "7f5a982da427-part-time-business-development-representative-fully-remote",
+  "name": "Part-Time Business Development Representative (Fully Remote)",
+  "url": "https://the-dyrt.breezy.hr/p/7f5a982da427-part-time-business-development-representative-fully-remote",
+  "published_date": "2026-09-16T15:03:37.037Z",
+  "type": {
+   "id": "partTime",
+   "name": "Part-Time"
+  },
+  "location": {
+   "country": {
+    "name": "United States",
+    "id": "US"
+   },
+   "primary": true,
+   "is_remote": true,
+   "remote_details": {
+    "value": "remote-location",
+    "label": "Fully remote, within chosen location(s)"
+   },
+   "name": "United States"
+  },
+  "department": "Sales",
+  "salary": "$20+ / hour",
+  "company": {
+   "name": "The Dyrt",
+   "logo_url": null,
+   "friendly_id": "the-dyrt",
+   "isMultipleLocationsEnabled": true
+  },
+  "locations": [
+   {
+    "country": {
+     "name": "United States",
+     "id": "US"
+    },
+    "primary": true,
+    "is_remote": true,
+    "remote_details": {
+     "value": "remote-location",
+     "label": "Fully remote, within chosen location(s)"
+    },
+    "name": "United States",
+    "id": "1afe39e2ae6b"
+   }
+  ]
+ }
+}

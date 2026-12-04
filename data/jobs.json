@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:45:19+00:00",
+  "generated_at": "2026-12-04T06:46:19+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -811,12 +811,33 @@
     {
       "name": "Outdoorsy",
       "industry": "Outdoor & Recreation",
-      "ats": "unknown",
+      "ats": "probe",
       "board": "outdoorsy",
       "url": "https://www.outdoorsy.com/jobs",
       "fetched_at": "2026-12-04T06:45:19+00:00",
       "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 403: Forbidden",
+      "tokens": "outdoorsy, outdoorsyinc, outdoorsy-inc, roamly"
+    },
+    {
+      "name": "RVshare",
+      "industry": "Outdoor & Recreation",
+      "ats": "unknown",
+      "board": "rvshare",
+      "url": "https://rvshare.com/careers",
+      "status": "never fetched"
+    },
+    {
+      "name": "The Dyrt",
+      "industry": "Outdoor & Recreation",
+      "ats": "breezy",
+      "board": "the-dyrt",
+      "url": "https://the-dyrt.breezy.hr/",
+      "fetched_at": "2026-12-04T06:46:19+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 3,
+      "matched": 0
     }
   ],
   "jobs": [
