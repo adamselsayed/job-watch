@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:54:53.489Z",
+  "updated_at": "2026-12-04T23:55:01.392Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3067,7 +3067,8 @@
       "ChargePoint",
       "BusRight",
       "General Motors",
-      "CVS Health"
+      "CVS Health",
+      "UPS"
     ],
     "tertiary": [
       "onX",
@@ -3120,7 +3121,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-04T23:54:51.977Z"
+    "at": "2026-12-04T23:54:59.881Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
