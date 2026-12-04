@@ -622,11 +622,9 @@
     <button class="chip" data-f="verify">Needs verifying</button>
     <label><input type="checkbox" id="showClosed"> show recently closed</label>
     <span class="gchips" title="Filter by sidebar group">
-      <button class="chip gchip on" data-g="all">Any group</button>
-      <button class="chip gchip" data-g="primary">★ Primary</button>
-      <button class="chip gchip" data-g="general">☆ Secondary</button>
-      <button class="chip gchip" data-g="tertiary">◇ Tertiary</button>
-      <button class="chip gchip" data-g="out">○ Out of Network</button>
+      <button class="chip gchip on" data-g="all">Any company</button>
+      <button class="chip gchip" data-g="starred">★ Starred</button>
+      <label>industry <select id="indFilter" style="max-width:220px"><option value="">All industries</option></select></label>
     </span>
     <span class="spacer" style="flex:1"></span>
     <label>sort <select id="sort">
@@ -647,7 +645,7 @@
     Remote status comes from the posting's location, then its metadata, then its description; anything inferred from the description or not found at all is flagged.
     The daily sweep runs at 6 AM Pacific via GitHub Actions. <strong>Pull now</strong> reads the company's live job board straight from your browser and shows anything the sweep hasn't recorded yet as <span class="badge b-live">live</span>.
     Edit <code>companies.yml</code> in the repo to add companies.
-    <br><strong>Primary / Secondary / Tertiary / Out of Network</strong>: drag companies between the sidebar groups (or tap the ★ ☆ ◇ ○ symbol to cycle). New companies start in Secondary; Out of Network is for companies where you have no one to refer you. The grouping is saved with your Applied/Archive marks.
+    <br><strong>Starred / industries</strong>: the sidebar lists companies by industry (set with <code>industry:</code> in <code>companies.yml</code>). Drag a company into <strong>Starred</strong> at the top (or tap its ☆) to star it, drag inside Starred to reorder, and drag it back out (or tap ★) to return it to its industry. Starred is saved with your Applied/Archive marks.
     <br><strong>Bulk moves</strong>: tick the checkboxes (or the header box for all shown), then use the bar that appears or drag the checked rows onto the Open / Applied / Archive tab.
     <br><strong>Compare</strong>: use the balance-scale button at the right of any role (next to Applied / Archive) to add or remove it, up to 25, then open <strong>Compare</strong> (top right; the bubble shows how many roles are saved) to line up salary, bonus, equity and total pay. The list is saved with your Applied/Archive marks.
     <br><strong>Applied / Archive</strong> are saved in this browser and, with <strong>Sync</strong> turned on (top right), to <code>data/marks.json</code> in the repo so they follow you across devices. A role you've filed stays filed; if the company reposts it under a new listing ID it shows up as new again.
@@ -665,7 +663,7 @@
   let liveExtra = {};           // company -> array of live-only jobs
   let liveAt = {};              // company -> ISO time of last live pull
   let filter = 'all';
-  let groupFilter = 'all';      // all | primary | general (shown as Secondary) | tertiary | out  (sidebar group of the role's company)
+  let groupFilter = 'all';      // all | starred | ind:<industry>  (sidebar group of the role's company)
   let query = '';
   let lastVisit = null;         // ISO of the previous visit (comparison point)
 
@@ -824,9 +822,9 @@
     catch (e) { syncStatus('err', 'Sync error'); toast(`Could not reach the repo: ${e.message}`); }
   });
   }
-  // Sidebar groups (Primary / Secondary / Tertiary / Out of Network): user-ordered lists, stored with the marks and synced
-  // the same way. Secondary (internal key "general") is everything not in another group, so new companies land there.
-  // Backward-compatible with the older { names, at } "primary" shape.
+  // Sidebar: Starred (user-ordered, stored under the older "primary" key so existing marks.json keeps working) on top,
+  // then every other company grouped by its industry from companies.yml. The old tertiary / out / general lists are
+  // still carried along untouched so nothing synced earlier is lost. Backward-compatible with the { names, at } shape.
   // collapsed = group keys folded shut in the sidebar; saved and synced with the groups.
   let groups = { primary: [], tertiary: [], out: [], collapsed: [], at: '' };
   const normGroups = g => g && Array.isArray(g.names) ? { primary: g.names, tertiary: [], out: [], collapsed: [], at: g.at || '' }
@@ -834,10 +832,8 @@
   try { groups = normGroups(JSON.parse(localStorage.getItem('jobwatch.groups') || 'null')) || normGroups(JSON.parse(localStorage.getItem('jobwatch.primary') || 'null')) || groups; } catch (e) {}
   const saveGroups = () => { try { localStorage.setItem('jobwatch.groups', JSON.stringify(groups)); } catch (e) {} };
   // general = the order you've dragged Secondary into (new companies still land at the end of Secondary)
-  function setGroups(primary, tertiary, out, general = groups.general || []) {
-    const p = [...new Set(primary)], t = [...new Set(tertiary)].filter(n => !p.includes(n)), o = [...new Set(out)].filter(n => !p.includes(n) && !t.includes(n));
-    const g = [...new Set(general)].filter(n => !p.includes(n) && !t.includes(n) && !o.includes(n));
-    groups = { primary: p, tertiary: t, out: o, general: g, collapsed: groups.collapsed || [], at: new Date().toISOString() }; saveGroups(); render(); scheduleSync();
+  function setStarred(list) {
+    groups = { ...groups, primary: [...new Set(list)], at: new Date().toISOString() }; saveGroups(); render(); scheduleSync();
   }
   function toggleCollapsed(key) {
     const c = new Set(groups.collapsed || []); c.has(key) ? c.delete(key) : c.add(key);
@@ -1150,11 +1146,13 @@
   const isWeek = j => (Date.now() - new Date(j.published_at || j.first_seen)) < 7 * 86400000;
   const needsVerify = j => j.us !== true || j.remote === 'unknown' || j.remote_confidence === 'low';
 
-  const companyGroup = name => groups.primary.includes(name) ? 'primary' : groups.tertiary.includes(name) ? 'tertiary' : groups.out.includes(name) ? 'out' : 'general';
+  const industryOf = name => ((data.companies.find(c => c.name === name) || {}).industry || '').trim() || 'Other';
+  const groupMatches = name => groupFilter === 'all' ? true : groupFilter === 'starred' ? groups.primary.includes(name)
+    : groupFilter.startsWith('ind:') ? industryOf(name) === groupFilter.slice(4) : true;
   function visible(j, sec) {
     if (!titleMatches(j.title)) return false;      // rules apply to saved data too, not just new pulls
     if (markOf(j) !== sec) return false;
-    if (groupFilter !== 'all' && companyGroup(j.company) !== groupFilter) return false;
+    if (!groupMatches(j.company)) return false;
     if (sec === 'open' && j.status === 'closed' && !$('#showClosed').checked) return false;
     if (filter === 'new' && !isNew(j)) return false;
     if (filter === 'remote' && j.remote !== 'remote') return false;
@@ -1682,35 +1680,37 @@
     };
     const manual = data.companies.filter(c => c.ats === 'manual').map(c => c.name);
     const known = new Set(data.companies.filter(c => c.ats !== 'manual').map(c => c.name));
-    const prim = groups.primary.filter(n => known.has(n));
-    const ter = groups.tertiary.filter(n => known.has(n) && !prim.includes(n));
-    const out = groups.out.filter(n => known.has(n) && !prim.includes(n) && !ter.includes(n));
-    const genOrder = groups.general || [];
-    const gen = data.companies.filter(c => c.ats !== 'manual').map(c => c.name).filter(n => !prim.includes(n) && !ter.includes(n) && !out.includes(n))
-      .map((n, i) => [n, genOrder.includes(n) ? genOrder.indexOf(n) : 1e6 + i]).sort((a, b) => a[1] - b[1]).map(x => x[0]);
-    const grpOf = n => prim.includes(n) ? 'primary' : ter.includes(n) ? 'tertiary' : out.includes(n) ? 'out' : 'general';
-    // symbol cycles Primary -> Secondary -> Tertiary -> Out of Network -> Primary (tap fallback for touch screens)
-    const NEXT = { primary: 'general', general: 'tertiary', tertiary: 'out', out: 'primary' };
-    const STAR = { primary: ['★', 'Move to Secondary'], general: ['☆', 'Move to Tertiary'], tertiary: ['◇', 'Move to Out of Network'], out: ['○', 'Move to Primary'] };
-    const cItem = n => { const c = data.companies.find(x => x.name === n); const [glyph, tip] = STAR[grpOf(n)];
+    const star = groups.primary.filter(n => known.has(n));
+    // industries: alphabetical, "Other" last; companies alphabetical inside each
+    const byInd = {};
+    data.companies.filter(c => c.ats !== 'manual' && !star.includes(c.name)).forEach(c => (byInd[industryOf(c.name)] ||= []).push(c.name));
+    const inds = Object.keys(byInd).sort((x, y) => (x === 'Other') - (y === 'Other') || x.localeCompare(y));
+    inds.forEach(k => byInd[k].sort((x, y) => x.localeCompare(y)));
+    const isStar = n => star.includes(n);
+    const cItem = n => { const c = data.companies.find(x => x.name === n); const on = isStar(n);
       return item(n, n, jobs.filter(j => j.company === n), (c.status === 'error' ? '<span class="er" title="fetch failed in last sweep">⚠</span>' : '') +
-        `<span class="star" data-star="${escapeHtml(n)}" title="${tip}">${glyph}</span>`); };
+        `<span class="star" data-star="${escapeHtml(n)}" title="${on ? `Unstar (back to ${escapeHtml(industryOf(n))})` : 'Star'}">${on ? '★' : '☆'}</span>`); };
     const isCol = k => (groups.collapsed || []).includes(k);
     // Manual Pulls Only: boards that block automated reads. Fixed group (not draggable), links out to the careers page.
     const mSection = () => { const col = isCol('manual');
       return `<button type="button" class="nh tog" data-tog="manual" aria-expanded="${!col}" title="These boards block automated access, so check them yourself">` +
         `<span class="car">▾</span>Manual Pulls Only<span class="gc">${col ? `<span>${manual.length}</span>` : ''}</span></button>` +
         `<div class="grp manual${col ? ' collapsed' : ''}" data-mgrp="manual">${manual.map(n => `<button class="${selected === n ? 'on' : ''}" data-name="${escapeHtml(n)}"><span class="nm">${escapeHtml(n)}</span><span class="cnt" title="check manually">↗</span></button>`).join('')}</div>`; };
-    const section = (key, label, names, tip = '') => {
+    const section = (key, label, names, tip = '', hint = '') => {
       const open = names.flatMap(n => cnt(jobs.filter(j => j.company === n))), nw = open.filter(isNew).length, col = isCol(key);
-      return `<button type="button" class="nh tog" data-tog="${key}" aria-expanded="${!col}"${tip ? ` title="${tip}"` : ''}>` +
+      return `<button type="button" class="nh tog" data-tog="${escapeHtml(key)}" aria-expanded="${!col}"${tip ? ` title="${tip}"` : ''}>` +
         `<span class="car">▾</span>${label}<span class="gc">${col && nw ? `<span class="nb" title="new since your last visit">${nw}</span>` : ''}${col ? `<span title="${names.length} compan${names.length === 1 ? 'y' : 'ies'}, ${open.length} open roles not yet triaged">${open.length}</span>` : ''}</span></button>` +
-        `<div class="grp${col ? ' collapsed' : ''}" data-grp="${key}">${names.length ? names.map(cItem).join('') : '<div class="hint">Drag companies here</div>'}</div>`;
+        `<div class="grp${col ? ' collapsed' : ''}" data-grp="${escapeHtml(key)}">${names.length ? names.map(cItem).join('') : `<div class="hint">${hint || 'Drag companies here'}</div>`}</div>`;
     };
     side.innerHTML = `<div class="nh">Companies</div>` + item('*', 'All companies', jobs) + `<hr>` +
-      section('primary', 'Primary', prim) + section('general', 'Secondary', gen) + section('tertiary', 'Tertiary', ter) +
-      section('out', 'Out of Network', out, 'Companies where you have no contact who can refer you') +
+      section('primary', '★ Starred', star, 'Your top companies: drag here or tap ☆ to star', 'Drag companies here to star them') +
+      inds.map(k => section('ind:' + k, escapeHtml(k), byInd[k])).join('') +
       (manual.length ? mSection() : '');
+    // industry filter options follow whatever industries the data has (manual-pull companies included)
+    const sel = $('#indFilter'), allInds = [...new Set(data.companies.map(c => industryOf(c.name)))].sort((x, y) => (x === 'Other') - (y === 'Other') || x.localeCompare(y));
+    const want = '<option value="">All industries</option>' + allInds.map(k => `<option value="ind:${escapeHtml(k)}">${escapeHtml(k)}</option>`).join('');
+    if (sel.dataset.opts !== want) { sel.innerHTML = want; sel.dataset.opts = want; }
+    sel.value = groupFilter.startsWith('ind:') ? groupFilter : '';
     side.querySelectorAll('.tog').forEach(t => {
       t.addEventListener('click', () => toggleCollapsed(t.dataset.tog));
       if (t.dataset.tog === 'manual') return;
@@ -1726,14 +1726,15 @@
     }));
     // star = tap/click fallback for touch screens
     const moveTo = (n, grp, beforeName) => {
-      const lists = { primary: prim.filter(x => x !== n), tertiary: ter.filter(x => x !== n), out: out.filter(x => x !== n), general: gen.filter(x => x !== n) };
-      const L = lists[grp];
-      if (L) { const i = beforeName ? L.indexOf(beforeName) : -1; L.splice(i < 0 ? L.length : i, 0, n); }
-      setGroups(lists.primary, lists.tertiary, lists.out, lists.general);
+      // dropping into Starred stars it (at the drop line); dropping into any industry group unstars it
+      const L = star.filter(x => x !== n);
+      if (grp === 'primary') { const i = beforeName ? L.indexOf(beforeName) : -1; L.splice(i < 0 ? L.length : i, 0, n); }
+      else if (!isStar(n)) return;
+      setStarred(L);
     };
     side.querySelectorAll('.star').forEach(st => st.addEventListener('click', e => { e.stopPropagation(); const n = e.currentTarget.dataset.star;
-      moveTo(n, NEXT[grpOf(n)]); }));
-    // drag & drop between the two groups (and reorder inside Primary)
+      moveTo(n, isStar(n) ? 'ind' : 'primary'); }));
+    // drag & drop: into / out of Starred, and reorder inside Starred
     let dragName = null;
     side.querySelectorAll('.grp:not(.manual) button').forEach(b => {
       b.draggable = true;
@@ -1774,11 +1775,14 @@
   document.querySelectorAll('.chip:not(.gchip)').forEach(b => b.addEventListener('click', () => {
     document.querySelectorAll('.chip:not(.gchip)').forEach(x => x.classList.remove('on')); b.classList.add('on'); filter = b.dataset.f; render();
   }));
-  document.querySelectorAll('.gchip').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.gchip').forEach(x => x.classList.remove('on')); b.classList.add('on'); groupFilter = b.dataset.g;
-    try { localStorage.setItem('jobwatch.groupFilter', groupFilter); } catch (_) {} render();
-  }));
-  try { const gf = localStorage.getItem('jobwatch.groupFilter'); if (gf) { groupFilter = gf; document.querySelectorAll('.gchip').forEach(x => x.classList.toggle('on', x.dataset.g === gf)); } } catch (_) {}
+  const setGroupFilter = gf => {
+    groupFilter = gf; document.querySelectorAll('.gchip').forEach(x => x.classList.toggle('on', x.dataset.g === gf));
+    $('#indFilter').value = gf.startsWith('ind:') ? gf : '';
+    try { localStorage.setItem('jobwatch.groupFilter', gf); } catch (_) {}
+  };
+  document.querySelectorAll('.gchip').forEach(b => b.addEventListener('click', () => { setGroupFilter(b.dataset.g); render(); }));
+  $('#indFilter').addEventListener('change', e => { setGroupFilter(e.target.value || 'all'); render(); });
+  try { const gf = localStorage.getItem('jobwatch.groupFilter'); if (gf === 'starred' || (gf || '').startsWith('ind:')) setGroupFilter(gf); else if (gf === 'primary') setGroupFilter('starred'); } catch (_) {}
   $('#q').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); render(); });
   $('#showClosed').addEventListener('change', render);
   wireSync();

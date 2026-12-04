@@ -4,6 +4,7 @@
 #   ats:   greenhouse | lever | ashby | smartrecruiters | workday | phenom | jobvite | rippling | bamboohr | workable | avature | eightfold | manual | jibe | oracle | talentbrew   (the job-board system the company uses)
 #   board: the company's board token (the slug in its job-board URL)
 #   url:   the public careers page (for reference / linking)
+#   industry: the sidebar industry group the company is listed under (e.g. Healthcare); companies without one go under "Other"
 #   country: US   (optional) treat locations with no country stated (e.g. "Remote") as US for this company
 #   exclude: word, word   (optional) extra standalone title words to drop for this company only (e.g. retail "Product Guide" roles)
 #
@@ -36,51 +37,61 @@
 # (GitHub Actions also runs it automatically every morning.)
 
 - name: Samsara
+  industry: Fleet, Logistics & Mobility
   ats: greenhouse
   board: samsara
   url: https://www.samsara.com/company/careers/roles
 
 - name: Motive
+  industry: Fleet, Logistics & Mobility
   ats: greenhouse
   board: gomotive
   url: https://gomotive.com/company/careers/jobs/
 
 - name: Toast
+  industry: Enterprise Software & Cloud
   ats: greenhouse
   board: toast
   url: https://careers.toasttab.com/jobs/search
 
 - name: Experian
+  industry: Fintech & Data
   ats: smartrecruiters
   board: Experian
   url: https://jobs.experian.com/jobs
 
 - name: Komodo Health
+  industry: Healthcare
   ats: greenhouse
   board: komodohealth
   url: https://job-boards.greenhouse.io/komodohealth
 
 - name: ServiceNow
+  industry: Enterprise Software & Cloud
   ats: smartrecruiters
   board: ServiceNow
   url: https://careers.servicenow.com/
 
 - name: Thumbtack
+  industry: Home Services & Local Marketplaces
   ats: ashby
   board: thumbtack
   url: https://careers.thumbtack.com/jobs
 
 - name: ChargePoint
+  industry: Automotive & EV
   ats: greenhouse
   board: chargepoint
   url: https://www.chargepoint.com/about/opportunities
 
 - name: Life360
+  industry: Consumer Apps & Products
   ats: greenhouse
   board: life360
   url: https://www.life360.com/open-positions
 
 - name: Hitachi
+  industry: Industrial, Ag & Aerospace
   ats: workday
   board: hitachi.wd1/hitachi
   # Hitachi's group-wide Workday board, i.e. the R-numbered jobs on careers.hitachi.com (Vantara, Digital Services,
@@ -91,258 +102,308 @@
   url: https://careers.hitachi.com/jobs
 
 - name: Smartsheet
+  industry: Enterprise Software & Cloud
   ats: greenhouse
   board: smartsheet
   url: https://www.smartsheet.com/careers-list
 
 - name: Virgin Galactic
+  industry: Industrial, Ag & Aerospace
   ats: phenom
   board: vgcareers.virgingalactic.com/global/en
   url: https://vgcareers.virgingalactic.com/global/en/
 
 - name: Cognition
+  industry: AI & Semiconductors
   ats: ashby
   board: cognition
   url: https://cognition.com/careers
 
 - name: AMN Healthcare
+  industry: Healthcare
   ats: workday
   board: amn.wd1/AMN_Careers
   url: https://www.amncareers.com/careers/
 
 - name: Housecall Pro
+  industry: Home Services & Local Marketplaces
   ats: greenhouse
   board: housecall
   url: https://www.housecallpro.com/careers/
 
 - name: Serve Robotics
+  industry: Autonomy & Robotics
   ats: ashby
   board: serverobotics
   url: https://www.serverobotics.com/careers
 
 - name: NVIDIA
+  industry: AI & Semiconductors
   ats: workday
   board: nvidia.wd5/NVIDIAExternalCareerSite
   url: https://jobs.nvidia.com/careers
 
 - name: EVgo
+  industry: Automotive & EV
   ats: rippling
   board: evgo-careers
   country: US
   url: https://evgo.com/company/careers/#open_positions
 
 - name: Nextdoor
+  industry: Home Services & Local Marketplaces
   ats: greenhouse
   board: nextdoor
   url: https://about.nextdoor.com/careers-list/
 
 - name: Taskrabbit
+  industry: Home Services & Local Marketplaces
   ats: greenhouse
   board: taskrabbit
   url: https://www.taskrabbit.com/careers
 
 - name: Angi
+  industry: Home Services & Local Marketplaces
   ats: ashby
   board: angi
   url: https://www.angi.com/careers/jobs
 
 - name: Care.com
+  industry: Home Services & Local Marketplaces
   ats: smartrecruiters
   board: Carecom1
   url: https://www.care.com/careers
 
 - name: Yelp
+  industry: Home Services & Local Marketplaces
   ats: phenom
   board: www.yelp.careers/us/en
   url: https://www.yelp.careers/us/en/search-results
 
 - name: Aya Healthcare
+  industry: Healthcare
   ats: greenhouse
   board: ayahealthcare
   url: https://www.ayahealthcare.com/corporate-careers/jobs/
 
 - name: CHG Healthcare
+  industry: Healthcare
   ats: workday
   board: chghealthcare.wd1/External
   url: https://chghealthcare.wd1.myworkdayjobs.com/External
 
 - name: Jackson Healthcare
+  industry: Healthcare
   ats: workday
   board: jacksonhealthcare.wd1/careers-jacksonhealthcare
   url: https://jacksonhealthcare.com/careers/search-apply/
 
 - name: DoorDash
+  industry: Home Services & Local Marketplaces
   ats: greenhouse
   board: doordashusa
   url: https://careersatdoordash.com/job-search/
 
 - name: AutoNation
+  industry: Automotive & EV
   ats: phenom
   board: careers.autonation.com/us/en
   url: https://careers.autonation.com/us/en/search-results
 
 - name: CWX
+  industry: Enterprise Software & Cloud
   ats: bamboohr
   board: cwx
   url: https://cwx.ai/careers#roles
 
 - name: Rivian
+  industry: Automotive & EV
   ats: jibe
   board: careers.rivian.com
   exclude: guide, advisor, specialist   # showroom / retail "Product Guide" roles
   url: https://careers.rivian.com/careers-home/jobs
 
 - name: Rivian & VW Group Technologies
+  industry: Automotive & EV
   ats: ashby
   board: rivianvw.tech
   url: https://jobs.ashbyhq.com/rivianvw.tech
 
 - name: Ford
+  industry: Automotive & EV
   ats: talentbrew
   board: www.careers.ford.com/en
   url: https://www.careers.ford.com/en/search-jobs
 
 - name: Curri
+  industry: Fleet, Logistics & Mobility
   ats: ashby
   board: curri
   url: https://www.curri.com/careers
 
 - name: FieldAI
+  industry: Autonomy & Robotics
   ats: lever
   board: field-ai
   url: https://www.fieldai.com/careers
 
 - name: General Motors
+  industry: Automotive & EV
   ats: workday
   board: generalmotors.wd5/Careers_GM
   url: https://search-careers.gm.com/en/jobs/
 
 - name: Fleetio
+  industry: Fleet, Logistics & Mobility
   ats: greenhouse
   board: fleetio
   url: https://www.fleetio.com/careers/apply
 
 - name: Hertz
+  industry: Fleet, Logistics & Mobility
   ats: oracle
   board: fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1
   link: https://jobs.hertzcareers.com/#en/sites/CX_1/job/{id}
   url: https://jobs.hertzcareers.com/#en/sites/CX_1/jobs
 
 - name: Oro Mobility
+  industry: Fleet, Logistics & Mobility
   ats: oracle
   board: fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001
   url: https://fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs
 
 - name: GlobalLogic
+  industry: Enterprise Software & Cloud
   ats: globallogic
   board: globallogic.com
   url: https://www.globallogic.com/career-search-page/
 
 - name: Scout Motors
+  industry: Automotive & EV
   ats: greenhouse
   board: scoutmotors
   url: https://job-boards.greenhouse.io/scoutmotors
 
 - name: Waabi
+  industry: Autonomy & Robotics
   ats: lever
   board: waabi
   url: https://jobs.lever.co/waabi
 
 - name: LawnStarter
+  industry: Home Services & Local Marketplaces
   ats: workable
   board: lawnstarter
   url: https://apply.workable.com/lawnstarter/
 
 - name: Cisco
+  industry: Enterprise Software & Cloud
   ats: phenom
   board: careers.cisco.com/global/en
   url: https://careers.cisco.com/global/en/search-results
 
 
 - name: Auction.com
+  industry: Fintech & Data
   ats: manual   # Dayforce: its job search blocks automated access
   board: auction
   url: https://jobs.dayforcehcm.com/en-US/auction/CANDIDATEPORTAL
 
 - name: FedEx
+  industry: Fleet, Logistics & Mobility
   ats: manual   # Paradox: its job search blocks automated access
   board: fedex
   url: https://careers.fedex.com/jobs?keyword=product
 
 - name: UPS
+  industry: Fleet, Logistics & Mobility
   ats: phenom
   board: www.jobs-ups.com/us/en
   url: https://www.jobs-ups.com/us/en/search-results
 
 - name: Onfleet
+  industry: Fleet, Logistics & Mobility
   ats: rippling
   board: onfleet-careers
   url: https://onfleet.com/careers#positions_section
 
 - name: BD
+  industry: Healthcare
   ats: talentbrew
   board: jobs.bd.com/en
   url: https://jobs.bd.com/en/search-jobs
 
 - name: Honor
+  industry: Healthcare
   ats: greenhouse
   board: honor
   url: https://www.honorcare.com/honor-careers/#joblist
 
 - name: Platform Science
+  industry: Fleet, Logistics & Mobility
   ats: greenhouse
   board: platformscience
   url: https://www.platformscience.com/jobs
 
 - name: Siemens
+  industry: Industrial, Ag & Aerospace
   ats: avature
   board: jobs.siemens.com/en_US/externaljobs
   url: https://jobs.siemens.com/en_US/externaljobs
   keyword: product United States   # Avature ANDs search words and matches location, so this keeps it to US postings
 
 - name: Siemens Healthineers
+  industry: Healthcare
   ats: phenom
   board: careers.siemens-healthineers.com/global/en
   url: https://careers.siemens-healthineers.com/global/en/search-results
 
 - name: Propel
+  industry: Fintech & Data
   ats: ashby
   board: propel
   url: https://jobs.ashbyhq.com/propel
 
 - name: BusRight
+  industry: Fleet, Logistics & Mobility
   ats: workable
   board: busright
   url: https://apply.workable.com/busright/#jobs
 
 - name: LEGO
+  industry: Consumer Apps & Products
   ats: workday
   board: lego.wd103/LEGO_External
   url: https://www.lego.com/en-us/careers/search
 
 - name: onX
+  industry: Consumer Apps & Products
   ats: greenhouse
   board: onxmaps
   url: https://www.onxmaps.com/join-our-team
 
 - name: Blue River Technology
+  industry: Autonomy & Robotics
   ats: greenhouse
   board: bluerivertech
   url: https://www.bluerivertechnology.com/careers/open-positions/
 
 - name: John Deere
+  industry: Industrial, Ag & Aerospace
   ats: eightfold
   board: careers.deere.com
   domain: johndeere.com
   url: https://careers.deere.com/careers
 
 - name: CVS Health
+  industry: Healthcare
   ats: phenom
   board: jobs.cvshealth.com/us/en
   url: https://jobs.cvshealth.com/us/en/corporate-jobs
   keyword: product   # board has 10k+ jobs; search "product" instead of scanning everything
 
 - name: Aurora
+  industry: Autonomy & Robotics
   ats: ashby
   board: aurora-operations-inc
   url: https://aurora.tech/careers

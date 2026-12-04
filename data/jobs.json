@@ -28,7 +28,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 295,
-      "matched": 10
+      "matched": 10,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "Motive",
@@ -39,7 +40,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 191,
-      "matched": 6
+      "matched": 6,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "Toast",
@@ -50,7 +52,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 285,
-      "matched": 5
+      "matched": 5,
+      "industry": "Enterprise Software & Cloud"
     },
     {
       "name": "Experian",
@@ -61,7 +64,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 410,
-      "matched": 5
+      "matched": 5,
+      "industry": "Fintech & Data"
     },
     {
       "name": "Komodo Health",
@@ -72,7 +76,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 18,
-      "matched": 1
+      "matched": 1,
+      "industry": "Healthcare"
     },
     {
       "name": "ServiceNow",
@@ -83,7 +88,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 538,
-      "matched": 15
+      "matched": 15,
+      "industry": "Enterprise Software & Cloud"
     },
     {
       "name": "Thumbtack",
@@ -94,7 +100,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 44,
-      "matched": 2
+      "matched": 2,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "ChargePoint",
@@ -105,7 +112,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 45,
-      "matched": 2
+      "matched": 2,
+      "industry": "Automotive & EV"
     },
     {
       "name": "Life360",
@@ -116,7 +124,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 30,
-      "matched": 4
+      "matched": 4,
+      "industry": "Consumer Apps & Products"
     },
     {
       "name": "Hitachi",
@@ -129,7 +138,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 14,
-      "matched": 14
+      "matched": 14,
+      "industry": "Industrial, Ag & Aerospace"
     },
     {
       "name": "Smartsheet",
@@ -140,7 +150,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 86,
-      "matched": 4
+      "matched": 4,
+      "industry": "Enterprise Software & Cloud"
     },
     {
       "name": "Virgin Galactic",
@@ -151,7 +162,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 68,
-      "matched": 3
+      "matched": 3,
+      "industry": "Industrial, Ag & Aerospace"
     },
     {
       "name": "Cognition",
@@ -162,7 +174,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 120,
-      "matched": 2
+      "matched": 2,
+      "industry": "AI & Semiconductors"
     },
     {
       "name": "AMN Healthcare",
@@ -173,7 +186,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 0,
-      "matched": 0
+      "matched": 0,
+      "industry": "Healthcare"
     },
     {
       "name": "Housecall Pro",
@@ -184,7 +198,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 45,
-      "matched": 6
+      "matched": 6,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "Serve Robotics",
@@ -195,7 +210,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 13,
-      "matched": 2
+      "matched": 2,
+      "industry": "Autonomy & Robotics"
     },
     {
       "name": "NVIDIA",
@@ -206,7 +222,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 55,
-      "matched": 49
+      "matched": 49,
+      "industry": "AI & Semiconductors"
     },
     {
       "name": "EVgo",
@@ -218,7 +235,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 15,
-      "matched": 0
+      "matched": 0,
+      "industry": "Automotive & EV"
     },
     {
       "name": "Nextdoor",
@@ -229,7 +247,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 25,
-      "matched": 1
+      "matched": 1,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "Taskrabbit",
@@ -240,7 +259,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 19,
-      "matched": 2
+      "matched": 2,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "Angi",
@@ -251,7 +271,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 24,
-      "matched": 0
+      "matched": 0,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "Care.com",
@@ -262,7 +283,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 52,
-      "matched": 2
+      "matched": 2,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "Yelp",
@@ -273,7 +295,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 62,
-      "matched": 0
+      "matched": 0,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "Aya Healthcare",
@@ -284,7 +307,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 57,
-      "matched": 2
+      "matched": 2,
+      "industry": "Healthcare"
     },
     {
       "name": "CHG Healthcare",
@@ -295,7 +319,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 2,
-      "matched": 2
+      "matched": 2,
+      "industry": "Healthcare"
     },
     {
       "name": "Jackson Healthcare",
@@ -306,7 +331,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 1,
-      "matched": 1
+      "matched": 1,
+      "industry": "Healthcare"
     },
     {
       "name": "DoorDash",
@@ -317,7 +343,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 395,
-      "matched": 7
+      "matched": 7,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "AutoNation",
@@ -328,7 +355,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 688,
-      "matched": 4
+      "matched": 4,
+      "industry": "Automotive & EV"
     },
     {
       "name": "CWX",
@@ -339,7 +367,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 3,
-      "matched": 0
+      "matched": 0,
+      "industry": "Enterprise Software & Cloud"
     },
     {
       "name": "Rivian",
@@ -351,7 +380,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 547,
-      "matched": 8
+      "matched": 8,
+      "industry": "Automotive & EV"
     },
     {
       "name": "Rivian & VW Group Technologies",
@@ -362,7 +392,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 168,
-      "matched": 3
+      "matched": 3,
+      "industry": "Automotive & EV"
     },
     {
       "name": "Ford",
@@ -373,7 +404,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 669,
-      "matched": 26
+      "matched": 26,
+      "industry": "Automotive & EV"
     },
     {
       "name": "Curri",
@@ -384,7 +416,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 34,
-      "matched": 2
+      "matched": 2,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "FieldAI",
@@ -395,7 +428,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 70,
-      "matched": 2
+      "matched": 2,
+      "industry": "Autonomy & Robotics"
     },
     {
       "name": "General Motors",
@@ -406,7 +440,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 10,
-      "matched": 8
+      "matched": 8,
+      "industry": "Automotive & EV"
     },
     {
       "name": "Fleetio",
@@ -417,7 +452,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 17,
-      "matched": 0
+      "matched": 0,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "Hertz",
@@ -429,7 +465,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 152,
-      "matched": 2
+      "matched": 2,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "Oro Mobility",
@@ -440,7 +477,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 2,
-      "matched": 0
+      "matched": 0,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "GlobalLogic",
@@ -451,7 +489,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 18,
-      "matched": 0
+      "matched": 0,
+      "industry": "Enterprise Software & Cloud"
     },
     {
       "name": "Scout Motors",
@@ -462,7 +501,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 198,
-      "matched": 5
+      "matched": 5,
+      "industry": "Automotive & EV"
     },
     {
       "name": "Waabi",
@@ -473,7 +513,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 76,
-      "matched": 2
+      "matched": 2,
+      "industry": "Autonomy & Robotics"
     },
     {
       "name": "LawnStarter",
@@ -484,7 +525,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 26,
-      "matched": 6
+      "matched": 6,
+      "industry": "Home Services & Local Marketplaces"
     },
     {
       "name": "Cisco",
@@ -495,7 +537,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 1394,
-      "matched": 19
+      "matched": 19,
+      "industry": "Enterprise Software & Cloud"
     },
     {
       "name": "Auction.com",
@@ -506,7 +549,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 0,
-      "matched": 0
+      "matched": 0,
+      "industry": "Fintech & Data"
     },
     {
       "name": "FedEx",
@@ -517,7 +561,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 0,
-      "matched": 0
+      "matched": 0,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "UPS",
@@ -528,7 +573,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 3578,
-      "matched": 2
+      "matched": 2,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "Onfleet",
@@ -539,7 +585,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 15,
-      "matched": 1
+      "matched": 1,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "BD",
@@ -550,7 +597,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 1041,
-      "matched": 17
+      "matched": 17,
+      "industry": "Healthcare"
     },
     {
       "name": "Honor",
@@ -561,7 +609,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 15,
-      "matched": 1
+      "matched": 1,
+      "industry": "Healthcare"
     },
     {
       "name": "Platform Science",
@@ -572,7 +621,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 24,
-      "matched": 0
+      "matched": 0,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "Siemens",
@@ -584,7 +634,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 425,
-      "matched": 29
+      "matched": 29,
+      "industry": "Industrial, Ag & Aerospace"
     },
     {
       "name": "Siemens Healthineers",
@@ -595,7 +646,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 975,
-      "matched": 15
+      "matched": 15,
+      "industry": "Healthcare"
     },
     {
       "name": "Propel",
@@ -606,7 +658,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 5,
-      "matched": 2
+      "matched": 2,
+      "industry": "Fintech & Data"
     },
     {
       "name": "BusRight",
@@ -617,7 +670,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 5,
-      "matched": 1
+      "matched": 1,
+      "industry": "Fleet, Logistics & Mobility"
     },
     {
       "name": "LEGO",
@@ -628,7 +682,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 1,
-      "matched": 0
+      "matched": 0,
+      "industry": "Consumer Apps & Products"
     },
     {
       "name": "onX",
@@ -639,7 +694,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 33,
-      "matched": 3
+      "matched": 3,
+      "industry": "Consumer Apps & Products"
     },
     {
       "name": "Blue River Technology",
@@ -650,7 +706,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 13,
-      "matched": 2
+      "matched": 2,
+      "industry": "Autonomy & Robotics"
     },
     {
       "name": "John Deere",
@@ -662,7 +719,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 107,
-      "matched": 3
+      "matched": 3,
+      "industry": "Industrial, Ag & Aerospace"
     },
     {
       "name": "CVS Health",
@@ -674,7 +732,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 931,
-      "matched": 23
+      "matched": 23,
+      "industry": "Healthcare"
     },
     {
       "name": "Aurora",
@@ -685,7 +744,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 79,
-      "matched": 2
+      "matched": 2,
+      "industry": "Autonomy & Robotics"
     }
   ],
   "jobs": [
