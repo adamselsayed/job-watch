@@ -1398,8 +1398,11 @@ def fetch_probe(company):
         out["n"] = len(lst)
         out["item_keys"] = list(lst[0].keys()) if lst else []
         out["items"] = [{k: (v if not isinstance(v, (dict, list)) or k in ("locations", "location", "workplaces", "team", "tags") else "...") for k, v in it.items() if k != "applicationForm"} for it in lst[:3]]
-        out["titles"] = [(it.get("title") or it.get("name"), it.get("locations") or it.get("location")) for it in lst]
-    js = get("https://jobs.bendingspoons.com" + re.findall(r'src="(/_next/static/chunks/pages/_app-[^"]+)"', h)[0])
+        out["titles"] = [(it.get("jobTitle"), it.get("officeLocations"), it.get("availableAsRemoteInDefaultCountries"), it.get("additionalRemoteWorkCountries"), it.get("typesOfWork")) for it in lst]
+        out["job_links"] = sorted(set(re.findall(r'"(/[a-z\-]*/?[^"]*65893b45cc0b3cab8f5473a7[^"]*)"', h + get("https://jobs.bendingspoons.com" + re.findall(r'src="(/_next/static/chunks/pages/index-[^"]+)"', h)[0]) if re.findall(r'src="(/_next/static/chunks/pages/index-[^"]+)"', h) else h)))[:5]
+        out["route_hints"] = sorted(set(re.findall(r'["\'`](/(?:positions|jobs|roles|job)/[^"\'`]{0,40})["\'`]', h)))[:10]
+    js = " ".join(get("https://jobs.bendingspoons.com" + u) for u in re.findall(r'src="(/_next/static/chunks/[^"]+)"', h)[:20])
+    out["route_js"] = sorted(set(re.findall(r'["\'`](/(?:positions|jobs|roles|job)[/?][^"\'`]{0,40})["\'`]', js)))[:10]
     out["api"] = sorted(set(re.findall(r'["\'`](https?://[a-z0-9.\-]*bendingspoons[^"\'`]{0,80}|/api/[^"\'`]{2,80})["\'`]', js)))[:20]
     debug_dump(company, out)
     return []
