@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:22:45+00:00",
+  "generated_at": "2026-12-04T00:23:53+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -678,12 +678,14 @@
     },
     {
       "name": "Aurora",
-      "ats": "greenhouse",
+      "ats": "probe",
       "board": "aurorainnovation",
       "url": "https://aurora.tech/careers",
-      "fetched_at": "2026-12-04T00:22:45+00:00",
-      "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "fetched_at": "2026-12-04T00:23:53+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     }
   ],
   "jobs": [
