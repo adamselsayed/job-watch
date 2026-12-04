@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:58:28.505Z",
+  "updated_at": "2026-12-04T06:14:58.632Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3049,7 +3049,6 @@
       "ChargePoint",
       "Experian",
       "ServiceNow",
-      "Motive",
       "FieldAI",
       "Cisco",
       "BD",
@@ -3108,7 +3107,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-11-27T06:23:33.647Z"
+    "at": "2026-12-04T06:14:57.119Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
