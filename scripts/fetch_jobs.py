@@ -1394,7 +1394,11 @@ def fetch_probe(company):
         pp = nd.get("props", {}).get("pageProps", {})
         out["page"] = nd.get("page"); out["buildId"] = nd.get("buildId")
         out["pp_keys"] = list(pp.keys())
-        out["pp_head"] = json.dumps(pp)[:3000]
+        lst = pp.get("list") or []
+        out["n"] = len(lst)
+        out["item_keys"] = list(lst[0].keys()) if lst else []
+        out["items"] = [{k: (v if not isinstance(v, (dict, list)) or k in ("locations", "location", "workplaces", "team", "tags") else "...") for k, v in it.items() if k != "applicationForm"} for it in lst[:3]]
+        out["titles"] = [(it.get("title") or it.get("name"), it.get("locations") or it.get("location")) for it in lst]
     js = get("https://jobs.bendingspoons.com" + re.findall(r'src="(/_next/static/chunks/pages/_app-[^"]+)"', h)[0])
     out["api"] = sorted(set(re.findall(r'["\'`](https?://[a-z0-9.\-]*bendingspoons[^"\'`]{0,80}|/api/[^"\'`]{2,80})["\'`]', js)))[:20]
     debug_dump(company, out)
