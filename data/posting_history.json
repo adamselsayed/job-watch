@@ -636,6 +636,11 @@
 "first_seen": "2026-11-21",
 "posted": "2026-11-20"
 },
+"greenhouse:toast:8442991": {
+"company": "Toast",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
+},
 "jibe:careers.garmin.com:17233": {
 "company": "Garmin",
 "first_seen": "2026-12-04",
@@ -1206,6 +1211,11 @@
 "first_seen": "2026-11-21",
 "posted": "2026-11-20"
 },
+"phenom:careers.autonation.com/us/en:AUMAIHUSJR2026152847EXTERNALENUS": {
+"company": "AutoNation",
+"first_seen": "2026-12-04",
+"posted": "2026-12-03"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2015048EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-11-09",
@@ -1276,6 +1286,11 @@
 "first_seen": "2026-11-09",
 "posted": "2026-11-09"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2026629EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-04",
+"posted": "2026-12-03"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2026633EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-11-09",
@@ -1330,6 +1345,11 @@
 "company": "Cisco",
 "first_seen": "2026-11-09",
 "posted": "2026-11-05"
+},
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2028003EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
 },
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2028004EXTERNALENGLOBAL": {
 "company": "Cisco",
@@ -1440,6 +1460,11 @@
 "company": "Cisco",
 "first_seen": "2026-11-18",
 "posted": "2026-11-18"
+},
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2031081EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
 },
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2031557EXTERNALENGLOBAL": {
 "company": "Cisco",
@@ -1586,6 +1611,11 @@
 "first_seen": "2026-12-04",
 "posted": "2026-11-09"
 },
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1073672EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
+},
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1076817EXTERNALENUS": {
 "company": "CVS Health",
 "first_seen": "2026-12-04",
@@ -1631,6 +1661,16 @@
 "first_seen": "2026-12-04",
 "posted": "2026-11-18"
 },
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1106877EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
+},
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1106918EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
+},
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1108238EXTERNALENUS": {
 "company": "CVS Health",
 "first_seen": "2026-12-04",
@@ -1640,6 +1680,11 @@
 "company": "CVS Health",
 "first_seen": "2026-12-04",
 "posted": "2026-12-01"
+},
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109476EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
 },
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109748EXTERNALENUS": {
 "company": "CVS Health",
@@ -2691,6 +2736,11 @@
 "first_seen": "2026-11-05",
 "posted": "2026-10-28"
 },
+"talentbrew:www.careers.ford.com/en:101747568944": {
+"company": "Ford",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
+},
 "talentbrew:www.careers.ford.com/en:101747571904": {
 "company": "Ford",
 "first_seen": "2026-11-11",
@@ -3221,6 +3271,11 @@
 "first_seen": "2026-11-01",
 "posted": "2026-10-30"
 },
+"workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2016092": {
+"company": "NVIDIA",
+"first_seen": "2026-12-04",
+"posted": "2026-12-04"
+},
 "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2016350": {
 "company": "NVIDIA",
 "first_seen": "2026-11-01",
@@ -3592,5 +3647,5 @@
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-12-04T06:48:08+00:00"
+"updated_at": "2026-12-04T21:41:20+00:00"
 }
