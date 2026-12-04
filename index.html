@@ -1146,6 +1146,9 @@
   const isWeek = j => (Date.now() - new Date(j.published_at || j.first_seen)) < 7 * 86400000;
   const needsVerify = j => j.us !== true || j.remote === 'unknown' || j.remote_confidence === 'low';
 
+  // industry order in the sidebar and filter: these first (in this order), the rest A-Z, "Other" last
+  const INDUSTRY_FIRST = ['Fleet, Logistics & Mobility'];
+  const indRank = k => k === 'Other' ? 1e6 : INDUSTRY_FIRST.includes(k) ? INDUSTRY_FIRST.indexOf(k) - 1e3 : 0;
   const industryOf = name => ((data.companies.find(c => c.name === name) || {}).industry || '').trim() || 'Other';
   const groupMatches = name => groupFilter === 'all' ? true : groupFilter === 'starred' ? groups.primary.includes(name)
     : groupFilter.startsWith('ind:') ? industryOf(name) === groupFilter.slice(4) : true;
@@ -1684,7 +1687,7 @@
     // industries: alphabetical, "Other" last; companies alphabetical inside each
     const byInd = {};
     data.companies.filter(c => c.ats !== 'manual' && !star.includes(c.name)).forEach(c => (byInd[industryOf(c.name)] ||= []).push(c.name));
-    const inds = Object.keys(byInd).sort((x, y) => (x === 'Other') - (y === 'Other') || x.localeCompare(y));
+    const inds = Object.keys(byInd).sort((x, y) => indRank(x) - indRank(y) || x.localeCompare(y));
     inds.forEach(k => byInd[k].sort((x, y) => x.localeCompare(y)));
     const isStar = n => star.includes(n);
     const cItem = n => { const c = data.companies.find(x => x.name === n); const on = isStar(n);
@@ -1707,7 +1710,7 @@
       inds.map(k => section('ind:' + k, escapeHtml(k), byInd[k])).join('') +
       (manual.length ? mSection() : '');
     // industry filter options follow whatever industries the data has (manual-pull companies included)
-    const sel = $('#indFilter'), allInds = [...new Set(data.companies.map(c => industryOf(c.name)))].sort((x, y) => (x === 'Other') - (y === 'Other') || x.localeCompare(y));
+    const sel = $('#indFilter'), allInds = [...new Set(data.companies.map(c => industryOf(c.name)))].sort((x, y) => indRank(x) - indRank(y) || x.localeCompare(y));
     const want = '<option value="">All industries</option>' + allInds.map(k => `<option value="ind:${escapeHtml(k)}">${escapeHtml(k)}</option>`).join('');
     if (sel.dataset.opts !== want) { sel.innerHTML = want; sel.dataset.opts = want; }
     sel.value = groupFilter.startsWith('ind:') ? groupFilter : '';
