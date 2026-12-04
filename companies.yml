@@ -429,6 +429,18 @@
 
 - name: Bending Spoons
   industry: Consumer Apps & Products
-  ats: probe
+  ats: bendingspoons   # custom site: jobs are embedded in the page
   board: bendingspoons
   url: https://jobs.bendingspoons.com/
+
+- name: GoPro
+  industry: Consumer Apps & Products
+  ats: greenhouse
+  board: goprojobs
+  url: https://job-boards.greenhouse.io/goprojobs
+
+- name: Outdoorsy
+  industry: Outdoor & Recreation
+  ats: unknown
+  board: outdoorsy
+  url: https://www.outdoorsy.com/jobs

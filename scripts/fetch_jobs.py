@@ -1380,37 +1380,43 @@ def fetch_eightfold(company):
     return rows
 
 
-def fetch_probe(company):
-    """TEMP: inspect a Next.js careers page."""
-    def get(u):
-        req = urllib.request.Request(u, headers=_WD_HEADERS)
-        with _WD_OPENER.open(req, timeout=60) as r:
-            return r.read().decode("utf-8", "replace")
-    h = get(company["url"])
-    out = {"links": sorted(set(re.findall(r'href="([^"]*(?:job|position|role|opening)[^"]*)"', h)))[:20]}
+def fetch_bendingspoons(company):
+    """Bending Spoons' own careers site (https://jobs.bendingspoons.com): the full job list is embedded in the page's
+    __NEXT_DATA__ (props.pageProps.list); each posting lives at /positions/<id>."""
+    host = "https://jobs.bendingspoons.com"
+    req = urllib.request.Request(host + "/", headers=_WD_HEADERS)
+    with _WD_OPENER.open(req, timeout=60) as r:
+        h = r.read().decode("utf-8", "replace")
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
-    if m:
-        nd = json.loads(m.group(1))
-        pp = nd.get("props", {}).get("pageProps", {})
-        out["page"] = nd.get("page"); out["buildId"] = nd.get("buildId")
-        out["pp_keys"] = list(pp.keys())
-        lst = pp.get("list") or []
-        out["n"] = len(lst)
-        out["item_keys"] = list(lst[0].keys()) if lst else []
-        out["items"] = [{k: (v if not isinstance(v, (dict, list)) or k in ("locations", "location", "workplaces", "team", "tags") else "...") for k, v in it.items() if k != "applicationForm"} for it in lst[:3]]
-        out["titles"] = [(it.get("jobTitle"), it.get("officeLocations"), it.get("availableAsRemoteInDefaultCountries"), it.get("additionalRemoteWorkCountries"), it.get("typesOfWork")) for it in lst]
-        out["job_links"] = sorted(set(re.findall(r'"(/[a-z\-]*/?[^"]*65893b45cc0b3cab8f5473a7[^"]*)"', h + get("https://jobs.bendingspoons.com" + re.findall(r'src="(/_next/static/chunks/pages/index-[^"]+)"', h)[0]) if re.findall(r'src="(/_next/static/chunks/pages/index-[^"]+)"', h) else h)))[:5]
-        out["route_hints"] = sorted(set(re.findall(r'["\'`](/(?:positions|jobs|roles|job)/[^"\'`]{0,40})["\'`]', h)))[:10]
-    js = " ".join(get("https://jobs.bendingspoons.com" + u) for u in re.findall(r'src="(/_next/static/chunks/[^"]+)"', h)[:20])
-    out["route_js"] = sorted(set(re.findall(r'["\'`](/(?:positions|jobs|roles|job)[/?][^"\'`]{0,40})["\'`]', js)))[:10]
-    out["api"] = sorted(set(re.findall(r'["\'`](https?://[a-z0-9.\-]*bendingspoons[^"\'`]{0,80}|/api/[^"\'`]{2,80})["\'`]', js)))[:20]
-    debug_dump(company, out)
-    return []
+    lst = (json.loads(m.group(1)).get("props", {}).get("pageProps", {}).get("list") or []) if m else []
+    def place(o):       # {"title": "New York (NY)", "country": {"name": "United States"}} -> "New York, NY, United States"
+        t = o.get("title") or ""
+        mm = re.match(r"\s*(.*?)\s*\(([^)]+)\)\s*$", t)
+        city, region = (mm.group(1), mm.group(2)) if mm else (t, "")
+        cn = (o.get("country") or {}).get("name") or ""
+        if region and region.lower() in (cn.lower(), "uk"):
+            region = ""
+        return ", ".join(x for x in (city, region, cn) if x)
+    out = []
+    for it in lst:
+        if it.get("isEvent") or (it.get("status") or "active") != "active":
+            continue
+        locs = [place(o) for o in it.get("officeLocations") or [] if isinstance(o, dict)]
+        us_remote = any((c or {}).get("isoCode") == "US" for c in it.get("additionalRemoteWorkCountries") or [])
+        us_locs = [l for l in locs if l.endswith("United States")]
+        loc = ("Remote - United States" if us_remote else "") or (us_locs[0] if us_locs else (locs[0] if locs else ""))
+        content = strip_html(" ".join(str(it.get(k) or "") for k in ("highLevelDescription", "responsibilities", "requirements", "sellingPoints")))
+        out.append({"job_id": it["id"], "req_id": None, "title": (it.get("jobTitle") or "").strip(), "location": loc,
+                    "location_detail": "; ".join(l for l in locs if l != loc), "department": ", ".join(x.strip() for x in it.get("typesOfWork") or []),
+                    "published_at": None, "updated_at": None, "url": f"{host}/positions/{it['id']}", "salary": salary_from_text(content),
+                    "_meta_text": "remote" if us_remote else "workplacetype: on-site", "_content": content})
+    debug_dump(company, {"count": len(lst), "kept": [{k: v for k, v in r.items() if k != "_content"} for r in out if title_matches(r["title"])]})
+    return out
 
 
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
