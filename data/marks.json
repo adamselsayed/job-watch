@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:14:58.632Z",
+  "updated_at": "2026-12-04T06:15:01.564Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3050,7 +3050,6 @@
       "Experian",
       "ServiceNow",
       "FieldAI",
-      "Cisco",
       "BD",
       "Toast",
       "AutoNation",
@@ -3107,7 +3106,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-04T06:14:57.119Z"
+    "at": "2026-12-04T06:15:00.053Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
