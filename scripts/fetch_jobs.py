@@ -1375,25 +1375,9 @@ def fetch_eightfold(company):
     return rows
 
 
-def fetch_probe(company):
-    """TEMP: read Aurora's Ashby org slug."""
-    req = urllib.request.Request(company["url"], headers=_WD_HEADERS)
-    with _WD_OPENER.open(req, timeout=60) as r:
-        h = r.read().decode("utf-8", "replace")
-    out = {"slug": re.findall(r'ashbyOrgSlug["\']?\s*[:=]\s*["\']([^"\']+)', h)}
-    for t in out["slug"][:3]:
-        try:
-            d = json.loads(urllib.request.urlopen(f"https://api.ashbyhq.com/posting-api/job-board/{t}", timeout=30).read())
-            out[t] = len(d.get("jobs", []))
-        except Exception as e:      # noqa: BLE001
-            out[t] = str(e)[:50]
-    debug_dump(company, out)
-    return []
-
-
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --

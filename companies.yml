@@ -343,6 +343,6 @@
   keyword: product   # board has 10k+ jobs; search "product" instead of scanning everything
 
 - name: Aurora
-  ats: probe
-  board: aurorainnovation
+  ats: ashby
+  board: aurora-operations-inc
   url: https://aurora.tech/careers
