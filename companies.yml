@@ -409,17 +409,20 @@
   url: https://aurora.tech/careers
 
 - name: Garmin
+  industry: Consumer Apps & Products
   ats: jibe
   board: careers.garmin.com
   url: https://careers.garmin.com/jobs
   exclude: support, acquisition, high school, security   # Garmin posts dozens of Product Support Specialist roles
 
 - name: Hipcamp
+  industry: Outdoor & Recreation
   ats: rippling
   board: join-the-hipcamp-team
   url: https://www.hipcamp.com/en-US/about#careers
 
 - name: Outside
+  industry: Outdoor & Recreation
   ats: greenhouse
   board: outside
   url: https://www.outsideinc.com/openings/
