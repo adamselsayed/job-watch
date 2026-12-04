@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:20:28.553Z",
+  "updated_at": "2026-12-04T06:20:36.098Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3053,7 +3053,8 @@
       "AutoNation",
       "Siemens",
       "ChargePoint",
-      "BusRight"
+      "BusRight",
+      "General Motors"
     ],
     "tertiary": [
       "onX",
@@ -3106,7 +3107,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-04T06:20:27.041Z"
+    "at": "2026-12-04T06:20:34.586Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
