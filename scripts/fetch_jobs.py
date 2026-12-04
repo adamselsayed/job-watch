@@ -1414,9 +1414,52 @@ def fetch_bendingspoons(company):
     return out
 
 
+def fetch_breezy(company):
+    """Breezy HR boards (https://<board>.breezy.hr) via the board's public /json feed."""
+    base = f"https://{company['board']}.breezy.hr"
+    items = wd_get(f"{base}/json")
+    out = []
+    for j in items if isinstance(items, list) else []:
+        l = j.get("location") or {}
+        country = (l.get("country") or {}).get("name") if isinstance(l.get("country"), dict) else l.get("country")
+        state = (l.get("state") or {}).get("name") if isinstance(l.get("state"), dict) else l.get("state")
+        loc = ", ".join(x for x in (l.get("city"), state, country) if x) or l.get("name") or ""
+        remote = bool(l.get("is_remote")) or "remote" in (l.get("name") or "").lower()
+        if remote and "remote" not in loc.lower():
+            loc = f"Remote - {loc}" if loc else "Remote"
+        sal = j.get("salary") or ""
+        out.append({"job_id": str(j.get("id") or j.get("friendly_id")), "req_id": None, "title": j.get("name") or "",
+                    "location": loc, "location_detail": "; ".join(x.get("name", "") for x in (j.get("locations") or [])[1:] if isinstance(x, dict)),
+                    "department": j.get("department") or "", "published_at": j.get("published_date"), "updated_at": None,
+                    "url": j.get("url") or f"{base}/p/{j.get('friendly_id')}", "salary": salary_from_text(str(sal)) if sal else None,
+                    "_meta_text": ("remote " if remote else "") + f"type: {(j.get('type') or {}).get('name') if isinstance(j.get('type'), dict) else j.get('type')}",
+                    "_content": ""})
+    debug_dump(company, {"count": len(out), "sample": (items or [None])[0] if isinstance(items, list) else items})
+    return out
+
+
+def fetch_probe(company):
+    """TEMP: try likely board tokens for a company whose careers page blocks automated reads."""
+    out = {}
+    def tryj(u):
+        try:
+            return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA, "Accept": "application/json"}), timeout=30).read())
+        except Exception as e:      # noqa: BLE001
+            return str(e)[:40]
+    for t in company.get("tokens", company["board"]).split(","):
+        t = t.strip()
+        d = tryj(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs"); out[f"gh:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
+        d = tryj(f"https://api.lever.co/v0/postings/{t}?mode=json"); out[f"lever:{t}"] = len(d) if isinstance(d, list) else d
+        d = tryj(f"https://api.ashbyhq.com/posting-api/job-board/{t}"); out[f"ashby:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
+        d = tryj(f"https://{t}.breezy.hr/json"); out[f"breezy:{t}"] = len(d) if isinstance(d, list) else d
+        d = tryj(f"https://apply.workable.com/api/v1/widget/accounts/{t}"); out[f"workable:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
+    debug_dump(company, out)
+    return []
+
+
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "probe": fetch_probe, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --

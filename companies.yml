@@ -1,7 +1,7 @@
 # Companies to watch. One block per company.
 #
 #   name:  how the company appears on the dashboard
-#   ats:   greenhouse | lever | ashby | smartrecruiters | workday | phenom | jobvite | rippling | bamboohr | workable | avature | eightfold | manual | jibe | oracle | talentbrew   (the job-board system the company uses)
+#   ats:   greenhouse | lever | ashby | smartrecruiters | workday | phenom | jobvite | rippling | bamboohr | workable | breezy | avature | eightfold | manual | jibe | oracle | talentbrew   (the job-board system the company uses)
 #   board: the company's board token (the slug in its job-board URL)
 #   url:   the public careers page (for reference / linking)
 #   industry: the sidebar industry group the company is listed under (e.g. Healthcare); companies without one go under "Other"
@@ -22,6 +22,7 @@
 #   Rippling:   ats.rippling.com/<token>/jobs  ->  board: <token>
 #   BambooHR:   <token>.bamboohr.com/careers  ->  board: <token>
 #   Workable:   apply.workable.com/<token>/  ->  board: <token>
+#   Breezy:     <board>.breezy.hr  ->  board: <board>
 #   Eightfold:  careers.<co>.com/careers  ->  board: <host>, domain: <domain from robots.txt sitemap line>   (e.g. careers.deere.com / johndeere.com)
 #   Avature:    <host>/<locale>/<portal>/SearchJobs  ->  board: <host>/<locale>/<portal>   (e.g. jobs.siemens.com/en_US/externaljobs)
 #   manual:     boards that block automated reads (Dayforce, FedEx's Paradox site). Not fetched; listed under
@@ -441,6 +442,19 @@
 
 - name: Outdoorsy
   industry: Outdoor & Recreation
-  ats: unknown
+  ats: probe
   board: outdoorsy
+  tokens: outdoorsy, outdoorsyinc, outdoorsy-inc, roamly
   url: https://www.outdoorsy.com/jobs
+
+- name: RVshare
+  industry: Outdoor & Recreation
+  ats: unknown
+  board: rvshare
+  url: https://rvshare.com/careers
+
+- name: The Dyrt
+  industry: Outdoor & Recreation
+  ats: breezy
+  board: the-dyrt
+  url: https://the-dyrt.breezy.hr/
