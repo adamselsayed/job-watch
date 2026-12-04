@@ -1380,9 +1380,30 @@ def fetch_eightfold(company):
     return rows
 
 
+def fetch_probe(company):
+    """TEMP: inspect a Next.js careers page."""
+    def get(u):
+        req = urllib.request.Request(u, headers=_WD_HEADERS)
+        with _WD_OPENER.open(req, timeout=60) as r:
+            return r.read().decode("utf-8", "replace")
+    h = get(company["url"])
+    out = {"links": sorted(set(re.findall(r'href="([^"]*(?:job|position|role|opening)[^"]*)"', h)))[:20]}
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+    if m:
+        nd = json.loads(m.group(1))
+        pp = nd.get("props", {}).get("pageProps", {})
+        out["page"] = nd.get("page"); out["buildId"] = nd.get("buildId")
+        out["pp_keys"] = list(pp.keys())
+        out["pp_head"] = json.dumps(pp)[:3000]
+    js = get("https://jobs.bendingspoons.com" + re.findall(r'src="(/_next/static/chunks/pages/_app-[^"]+)"', h)[0])
+    out["api"] = sorted(set(re.findall(r'["\'`](https?://[a-z0-9.\-]*bendingspoons[^"\'`]{0,80}|/api/[^"\'`]{2,80})["\'`]', js)))[:20]
+    debug_dump(company, out)
+    return []
+
+
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --

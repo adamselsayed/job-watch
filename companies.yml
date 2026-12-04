@@ -429,6 +429,6 @@
 
 - name: Bending Spoons
   industry: Consumer Apps & Products
-  ats: unknown
+  ats: probe
   board: bendingspoons
   url: https://jobs.bendingspoons.com/
