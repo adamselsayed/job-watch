@@ -341,3 +341,8 @@
   board: jobs.cvshealth.com/us/en
   url: https://jobs.cvshealth.com/us/en/corporate-jobs
   keyword: product   # board has 10k+ jobs; search "product" instead of scanning everything
+
+- name: Aurora
+  ats: greenhouse
+  board: aurorainnovation
+  url: https://aurora.tech/careers
