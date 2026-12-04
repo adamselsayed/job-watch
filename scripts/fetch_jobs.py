@@ -628,7 +628,7 @@ def fetch_phenom(company):
     body_base = {"lang": f"{lang}_{country}", "deviceType": "desktop", "country": country, "pageName": "search-results",
                  "ddoKey": "refineSearch", "sortBy": "", "subsearch": "", "jobs": True, "counts": True,
                  "all_fields": ["category", "country", "state", "city", "type"], "size": 50, "clearAll": False,
-                 "jdsource": "facets", "isSliderEnable": False, "siteType": "external", "keywords": "",
+                 "jdsource": "facets", "isSliderEnable": False, "siteType": "external", "keywords": company.get("keyword") or "",
                  "global": country == "global", "selected_fields": {}}
     jobs, offset, first = [], 0, None
     while True:
