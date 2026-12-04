@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:29:25+00:00",
+  "generated_at": "2026-12-04T06:29:50+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -772,14 +772,14 @@
     },
     {
       "name": "Outside",
-      "ats": "unknown",
-      "board": "outsideinc",
+      "ats": "greenhouse",
+      "board": "outside",
       "url": "https://www.outsideinc.com/openings/",
-      "fetched_at": "2026-12-04T06:29:25+00:00",
+      "fetched_at": "2026-12-04T06:29:50+00:00",
       "status": "ok",
       "error": null,
-      "total_jobs": 0,
-      "matched": 0
+      "total_jobs": 5,
+      "matched": 1
     }
   ],
   "jobs": [
@@ -7628,6 +7628,32 @@
       "key": "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026148296EXTERNALENUS",
       "first_seen": "2026-11-02T20:08:55+00:00",
       "last_seen": "2026-12-03T22:48:33+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "5425061008",
+      "req_id": "188",
+      "title": "Technical Product Manager, CRM & Communications Platform",
+      "location": "Remote",
+      "location_detail": "Remote",
+      "department": "Consumer Apps",
+      "published_at": "2026-10-07T12:49:05-04:00",
+      "updated_at": "2026-12-03T12:58:02-05:00",
+      "url": "https://www.outsideinc.com/openings?gh_jid=5425061008",
+      "salary": {
+        "min": 140000,
+        "max": 180000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": null,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Outside",
+      "key": "greenhouse:outside:5425061008",
+      "first_seen": "2026-12-04T06:29:50+00:00",
+      "last_seen": "2026-12-04T06:29:50+00:00",
       "status": "open",
       "closed_at": null
     },
