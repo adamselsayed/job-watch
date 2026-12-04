@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:20:07.085Z",
+  "updated_at": "2026-12-04T06:20:08.735Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3046,12 +3046,12 @@
   },
   "groups": {
     "primary": [
-      "ChargePoint",
       "ServiceNow",
       "FieldAI",
       "BD",
       "Toast",
       "AutoNation",
+      "ChargePoint",
       "Siemens"
     ],
     "tertiary": [
@@ -3105,7 +3105,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-04T06:20:05.574Z"
+    "at": "2026-12-04T06:20:07.223Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
