@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:25:59+00:00",
+  "generated_at": "2026-12-04T00:26:42+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -678,14 +678,14 @@
     },
     {
       "name": "Aurora",
-      "ats": "probe",
-      "board": "aurorainnovation",
+      "ats": "ashby",
+      "board": "aurora-operations-inc",
       "url": "https://aurora.tech/careers",
-      "fetched_at": "2026-12-04T00:25:59+00:00",
+      "fetched_at": "2026-12-04T00:26:42+00:00",
       "status": "ok",
       "error": null,
-      "total_jobs": 0,
-      "matched": 0
+      "total_jobs": 79,
+      "matched": 2
     }
   ],
   "jobs": [
@@ -7319,6 +7319,32 @@
       "closed_at": null
     },
     {
+      "job_id": "4e0e2edf-fdbd-4d4d-b589-c863d9de6150",
+      "req_id": null,
+      "title": "Senior Manager, Software Product & Release Operations",
+      "location": "San Francisco, CA",
+      "location_detail": "Pittsburgh, PA | Dallas, TX",
+      "department": "Vehicle Operations / Vehicle Operations",
+      "published_at": "2026-10-14T19:13:13.511+00:00",
+      "updated_at": null,
+      "url": "https://jobs.ashbyhq.com/aurora-operations-inc/4e0e2edf-fdbd-4d4d-b589-c863d9de6150",
+      "salary": {
+        "min": 179000,
+        "max": 287000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Aurora",
+      "key": "ashby:aurora-operations-inc:4e0e2edf-fdbd-4d4d-b589-c863d9de6150",
+      "first_seen": "2026-12-04T00:26:42+00:00",
+      "last_seen": "2026-12-04T00:26:42+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
       "job_id": "8880889002",
       "req_id": "P-503020",
       "title": "Director, Product Strategy & Monetization",
@@ -8493,6 +8519,32 @@
       "key": "greenhouse:life360:8750960002",
       "first_seen": "2026-10-30T06:39:37+00:00",
       "last_seen": "2026-12-03T15:34:32+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "dad02f4e-233c-4d85-b043-a34f22b72793",
+      "req_id": null,
+      "title": "Senior Staff Product and Program Manager",
+      "location": "Pittsburgh, PA",
+      "location_detail": "San Francisco, CA | Pittsburgh, PA | Seattle, WA",
+      "department": "Product Management & Design / Product Management & Design",
+      "published_at": "2026-08-21T16:29:26.357+00:00",
+      "updated_at": null,
+      "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dad02f4e-233c-4d85-b043-a34f22b72793",
+      "salary": {
+        "min": 197000,
+        "max": 316000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Aurora",
+      "key": "ashby:aurora-operations-inc:dad02f4e-233c-4d85-b043-a34f22b72793",
+      "first_seen": "2026-12-04T00:26:42+00:00",
+      "last_seen": "2026-12-04T00:26:42+00:00",
       "status": "open",
       "closed_at": null
     },

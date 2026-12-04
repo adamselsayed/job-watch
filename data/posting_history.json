@@ -16,6 +16,16 @@
 "first_seen": "2026-11-01",
 "posted": "2026-05-29"
 },
+"ashby:aurora-operations-inc:4e0e2edf-fdbd-4d4d-b589-c863d9de6150": {
+"company": "Aurora",
+"first_seen": "2026-12-04",
+"posted": "2026-10-14"
+},
+"ashby:aurora-operations-inc:dad02f4e-233c-4d85-b043-a34f22b72793": {
+"company": "Aurora",
+"first_seen": "2026-12-04",
+"posted": "2026-08-21"
+},
 "ashby:cognition:09006ded-b59f-4967-aec4-62b54f0ee787": {
 "company": "Cognition",
 "first_seen": "2026-12-03",
@@ -3377,5 +3387,5 @@
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-12-04T00:25:59+00:00"
+"updated_at": "2026-12-04T00:26:42+00:00"
 }
