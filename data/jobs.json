@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:30:42+00:00",
+  "generated_at": "2026-12-04T06:37:39+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -757,7 +757,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 373,
-      "matched": 3
+      "matched": 3,
+      "industry": "Consumer Apps & Products"
     },
     {
       "name": "Hipcamp",
@@ -768,7 +769,8 @@
       "status": "ok",
       "error": null,
       "total_jobs": 2,
-      "matched": 1
+      "matched": 1,
+      "industry": "Outdoor & Recreation"
     },
     {
       "name": "Outside",
@@ -776,7 +778,7 @@
       "ats": "greenhouse",
       "board": "outside",
       "url": "https://www.outsideinc.com/openings/",
-      "fetched_at": "2026-12-04T06:30:42+00:00",
+      "fetched_at": "2026-12-04T06:37:39+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 5,
@@ -7654,7 +7656,7 @@
       "company": "Outside",
       "key": "greenhouse:outside:5425061008",
       "first_seen": "2026-12-04T06:29:50+00:00",
-      "last_seen": "2026-12-04T06:30:42+00:00",
+      "last_seen": "2026-12-04T06:37:39+00:00",
       "status": "open",
       "closed_at": null
     },
