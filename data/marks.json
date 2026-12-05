@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:14:37.677Z",
+  "updated_at": "2026-12-05T00:14:44.817Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3107,6 +3107,12 @@
       "status": "archived",
       "at": "2026-12-05T00:14:36.163Z",
       "title": "Product Manager, Person Data Platform",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1093381EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-05T00:14:43.299Z",
+      "title": "Managing Senior Counsel, Health100 Products and Services",
       "company": "CVS Health"
     }
   },
