@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:13:25.428Z",
+  "updated_at": "2026-12-05T00:13:32.532Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3071,6 +3071,12 @@
       "status": "archived",
       "at": "2026-12-05T00:13:25.362Z",
       "title": "Lead Director - Data Science & Analytics Products",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1106918EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-05T00:13:31.011Z",
+      "title": "Aetna Technology Medicaid - Director, Product Portfolio",
       "company": "CVS Health"
     }
   },
