@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:07:16.591Z",
+  "updated_at": "2026-12-05T00:13:23.178Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3054,6 +3054,12 @@
       "at": "2026-12-04T22:28:46.507Z",
       "title": "Product Specialist - BMW Buena Park",
       "company": "AutoNation"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1014559EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-05T00:13:21.660Z",
+      "title": "Lead Director - Retail Analytics Technical Product",
+      "company": "CVS Health"
     }
   },
   "groups": {
