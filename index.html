@@ -293,6 +293,23 @@
   nav.side button.on { background: var(--accent); color: var(--bg); }
   nav.side button.on .cnt, nav.side button.on .star { color: var(--bg); opacity: .85; }
   nav.side hr { display: none; }
+  /* Sidebar panel: its own tinted card so the long company list stands apart from the listings, and it scrolls on
+     its own (sticky, viewport-tall) so picking a company near the bottom never loses your place in the list. */
+  :root { --side-bg: #d4e0d5; --side-line: #bccbbf; --side-head: #24503a; --side-head-bg: #c2d4c5; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --side-bg: #1e2922; --side-line: #2f3d34; --side-head: #84c39c; --side-head-bg: #243229; } }
+  :root[data-theme="dark"] { --side-bg: #1e2922; --side-line: #2f3d34; --side-head: #84c39c; --side-head-bg: #243229; }
+  nav.side { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; overscroll-behavior: contain;
+    background: var(--side-bg); border: 1px solid var(--side-line); border-radius: var(--radius); padding: 4px 6px 10px;
+    scrollbar-width: thin; scrollbar-color: var(--side-line) transparent; }
+  nav.side::-webkit-scrollbar { width: 8px; }
+  nav.side::-webkit-scrollbar-thumb { background: var(--side-line); border-radius: 8px; }
+  nav.side .nh.tog { position: sticky; top: -4px; z-index: 3; margin-top: 8px; padding: 9px 10px; border-radius: 9px;
+    background: var(--side-head-bg); color: var(--side-head); }
+  nav.side .nh.tog:hover { color: var(--side-head); filter: brightness(.97); }
+  nav.side > .nh:first-child { color: var(--side-head); padding-top: 12px; }
+  nav.side button[data-name]:not(.on):hover { background: var(--surface); }
+  @media (max-width: 900px) { nav.side { position: static; max-height: none; overflow: visible; padding: 8px; }
+    nav.side .nh.tog { position: static; } }
   header { margin-bottom: 26px; }
   header h1 { font: 600 34px/1 var(--serif); letter-spacing: -.01em; }
   .company { border: 0; background: var(--surface); margin-bottom: 22px; }
@@ -1705,6 +1722,7 @@
         `<span class="car">▾</span>${label}<span class="gc">${col && nw ? `<span class="nb" title="new since your last visit">${nw}</span>` : ''}${col ? `<span title="${names.length} compan${names.length === 1 ? 'y' : 'ies'}, ${open.length} open roles not yet triaged">${open.length}</span>` : ''}</span></button>` +
         `<div class="grp${col ? ' collapsed' : ''}" data-grp="${escapeHtml(key)}">${names.length ? names.map(cItem).join('') : `<div class="hint">${hint || 'Drag companies here'}</div>`}</div>`;
     };
+    const keepTop = side.scrollTop;   // re-rendering the list must not jump the sidebar's own scroll
     side.innerHTML = `<div class="nh">Companies</div>` + item('*', 'All companies', jobs) + `<hr>` +
       section('primary', '★ Starred', star, 'Your top companies: drag here or tap ☆ to star', 'Drag companies here to star them') +
       inds.map(k => section('ind:' + k, escapeHtml(k), byInd[k])).join('') +
@@ -1714,6 +1732,12 @@
     const want = '<option value="">All industries</option>' + allInds.map(k => `<option value="ind:${escapeHtml(k)}">${escapeHtml(k)}</option>`).join('');
     if (sel.dataset.opts !== want) { sel.innerHTML = want; sel.dataset.opts = want; }
     sel.value = groupFilter.startsWith('ind:') ? groupFilter : '';
+    side.scrollTop = keepTop;
+    if (!side.dataset.shown) {   // first paint: bring the saved company into view inside the sidebar (not the page)
+      side.dataset.shown = '1'; const on = side.querySelector('button.on[data-name]');
+      const y = on ? on.getBoundingClientRect().top - side.getBoundingClientRect().top + side.scrollTop : 0;
+      if (y > side.clientHeight - 60) side.scrollTop = y - side.clientHeight / 2;
+    }
     side.querySelectorAll('.tog').forEach(t => {
       t.addEventListener('click', () => toggleCollapsed(t.dataset.tog));
       if (t.dataset.tog === 'manual') return;
