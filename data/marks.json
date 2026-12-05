@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:13:23.178Z",
+  "updated_at": "2026-12-05T00:13:25.428Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3059,6 +3059,18 @@
       "status": "archived",
       "at": "2026-12-05T00:13:21.660Z",
       "title": "Lead Director - Retail Analytics Technical Product",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109748EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-05T00:13:23.511Z",
+      "title": "Lead Director - Technical Product",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1073672EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-05T00:13:25.362Z",
+      "title": "Lead Director - Data Science & Analytics Products",
       "company": "CVS Health"
     }
   },
