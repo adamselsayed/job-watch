@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:07:13.326Z",
+  "updated_at": "2026-12-05T00:07:16.591Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3063,7 +3063,6 @@
       "BD",
       "Toast",
       "Siemens",
-      "ChargePoint",
       "BusRight",
       "General Motors",
       "CVS Health",
@@ -3076,6 +3075,7 @@
       "onX",
       "Housecall Pro",
       "Hitachi",
+      "ChargePoint",
       "AutoNation"
     ],
     "tertiary": [
@@ -3129,7 +3129,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-05T00:07:11.815Z"
+    "at": "2026-12-05T00:07:15.081Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
