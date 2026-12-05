@@ -1476,6 +1476,11 @@
 "first_seen": "2026-12-03",
 "posted": "2026-12-03"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2032568EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-05",
+"posted": "2026-12-04"
+},
 "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSP100628EXTERNALENGLOBAL": {
 "company": "Siemens Healthineers",
 "first_seen": "2026-11-12",
@@ -3647,5 +3652,5 @@
 "posted": "2026-11-29"
 }
 },
-"updated_at": "2026-12-04T21:41:20+00:00"
+"updated_at": "2026-12-05T18:12:10+00:00"
 }
