@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:01:15.055Z",
+  "updated_at": "2026-12-05T00:01:21.313Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3070,7 +3070,8 @@
       "CVS Health",
       "UPS",
       "Hertz",
-      "Scout Motors"
+      "Scout Motors",
+      "Rivian & VW Group Technologies"
     ],
     "tertiary": [
       "onX",
@@ -3123,7 +3124,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-05T00:01:13.545Z"
+    "at": "2026-12-05T00:01:19.800Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
