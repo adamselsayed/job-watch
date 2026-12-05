@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:06:25.510Z",
+  "updated_at": "2026-12-05T00:07:13.326Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3062,7 +3062,6 @@
       "FieldAI",
       "BD",
       "Toast",
-      "AutoNation",
       "Siemens",
       "ChargePoint",
       "BusRight",
@@ -3076,7 +3075,8 @@
       "Aurora",
       "onX",
       "Housecall Pro",
-      "Hitachi"
+      "Hitachi",
+      "AutoNation"
     ],
     "tertiary": [
       "onX",
@@ -3129,7 +3129,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-05T00:06:23.998Z"
+    "at": "2026-12-05T00:07:11.815Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
