@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:16:11.600Z",
+  "updated_at": "2026-12-06T04:35:31.131Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -655,6 +655,18 @@
       "title": "Product Manager, Healthcare Platforms & Integrations",
       "company": "Experian"
     },
+    "greenhouse:smartsheet:8220352": {
+      "status": "archived",
+      "at": "2026-11-03T21:27:10.303Z",
+      "title": "People Business Partner - Product & Tech",
+      "company": "Smartsheet"
+    },
+    "greenhouse:smartsheet:7684865": {
+      "status": "archived",
+      "at": "2026-11-03T21:27:18.271Z",
+      "title": "Senior Product Manager, Field Systems (Salesforce)",
+      "company": "Smartsheet"
+    },
     "greenhouse:komodohealth:8599153002": {
       "status": "archived",
       "at": "2026-11-03T22:07:33.948Z",
@@ -684,6 +696,12 @@
       "at": "2026-11-04T18:50:14.729Z",
       "title": "Senior Security Engineer, Product Security",
       "company": "Komodo Health"
+    },
+    "greenhouse:samsara:8315122": {
+      "status": "applied",
+      "at": "2026-11-05T19:20:46.615Z",
+      "title": "Lead Product Manager",
+      "company": "Samsara"
     },
     "jibe:careers.rivian.com:34304": {
       "status": "archived",
@@ -763,12 +781,6 @@
       "title": "Technical Program Management Intern - Product Management Product Development (Spring 2027 Co-Op)",
       "company": "Rivian"
     },
-    "greenhouse:samsara:8315122": {
-      "status": "applied",
-      "at": "2026-11-05T19:20:46.615Z",
-      "title": "Lead Product Manager",
-      "company": "Samsara"
-    },
     "smartrecruiters:Experian:744000159641657": {
       "status": "archived",
       "at": "2026-11-05T19:21:06.398Z",
@@ -780,6 +792,72 @@
       "at": "2026-11-05T21:09:29.847Z",
       "title": "BMW Product Specialist -  BMW Roseville $21/hr",
       "company": "AutoNation"
+    },
+    "talentbrew:www.careers.ford.com/en:102653138368": {
+      "status": "archived",
+      "at": "2026-11-06T20:09:59.604Z",
+      "title": "Manager, Investigations and New Product Security",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:102876255248": {
+      "status": "archived",
+      "at": "2026-11-05T23:04:27.174Z",
+      "title": "Senior Product Manager, Health and Telemetry",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:101714132832": {
+      "status": "archived",
+      "at": "2026-11-05T23:04:36.823Z",
+      "title": "Product Specialist - Internal Requirement Applications Development",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:102524325840": {
+      "status": "archived",
+      "at": "2026-11-06T20:10:14.357Z",
+      "title": "Manager, Product Line Performance",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:102524325280": {
+      "status": "archived",
+      "at": "2026-11-05T23:04:43.411Z",
+      "title": "Product Development Mechanical Joining SME",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:100453516384": {
+      "status": "archived",
+      "at": "2026-11-05T23:05:04.123Z",
+      "title": "Analyst, Product Operations & Performance",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:102261519472": {
+      "status": "archived",
+      "at": "2026-11-06T20:09:54.194Z",
+      "title": "Manager, Data Product Management",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:101767553744": {
+      "status": "archived",
+      "at": "2026-11-05T23:05:12.840Z",
+      "title": "Group Product Manager, Non-Vehicle eCommerce",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:101662067600": {
+      "status": "archived",
+      "at": "2026-11-06T20:11:22.190Z",
+      "title": "Product Manager , CRM Platform Specialist",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:101677005312": {
+      "status": "archived",
+      "at": "2026-11-06T20:11:24.648Z",
+      "title": "Product Manager , CRM Lifecycle Communications & Automation",
+      "company": "Ford"
+    },
+    "talentbrew:www.careers.ford.com/en:101376351360": {
+      "status": "archived",
+      "at": "2026-11-06T20:10:26.846Z",
+      "title": "Staff Product Manager - 3D Print & Additive Mfg",
+      "company": "Ford"
     },
     "smartrecruiters:Experian:744000159947279": {
       "status": "archived",
@@ -1093,46 +1171,10 @@
       "title": "Senior Manager, Product Management - UEV Services & Upgrades",
       "company": "Ford"
     },
-    "talentbrew:www.careers.ford.com/en:102261519472": {
-      "status": "archived",
-      "at": "2026-11-06T20:09:54.194Z",
-      "title": "Manager, Data Product Management",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:102653138368": {
-      "status": "archived",
-      "at": "2026-11-06T20:09:59.604Z",
-      "title": "Manager, Investigations and New Product Security",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:102524325840": {
-      "status": "archived",
-      "at": "2026-11-06T20:10:14.357Z",
-      "title": "Manager, Product Line Performance",
-      "company": "Ford"
-    },
     "talentbrew:www.careers.ford.com/en:100963778688": {
       "status": "archived",
       "at": "2026-11-06T20:10:16.832Z",
       "title": "Manager, Product Performance",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:101376351360": {
-      "status": "archived",
-      "at": "2026-11-06T20:10:26.846Z",
-      "title": "Staff Product Manager - 3D Print & Additive Mfg",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:101662067600": {
-      "status": "archived",
-      "at": "2026-11-06T20:11:22.190Z",
-      "title": "Product Manager , CRM Platform Specialist",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:101677005312": {
-      "status": "archived",
-      "at": "2026-11-06T20:11:24.648Z",
-      "title": "Product Manager , CRM Lifecycle Communications & Automation",
       "company": "Ford"
     },
     "talentbrew:www.careers.ford.com/en:102463064784": {
@@ -1158,48 +1200,6 @@
       "at": "2026-11-07T23:12:47.958Z",
       "title": "Product Support Specialist",
       "company": "Motive"
-    },
-    "greenhouse:smartsheet:8220352": {
-      "status": "archived",
-      "at": "2026-11-03T21:27:10.303Z",
-      "title": "People Business Partner - Product & Tech",
-      "company": "Smartsheet"
-    },
-    "greenhouse:smartsheet:7684865": {
-      "status": "archived",
-      "at": "2026-11-03T21:27:18.271Z",
-      "title": "Senior Product Manager, Field Systems (Salesforce)",
-      "company": "Smartsheet"
-    },
-    "talentbrew:www.careers.ford.com/en:102876255248": {
-      "status": "archived",
-      "at": "2026-11-05T23:04:27.174Z",
-      "title": "Senior Product Manager, Health and Telemetry",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:101714132832": {
-      "status": "archived",
-      "at": "2026-11-05T23:04:36.823Z",
-      "title": "Product Specialist - Internal Requirement Applications Development",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:102524325280": {
-      "status": "archived",
-      "at": "2026-11-05T23:04:43.411Z",
-      "title": "Product Development Mechanical Joining SME",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:100453516384": {
-      "status": "archived",
-      "at": "2026-11-05T23:05:04.123Z",
-      "title": "Analyst, Product Operations & Performance",
-      "company": "Ford"
-    },
-    "talentbrew:www.careers.ford.com/en:101767553744": {
-      "status": "archived",
-      "at": "2026-11-05T23:05:12.840Z",
-      "title": "Group Product Manager, Non-Vehicle eCommerce",
-      "company": "Ford"
     },
     "workday:hitachi.wd1/hitachi:R0008293": {
       "status": "archived",
@@ -2060,8 +2060,8 @@
       "company": "Siemens"
     },
     "avature:jobs.siemens.com/en_US/externaljobs:526869": {
-      "status": "archived",
-      "at": "2026-11-12T16:26:21.699Z",
+      "status": "open",
+      "at": "2026-12-06T04:35:29.585Z",
       "title": "Principal Product Manager - RTL-to-GDS Digital Implementation",
       "company": "Siemens"
     },
@@ -3245,7 +3245,7 @@
       "bonusPct": 0,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 5,
+      "pos": 6,
       "est": {
         "bonus": false,
         "equity": true,
@@ -3267,7 +3267,7 @@
       "bonusPct": 15,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 4,
+      "pos": 5,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3334,7 +3334,7 @@
     "lever:field-ai:8a953c26-d093-4fa2-88ea-9a5e810b2ef3": {
       "at": "2026-12-02T23:43:37.932Z",
       "added": "2026-11-22T06:03:14.404000",
-      "pos": 2,
+      "pos": 3,
       "title": "Senior Product Manager, Core Platform (Customer Portal & Data Delivery)",
       "company": "FieldAI",
       "url": "https://jobs.lever.co/field-ai/8a953c26-d093-4fa2-88ea-9a5e810b2ef3",
@@ -3399,7 +3399,7 @@
     "greenhouse:housecall:6270748004": {
       "at": "2026-12-03T01:49:02.620Z",
       "added": "2026-11-27T05:07:32.650000",
-      "pos": 3,
+      "pos": 4,
       "title": "Senior Product Manager",
       "company": "Housecall Pro",
       "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6270748004",
@@ -3429,7 +3429,7 @@
     "greenhouse:chargepoint:8890370002": {
       "at": "2026-12-02T23:43:45.049Z",
       "added": "2026-11-27T05:45:03.955000",
-      "pos": 6,
+      "pos": 7,
       "title": "Staff Product Manager, Residential Charging & Home Energy Management",
       "company": "ChargePoint",
       "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8890370002",
@@ -3495,7 +3495,7 @@
     "workday:generalmotors.wd5/Careers_GM:JR-202624816": {
       "at": "2026-12-02T23:43:31.828Z",
       "added": "2026-12-01T18:16:44.094000",
-      "pos": 1,
+      "pos": 2,
       "title": "Staff Product Manager, AV Ecosystem",
       "company": "General Motors",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Staff-Product-Manager--AV-Ecosystem_JR-202624816-1",
