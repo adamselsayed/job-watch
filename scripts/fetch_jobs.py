@@ -1439,20 +1439,26 @@ def fetch_breezy(company):
 
 
 def fetch_probe(company):
-    """TEMP: inspect IBM's Avature search page."""
-    root = "https://careers.ibm.com/en_US/careers"
+    """TEMP: IBM's public site-search API behind ibm.com/careers/search."""
     out = {}
-    for label, u in [("search", f"{root}/SearchJobs/?search=product"), ("listing", f"{root}/SearchJobs"), ("feed", f"{root}/SearchJobs/feed/?search=product")]:
+    def go(m, u, body=None, h=None):
         try:
-            req = urllib.request.Request(u, headers=_WD_HEADERS)
+            req = urllib.request.Request(u, data=json.dumps(body).encode() if body else None, method=m,
+                                         headers={"User-Agent": _BROWSER_UA, "Accept": "application/json", "Content-Type": "application/json",
+                                                  "Origin": "https://www.ibm.com", "Referer": "https://www.ibm.com/careers/search", **(h or {})})
             with _WD_OPENER.open(req, timeout=60) as r:
-                code, h = r.status, r.read().decode("utf-8", "replace")
+                return r.status, r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
-            code, h = e.code, e.read().decode("utf-8", "replace")
-        i = h.find("JobDetail")
-        out[label] = {"code": code, "len": len(h), "jd": h.count("JobDetail"), "links": sorted(set(re.findall(r'href="([^"]*JobDetail[^"]*)"', h)))[:4],
-                      "around": h[max(0, i - 1800): i + 1200] if i >= 0 else h[:1500],
-                      "total": re.findall(r'[^<>]{0,40}\b(?:of|results)\b[^<>]{0,40}\d[^<>]{0,30}', h)[:4]}
+            return e.code, e.read().decode("utf-8", "replace")
+        except Exception as e:      # noqa: BLE001
+            return None, str(e)
+    out["robots"] = go("GET", "https://www-api.ibm.com/robots.txt")[1][:800]
+    body = {"appId": "careers", "scopes": ["careers2"], "query": {"bool": {"must": []}}, "size": 30, "from": 0,
+            "sort": [{"_score": "desc"}], "lang": "zz", "localeSelector": {}, "p": 1,
+            "sm": {"query": "product manager", "lang": "zz"},
+            "_source": ["_id", "title", "url", "description", "language", "entitled", "field_keyword_17", "field_keyword_08", "field_keyword_18", "field_keyword_19"]}
+    code, t = go("POST", "https://www-api.ibm.com/search/api/v2", body)
+    out["v2"] = {"code": code, "head": t[:2500]}
     debug_dump(company, out)
     return []
 
