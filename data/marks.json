@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:38:49.234Z",
+  "updated_at": "2026-12-07T06:38:53.534Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3173,6 +3173,12 @@
       "status": "archived",
       "at": "2026-12-07T06:38:47.718Z",
       "title": "Director, Product Management – Sovereign Solutions",
+      "company": "Cisco"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2030901EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-07T06:38:52.018Z",
+      "title": "Product Manager, Campus Switching Management & AgenticOps",
       "company": "Cisco"
     }
   },
