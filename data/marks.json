@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:38:54.344Z",
+  "updated_at": "2026-12-07T22:39:22.032Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3222,6 +3222,12 @@
       "at": "2026-12-07T22:38:52.810Z",
       "title": "Director, Payer Product Strategy & Integration",
       "company": "Experian"
+    },
+    "workday:lego.wd103/LEGO_External:0000034976": {
+      "status": "archived",
+      "at": "2026-12-07T22:39:20.501Z",
+      "title": "VP Product Experience, LEGO Education",
+      "company": "LEGO"
     }
   },
   "groups": {
