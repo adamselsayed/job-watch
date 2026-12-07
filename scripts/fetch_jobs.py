@@ -1438,34 +1438,9 @@ def fetch_breezy(company):
     return out
 
 
-def fetch_probe(company):
-    """TEMP: IBM's public site-search API behind ibm.com/careers/search."""
-    out = {}
-    def go(m, u, body=None, h=None):
-        try:
-            req = urllib.request.Request(u, data=json.dumps(body).encode() if body else None, method=m,
-                                         headers={"User-Agent": _BROWSER_UA, "Accept": "application/json", "Content-Type": "application/json",
-                                                  "Origin": "https://www.ibm.com", "Referer": "https://www.ibm.com/careers/search", **(h or {})})
-            with _WD_OPENER.open(req, timeout=60) as r:
-                return r.status, r.read().decode("utf-8", "replace")
-        except urllib.error.HTTPError as e:
-            return e.code, e.read().decode("utf-8", "replace")
-        except Exception as e:      # noqa: BLE001
-            return None, str(e)
-    out["robots"] = go("GET", "https://www-api.ibm.com/robots.txt")[1][:800]
-    body = {"appId": "careers", "scopes": ["careers2"], "query": {"bool": {"must": []}}, "size": 30, "from": 0,
-            "sort": [{"_score": "desc"}], "lang": "zz", "localeSelector": {}, "p": 1,
-            "sm": {"query": "product manager", "lang": "zz"},
-            "_source": ["_id", "title", "url", "description", "language", "entitled", "field_keyword_17", "field_keyword_08", "field_keyword_18", "field_keyword_19"]}
-    code, t = go("POST", "https://www-api.ibm.com/search/api/v2", body)
-    out["v2"] = {"code": code, "head": t[:2500]}
-    debug_dump(company, out)
-    return []
-
-
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
