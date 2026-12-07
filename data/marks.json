@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:38:30.287Z",
+  "updated_at": "2026-12-07T06:38:37.763Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3137,6 +3137,24 @@
       "status": "archived",
       "at": "2026-12-07T06:38:28.768Z",
       "title": "Corporate Counsel: Infrastructure Product legal",
+      "company": "Cisco"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2028003EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-07T06:38:33.414Z",
+      "title": "Senior Product Manager, Campus Switching Management Platforms  (Remote)",
+      "company": "Cisco"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2031081EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-07T06:38:34.797Z",
+      "title": "Product Manager, Campus Switching Management Platforms (Remote)",
+      "company": "Cisco"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2032259EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-07T06:38:36.247Z",
+      "title": "Staff Product Manager - Agent Observability, Galileo",
       "company": "Cisco"
     }
   },
