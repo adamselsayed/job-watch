@@ -457,3 +457,9 @@
   ats: breezy
   board: the-dyrt
   url: https://the-dyrt.breezy.hr/
+
+- name: IBM
+  industry: Enterprise Software & Cloud
+  ats: unknown
+  board: ibm
+  url: https://www.ibm.com/careers/search
