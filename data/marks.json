@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:39:50.243Z",
+  "updated_at": "2026-12-07T22:40:29.512Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3252,6 +3252,12 @@
       "at": "2026-12-07T22:39:48.713Z",
       "title": "Director, Product Management (Splunk Security - Market Readiness)",
       "company": "Cisco"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1061655EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-07T22:40:27.980Z",
+      "title": "Staff ISTS Product",
+      "company": "CVS Health"
     }
   },
   "groups": {
