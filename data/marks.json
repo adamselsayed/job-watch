@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:38:40.721Z",
+  "updated_at": "2026-12-07T06:38:44.897Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3161,6 +3161,12 @@
       "status": "archived",
       "at": "2026-12-07T06:38:39.206Z",
       "title": "Product Manager - Cloud Control (Hybrid)",
+      "company": "Cisco"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2030934EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-07T06:38:43.380Z",
+      "title": "Product Lifecycle Supply Chain Project Specialist II (Full-Time) - United States",
       "company": "Cisco"
     }
   },
