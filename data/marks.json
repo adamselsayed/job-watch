@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:39:47.629Z",
+  "updated_at": "2026-12-07T22:39:50.243Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3246,6 +3246,12 @@
       "at": "2026-12-07T22:39:46.099Z",
       "title": "Demand Generation Manager - Product Campaigns & ABM ",
       "company": "Motive"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2031599EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-07T22:39:48.713Z",
+      "title": "Director, Product Management (Splunk Security - Market Readiness)",
+      "company": "Cisco"
     }
   },
   "groups": {
