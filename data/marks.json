@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:38:53.534Z",
+  "updated_at": "2026-12-07T06:38:55.424Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3179,6 +3179,12 @@
       "status": "archived",
       "at": "2026-12-07T06:38:52.018Z",
       "title": "Product Manager, Campus Switching Management & AgenticOps",
+      "company": "Cisco"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027076EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-07T06:38:53.909Z",
+      "title": "Leader, Business Product Management",
       "company": "Cisco"
     }
   },
