@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:38:55.424Z",
+  "updated_at": "2026-12-07T06:39:34.775Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3186,6 +3186,12 @@
       "at": "2026-12-07T06:38:53.909Z",
       "title": "Leader, Business Product Management",
       "company": "Cisco"
+    },
+    "greenhouse:doordashusa:8448696": {
+      "status": "archived",
+      "at": "2026-12-07T06:39:33.259Z",
+      "title": "Product Manager, Regulatory Readiness & Privacy",
+      "company": "DoorDash"
     }
   },
   "groups": {
