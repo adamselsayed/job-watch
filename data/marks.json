@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:40:31.982Z",
+  "updated_at": "2026-12-07T22:41:20.193Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3264,6 +3264,12 @@
       "at": "2026-12-07T22:40:30.451Z",
       "title": "Senior Analyst, Product and Regulatory Approvals",
       "company": "CVS Health"
+    },
+    "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030750": {
+      "status": "archived",
+      "at": "2026-12-07T22:41:18.661Z",
+      "title": "Senior Product Manager, Local AI Evaluation",
+      "company": "NVIDIA"
     }
   },
   "groups": {
