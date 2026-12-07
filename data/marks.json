@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:50:17.441Z",
+  "updated_at": "2026-12-07T22:50:46.346Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3299,6 +3299,12 @@
       "status": "archived",
       "at": "2026-12-07T22:50:16.305Z",
       "title": "Sr. Manager Healthcare Digital Product",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1081048EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-07T22:50:44.829Z",
+      "title": "Lead Director Product Membership",
       "company": "CVS Health"
     }
   },
