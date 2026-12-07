@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:16:52+00:00",
+  "generated_at": "2026-12-07T17:17:48+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -778,7 +778,7 @@
       "ats": "greenhouse",
       "board": "outside",
       "url": "https://www.outsideinc.com/openings/",
-      "fetched_at": "2026-12-06T21:03:37+00:00",
+      "fetched_at": "2026-12-07T17:17:48+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 4,
@@ -847,10 +847,10 @@
     {
       "name": "IBM",
       "industry": "Enterprise Software & Cloud",
-      "ats": "probe",
-      "board": "careers.ibm.com/en_US/careers",
+      "ats": "manual",
+      "board": "ibm",
       "keyword": "product United States",
-      "url": "https://www.ibm.com/careers/search",
+      "url": "https://www.ibm.com/careers/search?q=product%20manager",
       "fetched_at": "2026-12-07T17:16:52+00:00",
       "status": "ok",
       "error": null,
@@ -6785,7 +6785,7 @@
       "company": "Outside",
       "key": "greenhouse:outside:5425061008",
       "first_seen": "2026-12-04T06:29:50+00:00",
-      "last_seen": "2026-12-06T21:03:37+00:00",
+      "last_seen": "2026-12-07T17:17:48+00:00",
       "status": "open",
       "closed_at": null
     },
