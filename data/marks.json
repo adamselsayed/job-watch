@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:45:09.179Z",
+  "updated_at": "2026-12-07T22:50:17.441Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3293,6 +3293,12 @@
       "status": "archived",
       "at": "2026-12-07T22:45:07.663Z",
       "title": "Executive Director, Strategy and Business Development - Commercial Product",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR0935951EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-07T22:50:16.305Z",
+      "title": "Sr. Manager Healthcare Digital Product",
       "company": "CVS Health"
     }
   },
