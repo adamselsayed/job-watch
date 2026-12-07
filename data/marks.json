@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:41:13.393Z",
+  "updated_at": "2026-12-07T06:41:16.443Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3192,6 +3192,12 @@
       "at": "2026-12-07T06:39:33.259Z",
       "title": "Product Manager, Regulatory Readiness & Privacy",
       "company": "DoorDash"
+    },
+    "greenhouse:outside:5425061008": {
+      "status": "archived",
+      "at": "2026-12-07T06:41:14.929Z",
+      "title": "Technical Product Manager, CRM & Communications Platform",
+      "company": "Outside"
     }
   },
   "groups": {
@@ -3676,19 +3682,8 @@
       "vestYears": 4
     },
     "greenhouse:outside:5425061008": {
-      "at": "2026-12-07T06:41:11.880Z",
-      "added": "2026-12-07T06:41:11.880000",
-      "pos": 19,
-      "title": "Technical Product Manager, CRM & Communications Platform",
-      "company": "Outside",
-      "url": "https://www.outsideinc.com/openings?gh_jid=5425061008",
-      "location": "Remote",
-      "work": "remote",
-      "min": 140000,
-      "max": 180000,
-      "bonusPct": null,
-      "equity": null,
-      "vestYears": 4
+      "removed": true,
+      "at": "2026-12-07T06:41:14.104Z"
     }
   }
 }
