@@ -1438,9 +1438,28 @@ def fetch_breezy(company):
     return out
 
 
+def fetch_probe(company):
+    """TEMP: inspect IBM's Avature search page."""
+    root = "https://careers.ibm.com/en_US/careers"
+    out = {}
+    for label, u in [("search", f"{root}/SearchJobs/?search=product"), ("listing", f"{root}/SearchJobs"), ("feed", f"{root}/SearchJobs/feed/?search=product")]:
+        try:
+            req = urllib.request.Request(u, headers=_WD_HEADERS)
+            with _WD_OPENER.open(req, timeout=60) as r:
+                code, h = r.status, r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            code, h = e.code, e.read().decode("utf-8", "replace")
+        i = h.find("JobDetail")
+        out[label] = {"code": code, "len": len(h), "jd": h.count("JobDetail"), "links": sorted(set(re.findall(r'href="([^"]*JobDetail[^"]*)"', h)))[:4],
+                      "around": h[max(0, i - 1800): i + 1200] if i >= 0 else h[:1500],
+                      "total": re.findall(r'[^<>]{0,40}\b(?:of|results)\b[^<>]{0,40}\d[^<>]{0,30}', h)[:4]}
+    debug_dump(company, out)
+    return []
+
+
 ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --

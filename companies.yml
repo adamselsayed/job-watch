@@ -460,7 +460,7 @@
 
 - name: IBM
   industry: Enterprise Software & Cloud
-  ats: avature
+  ats: probe
   board: careers.ibm.com/en_US/careers
   keyword: product United States   # Avature ANDs search words and matches location
   url: https://www.ibm.com/careers/search
