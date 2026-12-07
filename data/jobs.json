@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:14:27+00:00",
+  "generated_at": "2026-12-07T17:15:21+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -847,10 +847,11 @@
     {
       "name": "IBM",
       "industry": "Enterprise Software & Cloud",
-      "ats": "unknown",
-      "board": "ibm",
+      "ats": "avature",
+      "board": "careers.ibm.com/en_US/careers",
+      "keyword": "product United States",
       "url": "https://www.ibm.com/careers/search",
-      "fetched_at": "2026-12-07T17:14:27+00:00",
+      "fetched_at": "2026-12-07T17:15:21+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
