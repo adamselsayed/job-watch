@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:41:33.198Z",
+  "updated_at": "2026-12-07T22:44:29.717Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3282,6 +3282,12 @@
       "at": "2026-12-07T22:41:31.667Z",
       "title": "Senior Product Manager, AI Inference - Dynamo",
       "company": "NVIDIA"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1077481EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-07T22:44:28.201Z",
+      "title": "Clinical Technology Product Manager – CareConnect, Interoperability",
+      "company": "CVS Health"
     }
   },
   "groups": {
