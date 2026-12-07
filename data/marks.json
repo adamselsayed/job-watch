@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:26:38.389Z",
+  "updated_at": "2026-12-07T20:34:15.540Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3203,6 +3203,12 @@
       "status": "archived",
       "at": "2026-12-07T20:26:36.872Z",
       "title": "Senior Product Manager- Informatics- Center Operations",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR0851827EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-07T20:34:14.024Z",
+      "title": "Senior Product Manager (Data Governance Platform)",
       "company": "CVS Health"
     }
   },
