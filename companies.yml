@@ -1,7 +1,7 @@
 # Companies to watch. One block per company.
 #
 #   name:  how the company appears on the dashboard
-#   ats:   greenhouse | lever | ashby | smartrecruiters | workday | phenom | jobvite | rippling | bamboohr | workable | breezy | avature | eightfold | manual | jibe | oracle | talentbrew   (the job-board system the company uses)
+#   ats:   greenhouse | lever | ashby | smartrecruiters | workday | phenom | jobvite | rippling | bamboohr | workable | breezy | avature | eightfold | manual | jibe | oracle | talentbrew | sitemap   (the job-board system the company uses)
 #   board: the company's board token (the slug in its job-board URL)
 #   url:   the public careers page (for reference / linking)
 #   industry: the sidebar industry group the company is listed under (e.g. Healthcare); companies without one go under "Other"
@@ -25,6 +25,7 @@
 #   Breezy:     <board>.breezy.hr  ->  board: <board>
 #   Eightfold:  careers.<co>.com/careers  ->  board: <host>, domain: <domain from robots.txt sitemap line>   (e.g. careers.deere.com / johndeere.com)
 #   Avature:    <host>/<locale>/<portal>/SearchJobs  ->  board: <host>/<locale>/<portal>   (e.g. jobs.siemens.com/en_US/externaljobs)
+#   Sitemap:    sites listing jobs in /sitemap.xml as /jobs/<id>/<title>/ with JobPosting data on each page  ->  board: <host>   (e.g. careers.servicenow.com)
 #   manual:     boards that block automated reads (Dayforce, FedEx's Paradox site). Not fetched; listed under
 #               "Manual Pulls Only" in the sidebar with a link to the careers page.
 #   Jibe/iCIMS: <host>/careers-home/jobs  ->  board: <host>   (e.g. careers.rivian.com)
@@ -69,9 +70,9 @@
 
 - name: ServiceNow
   industry: Enterprise Software & Cloud
-  ats: smartrecruiters
-  board: ServiceNow
-  url: https://careers.servicenow.com/
+  ats: sitemap        # left SmartRecruiters for its own site in Dec 2026
+  board: careers.servicenow.com
+  url: https://careers.servicenow.com/jobs/
 
 - name: Thumbtack
   industry: Home Services & Local Marketplaces

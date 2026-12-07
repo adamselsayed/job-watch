@@ -21,6 +21,7 @@ import sys
 import urllib.request
 import urllib.parse
 import urllib.error
+import zlib
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -488,26 +489,69 @@ def _retry(fn, tries=4):
         except Exception as e:          # noqa: BLE001 - transient 5xx / timeouts are common on Workday
             if i == tries - 1:
                 raise
-            log(f"  retry {i + 1} after: {e}")
-            time.sleep(2 * (i + 1))
+            wait = 2 * (i + 1)
+            if getattr(e, "code", None) == 429:      # "Too Many Requests": back off properly, as long as the site asks (max 60s)
+                after = (e.headers.get("Retry-After") or "") if e.headers else ""
+                wait = min(60, int(after) if after.isdigit() else 15 * (i + 1))
+            log(f"  retry {i + 1} in {wait}s after: {e}")
+            time.sleep(wait)
 
 
-def wd_get(url, timeout=60, as_json=True):
+WORKDAY_GAP = 1.0                     # seconds between Workday requests; it rate-limits across all its customers' boards
+_wd_last = [0.0]
+
+
+def _pace(url):
+    import time
+    if (urllib.parse.urlsplit(url).hostname or "").endswith(".myworkdayjobs.com"):
+        time.sleep(max(0.0, _wd_last[0] + WORKDAY_GAP - time.monotonic()))
+        _wd_last[0] = time.monotonic()
+
+
+def wd_get(url, timeout=60, as_json=True, tries=4):
     def go():
+        _pace(url)
         req = urllib.request.Request(url, headers=_WD_HEADERS)
         with _WD_OPENER.open(req, timeout=timeout) as r:
             raw = r.read().decode("utf-8", "replace")
             return json.loads(raw) if as_json else raw
-    return _retry(go)
+    return _retry(go, tries)
 
 
 def fetch_json_post(url, body, timeout=60):
     def go():
+        _pace(url)
         req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
                                      headers={**_WD_HEADERS, "Content-Type": "application/json"})
         with _WD_OPENER.open(req, timeout=timeout) as r:
             return json.loads(r.read().decode("utf-8"))
     return _retry(go)
+
+
+PREV_BY_COMPANY = {}                  # company name -> rows of the last snapshot (filled by main)
+_ROW_FIELDS = ("job_id", "req_id", "title", "location", "location_detail", "department", "published_at", "updated_at", "url", "salary")
+
+
+def previous_row(company, url_end):
+    """The last snapshot's row for a posting, by the end of its URL (open or recently closed)."""
+    return next((j for j in PREV_BY_COMPANY.get(company["name"], []) if (j.get("url") or "").rstrip("/").endswith(url_end.rstrip("/"))), None)
+
+
+def reuse_row(prev, title):
+    """A still-listed posting whose page wasn't (or couldn't be) opened this time: keep what we already know."""
+    r = {k: prev.get(k) for k in _ROW_FIELDS}
+    r.update(title=title or prev["title"], _meta_text="", _content="", _remote=(prev.get("remote"), prev.get("remote_confidence")))
+    if prev.get("partial"):
+        r["partial"] = True
+    return r
+
+
+def foreign_only(loc):
+    """True only when a single location plainly names a foreign country first or last ("India, Pune")."""
+    parts = [x.strip() for x in loc.split(",") if x.strip()]
+    if not parts or any(x.lower() in US_STATES or x.upper() in US_STATE_ABBR | {"US", "USA"} or "united states" in x.lower() for x in parts):
+        return False
+    return parts[0].lower() in WORLD_COUNTRIES or parts[-1].lower() in WORLD_COUNTRIES
 
 
 DEBUG = os.environ.get("JOBWATCH_DEBUG") == "1"
@@ -553,16 +597,47 @@ def fetch_workday(company):
         total = int((first_page or {}).get("total") or 0)          # later pages report total=0
         if not items or offset >= total or offset > 6000:
             break
-    out, first_detail, orgs = [], None, {}
+    if len(postings) < 0.9 * min(total, 6000):                     # a cut-off list would wrongly close everything missing from it
+        raise ValueError(f"Workday returned only {len(postings)} of {total} postings")
+    company["_board_total"] = len(postings)
+    def known(jp):                                                 # new roles first, so a rate limit costs re-checks rather than news
+        p = previous_row(company, jp["externalPath"]) if title_matches(jp.get("title") or "") and jp.get("externalPath") else None
+        return bool(p and not p.get("partial"))
+    postings.sort(key=known)
+    out, first_detail, orgs, fails = [], None, {}, 0
     for jp in postings:
         title = jp.get("title", "") or ""
         if not title_matches(title):
             continue
         path = jp.get("externalPath") or ""
-        try:
-            d = wd_get(f"{base}{path}")
-        except Exception as e:          # noqa: BLE001
-            log(f"[{company['name']}] detail fetch failed for {path}: {e}")
+        # Open as few pages as possible, or Workday starts refusing them (HTTP 429): skip plainly foreign roles, and
+        # reuse what we know about roles already in the snapshot, re-reading each of those once a week.
+        listed = jp.get("locationsText") or ""
+        if foreign_only(listed):
+            continue
+        prev = previous_row(company, path) if path else None
+        if prev and not prev.get("partial") and prev.get("title") == title and zlib.crc32(path.encode()) % 7 != datetime.now(timezone.utc).weekday():
+            out.append(reuse_row(prev, title))
+            continue
+        d = None
+        if fails < 3:                                              # three refusals in a row: stop asking this board for pages
+            try:
+                d = wd_get(f"{base}{path}", tries=2)
+                fails = 0
+            except Exception as e:          # noqa: BLE001
+                fails += 1
+                log(f"[{company['name']}] detail fetch failed for {path}: {e}")
+        if d is None:                                              # still listed, so never drop it (that would show it as closed)
+            place = path.split("/")[2] if path.count("/") >= 3 else ""
+            if prev:
+                out.append(reuse_row(prev, title))
+            elif not filters and not foreign_only(place.replace("-", ",")):
+                if not listed or re.match(r"\d+ Locations", listed):
+                    listed = re.sub(r"-+", " ", place).strip()
+                jid = re.sub(r"-\d{1,2}$", "", path.rsplit("_", 1)[-1])
+                out.append({"job_id": jid, "req_id": jid, "title": title, "location": listed, "location_detail": "", "department": "",
+                            "published_at": None, "updated_at": None, "url": f"https://{tenant_host}.myworkdayjobs.com/{site}{path}",
+                            "salary": None, "partial": True, "_meta_text": "", "_content": ""})     # details filled in by a later sweep
             continue
         info = d.get("jobPostingInfo") or {}
         if first_detail is None:
@@ -1438,7 +1513,51 @@ def fetch_breezy(company):
     return out
 
 
-ADAPTERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
+def fetch_sitemap(company):
+    """Career sites that list every job in /sitemap.xml as /jobs/<id>/<title-slug>/ and put schema.org JobPosting data
+    on each job page (ServiceNow since Dec 2026; its search pages ignore ?page= because of caching).  board = "<host>" """
+    import time
+    host = company["board"].strip("/")
+    xml = wd_get(f"https://{host}/sitemap.xml", as_json=False)
+    urls = list(dict.fromkeys(html.unescape(u) for u in re.findall(r"<loc>\s*(https?://[^<\s]+/jobs/[^/<\s]*\d[^/<\s]*/[^/<\s]+/?)\s*</loc>", xml)))
+    company["_board_total"] = len(urls)
+    out, tried, failed = [], 0, 0
+    for url in urls:
+        jid, slug = url.rstrip("/").split("/")[-2:]
+        if not title_matches(slug.replace("-", " ")):
+            continue
+        tried += 1
+        try:
+            page = wd_get(url, as_json=False, tries=2)
+            ld = json.loads(re.search(r'<script[^>]*application/ld(?:\+|&#x2B;)json[^>]*>(.*?)</script>', page, re.S | re.I).group(1))
+            time.sleep(0.3)
+        except Exception as e:          # noqa: BLE001
+            failed += 1
+            log(f"[{company['name']}] detail fetch failed for {url}: {e}")
+            prev = previous_row(company, f"/{jid}/{slug}")
+            if prev:
+                out.append(reuse_row(prev, prev["title"]))
+            continue
+        places = ld.get("jobLocation") or []
+        addrs = [(p.get("address") or {}) for p in (places if isinstance(places, list) else [places])]
+        locs = [", ".join(dict.fromkeys(x for x in (a.get("addressLocality"), a.get("addressRegion"), a.get("addressCountry")) if x)) for a in addrs]
+        # "&lt;&lt;$149,800 - $262,200&gt;&gt;" would otherwise be stripped as if it were an HTML tag
+        content = strip_html(re.sub(r"&[lg]t;", " ", ld.get("description") or ""))
+        m = re.search(r'#remote"></use></svg>\s*([^<]+?)\s*</li>', page)          # ServiceNow work persona: Flexible / Remote / In-Office
+        persona = m.group(1) if m else ""
+        ident = ld.get("identifier")
+        out.append({"job_id": jid, "req_id": (ident if isinstance(ident, str) else None) or jid.upper(),
+                    "title": re.sub(r"\s+", " ", html.unescape(ld.get("title") or "")).strip(),
+                    "location": "; ".join(x for x in locs if x), "location_detail": "", "department": html.unescape(ld.get("industry") or ""),
+                    "published_at": ld.get("datePosted"), "updated_at": None, "url": url, "salary": salary_from_text(content),
+                    "_meta_text": "workplacetype: " + ("hybrid" if persona.lower() == "flexible" else persona), "_content": content})
+    if failed > tried / 2:
+        raise ValueError(f"could not read {failed} of {tried} job pages")
+    debug_dump(company, {"total": len(urls), "opened": tried, "failed": failed, "kept_rows": [{k: v for k, v in r.items() if k != "_content"} for r in out]})
+    return out
+
+
+ADAPTERS = {"sitemap": fetch_sitemap, "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
             "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
 
@@ -1472,6 +1591,8 @@ def matches(job, company=None):
     remote, conf = classify_remote(job["location"], job["title"],
                                    " ".join(x for x in (job["_meta_text"], job["location_detail"]) if x),
                                    job["_content"])
+    if job.get("_remote"):
+        remote, conf = job["_remote"]               # row reused from the last snapshot
     j = {k: v for k, v in job.items() if not k.startswith("_")}
     j["us"] = us                      # True / None (None => "verify" flag on dashboard)
     j["remote"] = remote
@@ -1512,6 +1633,9 @@ def main(only=None):
     prev_companies = {c["name"]: c for c in prev.get("companies", [])}
     ts = now_iso()
     changes = []
+    PREV_BY_COMPANY.clear()
+    for j in prev_jobs.values():
+        PREV_BY_COMPANY.setdefault(j.get("company"), []).append(j)
 
     company_status = []
     fetched_keys_by_company = {}
@@ -1524,6 +1648,10 @@ def main(only=None):
             continue
         adapter = ADAPTERS.get(c["ats"])
         status = {**c, "fetched_at": ts}
+        was = prev_companies.get(c["name"]) or {}
+        last_total = was.get("last_total") or was.get("total_jobs") or 0      # jobs on the board when it last had any
+        if last_total:
+            status["last_total"] = last_total
         if not adapter:
             status.update(status="error", error=f"unknown ats '{c['ats']}' (use greenhouse, lever or ashby)")
             company_status.append(status)
@@ -1543,6 +1671,19 @@ def main(only=None):
             company_status.append(status)
             log(f"[{c['name']}] ERROR {e}")
             continue
+        board_total = c.pop("_board_total", len(raw))
+        # A board that suddenly reads as empty usually moved or broke. Keep its roles open and show a warning instead
+        # of closing them all. Small boards can really empty out, so those are believed after 3 days.
+        if not board_total and any(j.get("status") == "open" and not j.get("pinned") for j in PREV_BY_COMPANY.get(c["name"], [])):
+            since = was.get("empty_since") or ts
+            if last_total >= 10 or datetime.fromisoformat(ts) - datetime.fromisoformat(since) < timedelta(days=3):
+                status.update(status="error", empty_since=since,
+                              error=f"Board shows 0 jobs since {since[:10]} (had {last_total}); roles kept open. The company may have moved its job board.")
+                company_status.append(status)
+                log(f"[{c['name']}] WARNING {status['error']}")
+                continue
+        if board_total:
+            status["last_total"] = board_total
         kept = []
         for job in raw:
             ok, j = matches(job, c)
@@ -1551,7 +1692,7 @@ def main(only=None):
                 j["key"] = f"{c['ats']}:{c['board']}:{j['job_id']}"
                 kept.append(j)
         fetched_keys_by_company[c["name"]] = {j["key"] for j in kept}
-        status.update(status="ok", error=None, total_jobs=len(raw), matched=len(kept))
+        status.update(status="ok", error=None, total_jobs=board_total, matched=len(kept))
         company_status.append(status)
         log(f"[{c['name']}] {len(raw)} jobs on board, {len(kept)} match")
 
