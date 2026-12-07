@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:03:37+00:00",
+  "generated_at": "2026-12-07T17:14:27+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -842,6 +842,18 @@
       "status": "ok",
       "error": null,
       "total_jobs": 3,
+      "matched": 0
+    },
+    {
+      "name": "IBM",
+      "industry": "Enterprise Software & Cloud",
+      "ats": "unknown",
+      "board": "ibm",
+      "url": "https://www.ibm.com/careers/search",
+      "fetched_at": "2026-12-07T17:14:27+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
       "matched": 0
     }
   ],
@@ -12116,32 +12128,6 @@
       "closed_at": "2026-11-11T14:04:16+00:00"
     },
     {
-      "job_id": "102824321392",
-      "req_id": null,
-      "title": "Group Product Manager, Privacy",
-      "location": "Remote",
-      "location_detail": "United States",
-      "department": "",
-      "published_at": "2026-11-03",
-      "updated_at": null,
-      "url": "https://www.careers.ford.com/en/job/united-states/group-product-manager-privacy/48560/102824321392",
-      "salary": {
-        "min": 115500,
-        "max": 268300,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "remote",
-      "remote_confidence": "high",
-      "company": "Ford",
-      "key": "talentbrew:www.careers.ford.com/en:102824321392",
-      "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-11-06T22:48:50+00:00",
-      "status": "closed",
-      "closed_at": "2026-11-07T13:41:39+00:00"
-    },
-    {
       "job_id": "744000159235840",
       "req_id": "JB0076226",
       "title": "Technical Product Manager, Legal AI and Platforms ",
@@ -12291,53 +12277,6 @@
       "last_seen": "2026-11-10T14:00:01+00:00",
       "status": "closed",
       "closed_at": "2026-11-11T14:04:16+00:00"
-    },
-    {
-      "job_id": "JR104409",
-      "req_id": "JR104409",
-      "title": "Sr Product Manager",
-      "location": "Salt Lake City, UT; Remote, United States of America",
-      "location_detail": "",
-      "department": "CHG Management, Inc.",
-      "published_at": "2026-11-01",
-      "updated_at": null,
-      "url": "https://chghealthcare.wd1.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Product-Manager_JR104409",
-      "salary": null,
-      "us": true,
-      "remote": "remote",
-      "remote_confidence": "high",
-      "company": "CHG Healthcare",
-      "key": "workday:chghealthcare.wd1/External:JR104409",
-      "first_seen": "2026-11-02T14:00:12+00:00",
-      "last_seen": "2026-11-06T19:38:39+00:00",
-      "status": "closed",
-      "closed_at": "2026-11-06T22:48:50+00:00"
-    },
-    {
-      "job_id": "744000158742369",
-      "req_id": "JB0075783",
-      "title": "Business Systems Product Manager",
-      "location": "Hybrid - Santa Clara, CALIFORNIA, United States",
-      "location_detail": "",
-      "department": "Customer Excellence HQ",
-      "published_at": "2026-10-30T13:19:58.909Z",
-      "updated_at": null,
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158742369-business-systems-product-manager",
-      "salary": {
-        "min": 126800,
-        "max": 221900,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "hybrid",
-      "remote_confidence": "high",
-      "company": "ServiceNow",
-      "key": "smartrecruiters:ServiceNow:744000158742369",
-      "first_seen": "2026-10-30T13:50:09+00:00",
-      "last_seen": "2026-11-06T14:00:14+00:00",
-      "status": "closed",
-      "closed_at": "2026-11-06T22:48:50+00:00"
     },
     {
       "job_id": "CISCISGLOBAL2019462EXTERNALENGLOBAL",
@@ -13366,58 +13305,6 @@
       "closed_at": "2026-11-11T14:04:16+00:00"
     },
     {
-      "job_id": "8325411",
-      "req_id": "JR10103",
-      "title": "Specialist Seller - Enterprise Select -(AI Products)",
-      "location": "Remote - CA; Remote - NC",
-      "location_detail": "San Francisco - SF9",
-      "department": "Product Specialists",
-      "published_at": "2026-10-26T15:09:05-04:00",
-      "updated_at": "2026-11-03T16:05:17-05:00",
-      "url": "https://www.samsara.com/company/careers/roles/8325411?gh_jid=8325411",
-      "salary": {
-        "min": 350000,
-        "max": 350000,
-        "currency": "USD",
-        "source": "posting"
-      },
-      "us": true,
-      "remote": "remote",
-      "remote_confidence": "high",
-      "company": "Samsara",
-      "key": "greenhouse:samsara:8325411",
-      "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-11-06T14:00:14+00:00",
-      "status": "closed",
-      "closed_at": "2026-11-06T22:48:50+00:00"
-    },
-    {
-      "job_id": "8325410",
-      "req_id": "JR10103",
-      "title": "Specialist Seller - Enterprise Select - (AI Products)",
-      "location": "Remote - CA; Remote - NY; Remote - OH; Remote - TX",
-      "location_detail": "San Francisco - SF9",
-      "department": "Product Specialists",
-      "published_at": "2026-10-26T15:08:46-04:00",
-      "updated_at": "2026-11-03T16:04:59-05:00",
-      "url": "https://www.samsara.com/company/careers/roles/8325410?gh_jid=8325410",
-      "salary": {
-        "min": 350000,
-        "max": 350000,
-        "currency": "USD",
-        "source": "posting"
-      },
-      "us": true,
-      "remote": "remote",
-      "remote_confidence": "high",
-      "company": "Samsara",
-      "key": "greenhouse:samsara:8325410",
-      "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-11-06T14:00:14+00:00",
-      "status": "closed",
-      "closed_at": "2026-11-06T22:48:50+00:00"
-    },
-    {
       "job_id": "CISCISGLOBAL2028149EXTERNALENGLOBAL",
       "req_id": "2028149",
       "title": "Outbound Product Manager",
@@ -14364,32 +14251,6 @@
       "last_seen": "2026-11-24T14:13:15+00:00",
       "status": "closed",
       "closed_at": "2026-11-24T19:18:08+00:00"
-    },
-    {
-      "job_id": "8256425",
-      "req_id": "JR12293",
-      "title": "Staff Product Operations Manager, Platform",
-      "location": "Remote - US",
-      "location_detail": "Remote - SF Bay Area",
-      "department": "R&D Ops",
-      "published_at": "2026-10-09T16:47:09-04:00",
-      "updated_at": "2026-10-30T11:59:45-04:00",
-      "url": "https://www.samsara.com/company/careers/roles/8256425?gh_jid=8256425",
-      "salary": {
-        "min": 126000,
-        "max": 225000,
-        "currency": "USD",
-        "source": "posting"
-      },
-      "us": true,
-      "remote": "remote",
-      "remote_confidence": "high",
-      "company": "Samsara",
-      "key": "greenhouse:samsara:8256425",
-      "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-11-06T14:00:14+00:00",
-      "status": "closed",
-      "closed_at": "2026-11-06T22:48:50+00:00"
     },
     {
       "job_id": "744000154541440",
@@ -15432,27 +15293,6 @@
       "last_seen": "2026-12-03T15:34:32+00:00",
       "status": "closed",
       "closed_at": "2026-12-04T21:20:04+00:00"
-    },
-    {
-      "job_id": "744000149963169",
-      "req_id": "REF33022E",
-      "title": "Senior Director, Product Management - Identity Digital Intelligence",
-      "location": "Remote - United States",
-      "location_detail": "",
-      "department": "Product Management",
-      "published_at": "2026-09-16T22:34:32.680Z",
-      "updated_at": null,
-      "url": "https://jobs.smartrecruiters.com/Experian/744000149963169-senior-director-product-management-identity-digital-intelligence",
-      "salary": null,
-      "us": true,
-      "remote": "remote",
-      "remote_confidence": "high",
-      "company": "Experian",
-      "key": "smartrecruiters:Experian:744000149963169",
-      "first_seen": "2026-10-30T05:15:36+00:00",
-      "last_seen": "2026-11-06T14:00:14+00:00",
-      "status": "closed",
-      "closed_at": "2026-11-06T22:48:50+00:00"
     },
     {
       "job_id": "20103",
