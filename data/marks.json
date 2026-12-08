@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:49:57.982Z",
+  "updated_at": "2026-12-08T02:18:23.957Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3346,7 +3346,8 @@
       "Housecall Pro",
       "Hitachi",
       "ChargePoint",
-      "AutoNation"
+      "AutoNation",
+      "LEGO"
     ],
     "tertiary": [
       "onX",
@@ -3399,7 +3400,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-05T00:07:15.081Z"
+    "at": "2026-12-08T02:18:22.438Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
