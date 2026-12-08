@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:41:52.064Z",
+  "updated_at": "2026-12-08T19:42:14.383Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2060,8 +2060,8 @@
       "company": "Siemens"
     },
     "avature:jobs.siemens.com/en_US/externaljobs:526869": {
-      "status": "open",
-      "at": "2026-12-06T04:35:29.585Z",
+      "status": "archived",
+      "at": "2026-12-08T19:42:12.868Z",
       "title": "Principal Product Manager - RTL-to-GDS Digital Implementation",
       "company": "Siemens"
     },
