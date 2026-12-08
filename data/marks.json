@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:43:08.600Z",
+  "updated_at": "2026-12-08T19:43:17.172Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3347,6 +3347,12 @@
       "status": "archived",
       "at": "2026-12-08T19:43:07.649Z",
       "title": "Small Power Transformer Product Manager.",
+      "company": "Hitachi"
+    },
+    "workday:hitachi.wd1/hitachi:R0152345": {
+      "status": "archived",
+      "at": "2026-12-08T19:43:15.658Z",
+      "title": "Service HV Product Manager",
       "company": "Hitachi"
     }
   },
