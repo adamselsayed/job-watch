@@ -1226,6 +1226,11 @@
 "first_seen": "2026-12-04",
 "posted": "2026-12-03"
 },
+"phenom:careers.autonation.com/us/en:AUMAIHUSJR2026153423EXTERNALENUS": {
+"company": "AutoNation",
+"first_seen": "2026-12-08",
+"posted": "2026-12-07"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2015048EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-11-09",
@@ -2104,6 +2109,11 @@
 "smartrecruiters:Experian:744000165824129": {
 "company": "Experian",
 "first_seen": "2026-12-07",
+"posted": "2026-12-07"
+},
+"smartrecruiters:Experian:744000165843669": {
+"company": "Experian",
+"first_seen": "2026-12-08",
 "posted": "2026-12-07"
 },
 "smartrecruiters:ServiceNow:744000108296495": {
@@ -3877,5 +3887,5 @@
 "posted": "2026-12-06"
 }
 },
-"updated_at": "2026-12-07T21:50:26+00:00"
+"updated_at": "2026-12-08T03:11:57+00:00"
 }
