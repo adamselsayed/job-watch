@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:43:59.990Z",
+  "updated_at": "2026-12-08T19:44:25.378Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3359,6 +3359,12 @@
       "status": "archived",
       "at": "2026-12-08T19:43:58.786Z",
       "title": "Large Power Transformer Product Manager.",
+      "company": "Hitachi"
+    },
+    "workday:hitachi.wd1/hitachi:R0147632": {
+      "status": "archived",
+      "at": "2026-12-08T19:44:23.865Z",
+      "title": "Manager, Product Management — Hitachi IQ and AI solutions",
       "company": "Hitachi"
     }
   },
