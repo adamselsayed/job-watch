@@ -464,3 +464,9 @@
   ats: manual   # careers.ibm.com answers automated reads with a bot check
   board: ibm
   url: https://www.ibm.com/careers/search?q=product%20manager
+
+- name: Kaiser Permanente
+  industry: Healthcare
+  ats: talentbrew
+  board: www.kaiserpermanentejobs.org/en
+  url: https://www.kaiserpermanentejobs.org/en/business-careers
