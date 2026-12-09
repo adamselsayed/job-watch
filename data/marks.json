@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:51:15.300Z",
+  "updated_at": "2026-12-09T23:52:50.536Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3480,6 +3480,12 @@
       "at": "2026-12-09T23:51:13.787Z",
       "title": "Senior Product Manager",
       "company": "Housecall Pro"
+    },
+    "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR32450EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-09T23:52:49.022Z",
+      "title": "Clinical Product Manager, CT",
+      "company": "Siemens Healthineers"
     }
   },
   "groups": {
