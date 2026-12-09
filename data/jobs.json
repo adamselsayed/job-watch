@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:01:45+00:00",
+  "generated_at": "2026-12-09T04:02:43+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -925,7 +925,7 @@
       "ats": "talentbrew",
       "board": "www.kaiserpermanentejobs.org/en",
       "url": "https://www.kaiserpermanentejobs.org/en/business-careers",
-      "fetched_at": "2026-12-09T04:01:45+00:00",
+      "fetched_at": "2026-12-09T04:02:43+00:00",
       "last_total": 587,
       "status": "ok",
       "error": null,
@@ -2063,14 +2063,19 @@
       "published_at": "2026-12-04",
       "updated_at": null,
       "url": "https://www.kaiserpermanentejobs.org/en/job/reno/product-development-product-management-consultant-ii/641/104168503824",
-      "salary": null,
+      "salary": {
+        "min": 76400,
+        "max": 98780,
+        "currency": "USD",
+        "source": "description"
+      },
       "us": true,
       "remote": "remote",
       "remote_confidence": "medium",
       "company": "Kaiser Permanente",
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:104168503824",
       "first_seen": "2026-12-09T04:00:38+00:00",
-      "last_seen": "2026-12-09T04:01:45+00:00",
+      "last_seen": "2026-12-09T04:02:43+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6910,14 +6915,19 @@
       "published_at": "2026-11-11",
       "updated_at": null,
       "url": "https://www.kaiserpermanentejobs.org/en/job/atlanta/senior-director-mas-ga-medicare-product-leader/641/103155626608",
-      "salary": null,
+      "salary": {
+        "min": 227500,
+        "max": 294360,
+        "currency": "USD",
+        "source": "description"
+      },
       "us": true,
       "remote": "unknown",
       "remote_confidence": "none",
       "company": "Kaiser Permanente",
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:103155626608",
       "first_seen": "2026-12-09T04:00:38+00:00",
-      "last_seen": "2026-12-09T04:01:45+00:00",
+      "last_seen": "2026-12-09T04:02:43+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7390,14 +7400,19 @@
       "published_at": "2026-11-03",
       "updated_at": null,
       "url": "https://www.kaiserpermanentejobs.org/en/job/oakland/lead-product-consultant-sales-contact-center-platforms/641/90303339072",
-      "salary": null,
+      "salary": {
+        "min": 133100,
+        "max": 172150,
+        "currency": "USD",
+        "source": "description"
+      },
       "us": true,
       "remote": "unknown",
       "remote_confidence": "none",
       "company": "Kaiser Permanente",
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:90303339072",
       "first_seen": "2026-12-09T04:00:38+00:00",
-      "last_seen": "2026-12-09T04:01:45+00:00",
+      "last_seen": "2026-12-09T04:02:43+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7437,14 +7452,19 @@
       "published_at": "2026-11-02",
       "updated_at": null,
       "url": "https://www.kaiserpermanentejobs.org/en/job/greensboro/product-manager-v-imaging-cardiology-greensboro-nc/641/102015064304",
-      "salary": null,
+      "salary": {
+        "min": 133800,
+        "max": 173140,
+        "currency": "USD",
+        "source": "description"
+      },
       "us": true,
       "remote": "unknown",
       "remote_confidence": "none",
       "company": "Kaiser Permanente",
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:102015064304",
       "first_seen": "2026-12-09T04:00:38+00:00",
-      "last_seen": "2026-12-09T04:01:45+00:00",
+      "last_seen": "2026-12-09T04:02:43+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9407,14 +9427,19 @@
       "published_at": "2026-09-29",
       "updated_at": null,
       "url": "https://www.kaiserpermanentejobs.org/en/job/greensboro/it-product-manager-iv-application-and-infrastructure-modernization/641/96363142112",
-      "salary": null,
+      "salary": {
+        "min": 114900,
+        "max": 148610,
+        "currency": "USD",
+        "source": "description"
+      },
       "us": true,
       "remote": "hybrid",
       "remote_confidence": "low",
       "company": "Kaiser Permanente",
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:96363142112",
       "first_seen": "2026-12-09T04:00:38+00:00",
-      "last_seen": "2026-12-09T04:01:45+00:00",
+      "last_seen": "2026-12-09T04:02:43+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9454,14 +9479,19 @@
       "published_at": "2026-09-28",
       "updated_at": null,
       "url": "https://www.kaiserpermanentejobs.org/en/job/greensboro/product-manager-iv-epic-cogito-analytics/641/101273987216",
-      "salary": null,
+      "salary": {
+        "min": 114900,
+        "max": 148610,
+        "currency": "USD",
+        "source": "description"
+      },
       "us": true,
       "remote": "unknown",
       "remote_confidence": "none",
       "company": "Kaiser Permanente",
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:101273987216",
       "first_seen": "2026-12-09T04:00:38+00:00",
-      "last_seen": "2026-12-09T04:01:45+00:00",
+      "last_seen": "2026-12-09T04:02:43+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9683,14 +9713,19 @@
       "published_at": "2026-09-17",
       "updated_at": null,
       "url": "https://www.kaiserpermanentejobs.org/en/job/hyattsville/strategy-consultant-v-medicare-products/641/100738620624",
-      "salary": null,
+      "salary": {
+        "min": 156400,
+        "max": 202290,
+        "currency": "USD",
+        "source": "description"
+      },
       "us": true,
       "remote": "unknown",
       "remote_confidence": "none",
       "company": "Kaiser Permanente",
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:100738620624",
       "first_seen": "2026-12-09T04:00:38+00:00",
-      "last_seen": "2026-12-09T04:01:45+00:00",
+      "last_seen": "2026-12-09T04:02:43+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10027,14 +10062,19 @@
       "published_at": "2026-08-20",
       "updated_at": null,
       "url": "https://www.kaiserpermanentejobs.org/en/job/greensboro/product-manager-iv-healthplan-technology-services/641/99466030000",
-      "salary": null,
+      "salary": {
+        "min": 114900,
+        "max": 148610,
+        "currency": "USD",
+        "source": "description"
+      },
       "us": true,
       "remote": "unknown",
       "remote_confidence": "none",
       "company": "Kaiser Permanente",
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:99466030000",
       "first_seen": "2026-12-09T04:00:38+00:00",
-      "last_seen": "2026-12-09T04:01:45+00:00",
+      "last_seen": "2026-12-09T04:02:43+00:00",
       "status": "open",
       "closed_at": null
     },
