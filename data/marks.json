@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:50:43.636Z",
+  "updated_at": "2026-12-09T23:50:58.833Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3456,6 +3456,18 @@
       "at": "2026-12-09T23:50:42.120Z",
       "title": "Lead Product Manager(Flex)",
       "company": "UPS"
+    },
+    "greenhouse:bluerivertech:8335581": {
+      "status": "applied",
+      "at": "2026-12-09T23:50:56.589Z",
+      "title": "Sr Product Manager, Large Ag Autonomy",
+      "company": "Blue River Technology"
+    },
+    "greenhouse:bluerivertech:8241510": {
+      "status": "applied",
+      "at": "2026-12-09T23:50:57.320Z",
+      "title": "Sr Product Manager, Autonomous Construction",
+      "company": "Blue River Technology"
     }
   },
   "groups": {
