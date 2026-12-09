@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:37:22+00:00",
+  "generated_at": "2026-12-08T23:53:38+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -25,12 +25,12 @@
       "ats": "greenhouse",
       "board": "samsara",
       "url": "https://www.samsara.com/company/careers/roles",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 311,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 306,
       "status": "ok",
       "error": null,
-      "total_jobs": 311,
-      "matched": 10
+      "total_jobs": 306,
+      "matched": 13
     },
     {
       "name": "Motive",
@@ -38,12 +38,12 @@
       "ats": "greenhouse",
       "board": "gomotive",
       "url": "https://gomotive.com/company/careers/jobs/",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 182,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 179,
       "status": "ok",
       "error": null,
-      "total_jobs": 182,
-      "matched": 7
+      "total_jobs": 179,
+      "matched": 8
     },
     {
       "name": "Toast",
@@ -51,7 +51,7 @@
       "ats": "greenhouse",
       "board": "toast",
       "url": "https://careers.toasttab.com/jobs/search",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 274,
       "status": "ok",
       "error": null,
@@ -64,12 +64,12 @@
       "ats": "smartrecruiters",
       "board": "Experian",
       "url": "https://jobs.experian.com/jobs",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 416,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 420,
       "status": "ok",
       "error": null,
-      "total_jobs": 416,
-      "matched": 6
+      "total_jobs": 420,
+      "matched": 7
     },
     {
       "name": "Komodo Health",
@@ -77,11 +77,11 @@
       "ats": "greenhouse",
       "board": "komodohealth",
       "url": "https://job-boards.greenhouse.io/komodohealth",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 18,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 17,
       "status": "ok",
       "error": null,
-      "total_jobs": 18,
+      "total_jobs": 17,
       "matched": 0
     },
     {
@@ -90,7 +90,7 @@
       "ats": "sitemap",
       "board": "careers.servicenow.com",
       "url": "https://careers.servicenow.com/jobs/",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 927,
       "status": "ok",
       "error": null,
@@ -103,11 +103,11 @@
       "ats": "ashby",
       "board": "thumbtack",
       "url": "https://careers.thumbtack.com/jobs",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 48,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 44,
       "status": "ok",
       "error": null,
-      "total_jobs": 48,
+      "total_jobs": 44,
       "matched": 1
     },
     {
@@ -116,7 +116,7 @@
       "ats": "greenhouse",
       "board": "chargepoint",
       "url": "https://www.chargepoint.com/about/opportunities",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 44,
       "status": "ok",
       "error": null,
@@ -129,11 +129,11 @@
       "ats": "greenhouse",
       "board": "life360",
       "url": "https://www.life360.com/open-positions",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 32,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 33,
       "status": "ok",
       "error": null,
-      "total_jobs": 32,
+      "total_jobs": 33,
       "matched": 4
     },
     {
@@ -144,11 +144,11 @@
       "scan": "all",
       "facets": "locationCountry=bc33aa3152ec42d4995f4791a106ed09",
       "url": "https://careers.hitachi.com/jobs",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 739,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 740,
       "status": "ok",
       "error": null,
-      "total_jobs": 739,
+      "total_jobs": 740,
       "matched": 17
     },
     {
@@ -157,11 +157,11 @@
       "ats": "greenhouse",
       "board": "smartsheet",
       "url": "https://www.smartsheet.com/careers-list",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 84,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 81,
       "status": "ok",
       "error": null,
-      "total_jobs": 84,
+      "total_jobs": 81,
       "matched": 4
     },
     {
@@ -170,7 +170,7 @@
       "ats": "phenom",
       "board": "vgcareers.virgingalactic.com/global/en",
       "url": "https://vgcareers.virgingalactic.com/global/en/",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 65,
       "status": "ok",
       "error": null,
@@ -183,11 +183,11 @@
       "ats": "ashby",
       "board": "cognition",
       "url": "https://cognition.com/careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 126,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 129,
       "status": "ok",
       "error": null,
-      "total_jobs": 126,
+      "total_jobs": 129,
       "matched": 2
     },
     {
@@ -196,7 +196,7 @@
       "ats": "workday",
       "board": "amn.wd1/AMN_Careers",
       "url": "https://www.amncareers.com/careers/",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 31,
       "status": "ok",
       "error": null,
@@ -209,12 +209,12 @@
       "ats": "greenhouse",
       "board": "housecall",
       "url": "https://www.housecallpro.com/careers/",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 42,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 41,
       "status": "ok",
       "error": null,
-      "total_jobs": 42,
-      "matched": 6
+      "total_jobs": 41,
+      "matched": 5
     },
     {
       "name": "Serve Robotics",
@@ -222,7 +222,7 @@
       "ats": "ashby",
       "board": "serverobotics",
       "url": "https://www.serverobotics.com/careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 18,
       "status": "ok",
       "error": null,
@@ -235,7 +235,7 @@
       "ats": "workday",
       "board": "nvidia.wd5/NVIDIAExternalCareerSite",
       "url": "https://jobs.nvidia.com/careers",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 2000,
       "status": "ok",
       "error": null,
@@ -249,11 +249,11 @@
       "board": "evgo-careers",
       "country": "US",
       "url": "https://evgo.com/company/careers/#open_positions",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 13,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 12,
       "status": "ok",
       "error": null,
-      "total_jobs": 13,
+      "total_jobs": 12,
       "matched": 0
     },
     {
@@ -262,7 +262,7 @@
       "ats": "greenhouse",
       "board": "nextdoor",
       "url": "https://about.nextdoor.com/careers-list/",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 26,
       "status": "ok",
       "error": null,
@@ -275,7 +275,7 @@
       "ats": "greenhouse",
       "board": "taskrabbit",
       "url": "https://www.taskrabbit.com/careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 21,
       "status": "ok",
       "error": null,
@@ -288,7 +288,7 @@
       "ats": "ashby",
       "board": "angi",
       "url": "https://www.angi.com/careers/jobs",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 25,
       "status": "ok",
       "error": null,
@@ -301,12 +301,12 @@
       "ats": "smartrecruiters",
       "board": "Carecom1",
       "url": "https://www.care.com/careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 49,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 50,
       "status": "ok",
       "error": null,
-      "total_jobs": 49,
-      "matched": 2
+      "total_jobs": 50,
+      "matched": 4
     },
     {
       "name": "Yelp",
@@ -314,7 +314,7 @@
       "ats": "phenom",
       "board": "www.yelp.careers/us/en",
       "url": "https://www.yelp.careers/us/en/search-results",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 57,
       "status": "ok",
       "error": null,
@@ -327,11 +327,11 @@
       "ats": "greenhouse",
       "board": "ayahealthcare",
       "url": "https://www.ayahealthcare.com/corporate-careers/jobs/",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 54,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 55,
       "status": "ok",
       "error": null,
-      "total_jobs": 54,
+      "total_jobs": 55,
       "matched": 2
     },
     {
@@ -340,7 +340,7 @@
       "ats": "workday",
       "board": "chghealthcare.wd1/External",
       "url": "https://chghealthcare.wd1.myworkdayjobs.com/External",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 16,
       "status": "ok",
       "error": null,
@@ -353,7 +353,7 @@
       "ats": "workday",
       "board": "jacksonhealthcare.wd1/careers-jacksonhealthcare",
       "url": "https://jacksonhealthcare.com/careers/search-apply/",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 41,
       "status": "ok",
       "error": null,
@@ -366,12 +366,12 @@
       "ats": "greenhouse",
       "board": "doordashusa",
       "url": "https://careersatdoordash.com/job-search/",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 402,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 403,
       "status": "ok",
       "error": null,
-      "total_jobs": 402,
-      "matched": 8
+      "total_jobs": 403,
+      "matched": 7
     },
     {
       "name": "AutoNation",
@@ -379,11 +379,11 @@
       "ats": "phenom",
       "board": "careers.autonation.com/us/en",
       "url": "https://careers.autonation.com/us/en/search-results",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 719,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 721,
       "status": "ok",
       "error": null,
-      "total_jobs": 719,
+      "total_jobs": 721,
       "matched": 5
     },
     {
@@ -392,7 +392,7 @@
       "ats": "bamboohr",
       "board": "cwx",
       "url": "https://cwx.ai/careers#roles",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 2,
       "status": "ok",
       "error": null,
@@ -406,11 +406,11 @@
       "board": "careers.rivian.com",
       "exclude": "guide, advisor, specialist",
       "url": "https://careers.rivian.com/careers-home/jobs",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 542,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 546,
       "status": "ok",
       "error": null,
-      "total_jobs": 542,
+      "total_jobs": 546,
       "matched": 6
     },
     {
@@ -419,11 +419,11 @@
       "ats": "ashby",
       "board": "rivianvw.tech",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 169,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 166,
       "status": "ok",
       "error": null,
-      "total_jobs": 169,
+      "total_jobs": 166,
       "matched": 2
     },
     {
@@ -432,12 +432,12 @@
       "ats": "talentbrew",
       "board": "www.careers.ford.com/en",
       "url": "https://www.careers.ford.com/en/search-jobs",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 661,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 647,
       "status": "ok",
       "error": null,
-      "total_jobs": 661,
-      "matched": 27
+      "total_jobs": 647,
+      "matched": 22
     },
     {
       "name": "Curri",
@@ -445,7 +445,7 @@
       "ats": "ashby",
       "board": "curri",
       "url": "https://www.curri.com/careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 34,
       "status": "ok",
       "error": null,
@@ -458,7 +458,7 @@
       "ats": "lever",
       "board": "field-ai",
       "url": "https://www.fieldai.com/careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 69,
       "status": "ok",
       "error": null,
@@ -471,11 +471,11 @@
       "ats": "workday",
       "board": "generalmotors.wd5/Careers_GM",
       "url": "https://search-careers.gm.com/en/jobs/",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 581,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 583,
       "status": "ok",
       "error": null,
-      "total_jobs": 581,
+      "total_jobs": 583,
       "matched": 6
     },
     {
@@ -484,11 +484,11 @@
       "ats": "greenhouse",
       "board": "fleetio",
       "url": "https://www.fleetio.com/careers/apply",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 18,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 17,
       "status": "ok",
       "error": null,
-      "total_jobs": 18,
+      "total_jobs": 17,
       "matched": 0
     },
     {
@@ -498,7 +498,7 @@
       "board": "fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
       "link": "https://jobs.hertzcareers.com/#en/sites/CX_1/job/{id}",
       "url": "https://jobs.hertzcareers.com/#en/sites/CX_1/jobs",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 144,
       "status": "ok",
       "error": null,
@@ -511,7 +511,7 @@
       "ats": "oracle",
       "board": "fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
       "url": "https://fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 1,
       "status": "ok",
       "error": null,
@@ -524,7 +524,7 @@
       "ats": "globallogic",
       "board": "globallogic.com",
       "url": "https://www.globallogic.com/career-search-page/",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 17,
       "status": "ok",
       "error": null,
@@ -537,11 +537,11 @@
       "ats": "greenhouse",
       "board": "scoutmotors",
       "url": "https://job-boards.greenhouse.io/scoutmotors",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 194,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 190,
       "status": "ok",
       "error": null,
-      "total_jobs": 194,
+      "total_jobs": 190,
       "matched": 4
     },
     {
@@ -550,7 +550,7 @@
       "ats": "lever",
       "board": "waabi",
       "url": "https://jobs.lever.co/waabi",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 72,
       "status": "ok",
       "error": null,
@@ -563,11 +563,11 @@
       "ats": "workable",
       "board": "lawnstarter",
       "url": "https://apply.workable.com/lawnstarter/",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 23,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 24,
       "status": "ok",
       "error": null,
-      "total_jobs": 23,
+      "total_jobs": 24,
       "matched": 6
     },
     {
@@ -576,11 +576,11 @@
       "ats": "phenom",
       "board": "careers.cisco.com/global/en",
       "url": "https://careers.cisco.com/global/en/search-results",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 1420,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 1433,
       "status": "ok",
       "error": null,
-      "total_jobs": 1420,
+      "total_jobs": 1433,
       "matched": 25
     },
     {
@@ -589,7 +589,7 @@
       "ats": "manual",
       "board": "auction",
       "url": "https://jobs.dayforcehcm.com/en-US/auction/CANDIDATEPORTAL",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
@@ -601,7 +601,7 @@
       "ats": "manual",
       "board": "fedex",
       "url": "https://careers.fedex.com/jobs?keyword=product",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
@@ -613,11 +613,11 @@
       "ats": "phenom",
       "board": "www.jobs-ups.com/us/en",
       "url": "https://www.jobs-ups.com/us/en/search-results",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 2988,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 2984,
       "status": "ok",
       "error": null,
-      "total_jobs": 2988,
+      "total_jobs": 2984,
       "matched": 2
     },
     {
@@ -626,7 +626,7 @@
       "ats": "rippling",
       "board": "onfleet-careers",
       "url": "https://onfleet.com/careers#positions_section",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 15,
       "status": "ok",
       "error": null,
@@ -639,7 +639,7 @@
       "ats": "talentbrew",
       "board": "jobs.bd.com/en",
       "url": "https://jobs.bd.com/en/search-jobs",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 1031,
       "status": "ok",
       "error": null,
@@ -652,11 +652,11 @@
       "ats": "greenhouse",
       "board": "honor",
       "url": "https://www.honorcare.com/honor-careers/#joblist",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 17,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 15,
       "status": "ok",
       "error": null,
-      "total_jobs": 17,
+      "total_jobs": 15,
       "matched": 1
     },
     {
@@ -665,7 +665,7 @@
       "ats": "greenhouse",
       "board": "platformscience",
       "url": "https://www.platformscience.com/jobs",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 23,
       "status": "ok",
       "error": null,
@@ -679,11 +679,11 @@
       "board": "jobs.siemens.com/en_US/externaljobs",
       "url": "https://jobs.siemens.com/en_US/externaljobs",
       "keyword": "product United States",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 434,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 435,
       "status": "ok",
       "error": null,
-      "total_jobs": 434,
+      "total_jobs": 435,
       "matched": 30
     },
     {
@@ -692,11 +692,11 @@
       "ats": "phenom",
       "board": "careers.siemens-healthineers.com/global/en",
       "url": "https://careers.siemens-healthineers.com/global/en/search-results",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 967,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 965,
       "status": "ok",
       "error": null,
-      "total_jobs": 967,
+      "total_jobs": 965,
       "matched": 13
     },
     {
@@ -705,7 +705,7 @@
       "ats": "ashby",
       "board": "propel",
       "url": "https://jobs.ashbyhq.com/propel",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 4,
       "status": "ok",
       "error": null,
@@ -718,7 +718,7 @@
       "ats": "workable",
       "board": "busright",
       "url": "https://apply.workable.com/busright/#jobs",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 4,
       "status": "ok",
       "error": null,
@@ -731,11 +731,11 @@
       "ats": "workday",
       "board": "lego.wd103/LEGO_External",
       "url": "https://www.lego.com/en-us/careers/search",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 233,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 237,
       "status": "ok",
       "error": null,
-      "total_jobs": 233,
+      "total_jobs": 237,
       "matched": 5
     },
     {
@@ -744,11 +744,11 @@
       "ats": "greenhouse",
       "board": "onxmaps",
       "url": "https://www.onxmaps.com/join-our-team",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 31,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 30,
       "status": "ok",
       "error": null,
-      "total_jobs": 31,
+      "total_jobs": 30,
       "matched": 3
     },
     {
@@ -757,7 +757,7 @@
       "ats": "greenhouse",
       "board": "bluerivertech",
       "url": "https://www.bluerivertechnology.com/careers/open-positions/",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 12,
       "status": "ok",
       "error": null,
@@ -771,7 +771,7 @@
       "board": "careers.deere.com",
       "domain": "johndeere.com",
       "url": "https://careers.deere.com/careers",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 94,
       "status": "ok",
       "error": null,
@@ -785,11 +785,11 @@
       "board": "jobs.cvshealth.com/us/en",
       "url": "https://jobs.cvshealth.com/us/en/corporate-jobs",
       "keyword": "product",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
-      "last_total": 964,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 967,
       "status": "ok",
       "error": null,
-      "total_jobs": 964,
+      "total_jobs": 967,
       "matched": 26
     },
     {
@@ -798,12 +798,12 @@
       "ats": "ashby",
       "board": "aurora-operations-inc",
       "url": "https://aurora.tech/careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
-      "last_total": 77,
+      "fetched_at": "2026-12-08T23:53:38+00:00",
+      "last_total": 80,
       "status": "ok",
       "error": null,
-      "total_jobs": 77,
-      "matched": 2
+      "total_jobs": 80,
+      "matched": 3
     },
     {
       "name": "Garmin",
@@ -812,7 +812,7 @@
       "board": "careers.garmin.com",
       "url": "https://careers.garmin.com/jobs",
       "exclude": "support, acquisition, high school, security",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 372,
       "status": "ok",
       "error": null,
@@ -825,7 +825,7 @@
       "ats": "rippling",
       "board": "join-the-hipcamp-team",
       "url": "https://www.hipcamp.com/en-US/about#careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 2,
       "status": "ok",
       "error": null,
@@ -838,7 +838,7 @@
       "ats": "greenhouse",
       "board": "outside",
       "url": "https://www.outsideinc.com/openings/",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 5,
       "status": "ok",
       "error": null,
@@ -851,7 +851,7 @@
       "ats": "bendingspoons",
       "board": "bendingspoons",
       "url": "https://jobs.bendingspoons.com/",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 38,
       "status": "ok",
       "error": null,
@@ -864,7 +864,7 @@
       "ats": "greenhouse",
       "board": "goprojobs",
       "url": "https://job-boards.greenhouse.io/goprojobs",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
@@ -876,7 +876,7 @@
       "ats": "workable",
       "board": "outdoorsy",
       "url": "https://www.outdoorsy.com/jobs",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
@@ -888,7 +888,7 @@
       "ats": "manual",
       "board": "rvshare",
       "url": "https://rvshare.com/careers",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
@@ -900,7 +900,7 @@
       "ats": "breezy",
       "board": "the-dyrt",
       "url": "https://the-dyrt.breezy.hr/",
-      "fetched_at": "2026-12-08T21:37:22+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "last_total": 2,
       "status": "ok",
       "error": null,
@@ -913,7 +913,7 @@
       "ats": "manual",
       "board": "ibm",
       "url": "https://www.ibm.com/careers/search?q=product%20manager",
-      "fetched_at": "2026-12-08T02:45:04+00:00",
+      "fetched_at": "2026-12-08T23:53:38+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
@@ -921,6 +921,58 @@
     }
   ],
   "jobs": [
+    {
+      "job_id": "531977",
+      "req_id": "531977",
+      "title": "Technical Product Senior Manager- Xpedition Layout",
+      "location": "United States",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531977",
+      "salary": {
+        "min": 154200,
+        "max": 277600,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Siemens",
+      "key": "avature:jobs.siemens.com/en_US/externaljobs:531977",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "d601f4cc-02dc-4ef0-9190-65992f7ec227",
+      "req_id": null,
+      "title": "Staff Product Manager, Vehicle ",
+      "location": "Mountain View, CA",
+      "location_detail": "San Francisco, CA | Pittsburgh, PA | Dallas, TX",
+      "department": "Hardware & Embedded Engineering / Hardware & Embedded Engineering",
+      "published_at": "2026-12-08T23:02:11.534+00:00",
+      "updated_at": null,
+      "url": "https://jobs.ashbyhq.com/aurora-operations-inc/d601f4cc-02dc-4ef0-9190-65992f7ec227",
+      "salary": {
+        "min": 181000,
+        "max": 290000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Aurora",
+      "key": "ashby:aurora-operations-inc:d601f4cc-02dc-4ef0-9190-65992f7ec227",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
     {
       "job_id": "532131",
       "req_id": "532131",
@@ -943,7 +995,33 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:532131",
       "first_seen": "2026-12-08T21:37:22+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "3743990017318876",
+      "req_id": "P12700",
+      "title": "Staff Product Manager, CareBenefits",
+      "location": "Hybrid - Austin, TX, United States",
+      "location_detail": "",
+      "department": "",
+      "published_at": "2026-12-08T19:09:23.389Z",
+      "updated_at": null,
+      "url": "https://jobs.smartrecruiters.com/Carecom1/3743990017318876-staff-product-manager-carebenefits",
+      "salary": {
+        "min": 180000,
+        "max": 200000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "high",
+      "company": "Care.com",
+      "key": "smartrecruiters:Carecom1:3743990017318876",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -969,7 +1047,54 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:530603",
       "first_seen": "2026-12-08T18:22:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "3743990017316476",
+      "req_id": "P12700",
+      "title": "Staff Product Manager, CareBenefits",
+      "location": "Hybrid - Dallas, TX, United States",
+      "location_detail": "",
+      "department": "",
+      "published_at": "2026-12-08T18:18:25.547Z",
+      "updated_at": null,
+      "url": "https://jobs.smartrecruiters.com/Carecom1/3743990017316476-staff-product-manager-carebenefits",
+      "salary": {
+        "min": 180000,
+        "max": 200000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "high",
+      "company": "Care.com",
+      "key": "smartrecruiters:Carecom1:3743990017316476",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "744000165965150",
+      "req_id": "REF33975G",
+      "title": "Product Manager, Healthcare Platforms & Integrations",
+      "location": "Remote - United States",
+      "location_detail": "",
+      "department": "Product Management",
+      "published_at": "2026-12-08T11:48:04.660Z",
+      "updated_at": null,
+      "url": "https://jobs.smartrecruiters.com/Experian/744000165965150-product-manager-healthcare-platforms-integrations",
+      "salary": null,
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Experian",
+      "key": "smartrecruiters:Experian:744000165965150",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -995,7 +1120,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002683",
       "first_seen": "2026-12-08T18:22:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1021,7 +1146,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1119114EXTERNALENUS",
       "first_seen": "2026-12-08T18:22:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1047,7 +1172,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1122434EXTERNALENUS",
       "first_seen": "2026-12-08T18:22:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1073,7 +1198,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027608EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1099,7 +1224,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027604EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1125,7 +1250,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:102822320720",
       "first_seen": "2026-11-11T05:15:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1151,7 +1276,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2017274",
       "first_seen": "2026-12-08T21:37:22+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1177,7 +1302,59 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1124357EXTERNALENUS",
       "first_seen": "2026-12-08T21:37:22+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "104097306336",
+      "req_id": null,
+      "title": "Product Manager",
+      "location": "Dearborn, MI, United States",
+      "location_detail": "Dearborn, MI",
+      "department": "",
+      "published_at": "2026-12-08",
+      "updated_at": null,
+      "url": "https://www.careers.ford.com/en/job/dearborn/product-manager/48560/104097306336",
+      "salary": {
+        "min": 72480,
+        "max": 162120,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Ford",
+      "key": "talentbrew:www.careers.ford.com/en:104097306336",
+      "first_seen": "2026-12-02T21:10:07+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "jbr0004045",
+      "req_id": "JBR0004045",
+      "title": "Director, Solutions Product Management",
+      "location": "Santa Clara, California, United States of America",
+      "location_detail": "",
+      "department": "Marketing & Communications",
+      "published_at": "2026-12-08",
+      "updated_at": null,
+      "url": "https://careers.servicenow.com/jobs/jbr0004045/director-solutions-product-management/",
+      "salary": {
+        "min": 192400,
+        "max": 336700,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "medium",
+      "company": "ServiceNow",
+      "key": "sitemap:careers.servicenow.com:jbr0004045",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1199,7 +1376,7 @@
       "company": "LEGO",
       "key": "workday:lego.wd103/LEGO_External:0000034449",
       "first_seen": "2026-12-07T21:30:22+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1221,7 +1398,7 @@
       "company": "LEGO",
       "key": "workday:lego.wd103/LEGO_External:0000039912",
       "first_seen": "2026-12-07T21:30:22+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1242,7 +1419,7 @@
       "company": "Experian",
       "key": "smartrecruiters:Experian:744000165843669",
       "first_seen": "2026-12-08T02:45:04+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1264,7 +1441,7 @@
       "company": "LEGO",
       "key": "workday:lego.wd103/LEGO_External:0000034976",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1286,7 +1463,7 @@
       "company": "LEGO",
       "key": "workday:lego.wd103/LEGO_External:0000040328",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1307,7 +1484,7 @@
       "company": "Experian",
       "key": "smartrecruiters:Experian:744000165824129",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1333,7 +1510,7 @@
       "company": "Motive",
       "key": "greenhouse:gomotive:8758185002",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1354,7 +1531,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0152345",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1380,7 +1557,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2028398EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1406,7 +1583,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2031599EXTERNALENGLOBAL",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1432,7 +1609,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1061655EXTERNALENUS",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1458,7 +1635,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1118574EXTERNALENUS",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1484,7 +1661,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030750",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1510,7 +1687,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030906",
       "first_seen": "2026-12-07T20:25:28+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1536,7 +1713,7 @@
       "company": "DoorDash",
       "key": "greenhouse:doordashusa:8448696",
       "first_seen": "2026-12-05T21:05:32+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1557,7 +1734,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:531273",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1583,7 +1760,7 @@
       "company": "Toast",
       "key": "greenhouse:toast:8442991",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1604,7 +1781,7 @@
       "company": "Hipcamp",
       "key": "rippling:join-the-hipcamp-team:0d1f6529-5804-46e6-85bc-e78e71484ba8",
       "first_seen": "2026-12-04T06:27:52+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1630,7 +1807,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109748EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1651,7 +1828,7 @@
       "company": "UPS",
       "key": "phenom:www.jobs-ups.com/us/en:UPBUPSGLOBALR26034745EXTERNALENUS",
       "first_seen": "2026-11-20T07:25:24+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1677,33 +1854,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027633EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "101747568944",
-      "req_id": null,
-      "title": "Product Transformation Lead",
-      "location": "Dearborn, MI, United States",
-      "location_detail": "Dearborn, MI",
-      "department": "",
-      "published_at": "2026-12-04",
-      "updated_at": null,
-      "url": "https://www.careers.ford.com/en/job/dearborn/product-transformation-lead/48560/101747568944",
-      "salary": {
-        "min": 86600,
-        "max": 166200,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "hybrid",
-      "remote_confidence": "medium",
-      "company": "Ford",
-      "key": "talentbrew:www.careers.ford.com/en:101747568944",
-      "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1729,7 +1880,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2028003EXTERNALENGLOBAL",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1755,7 +1906,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2031081EXTERNALENGLOBAL",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1781,7 +1932,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1106918EXTERNALENUS",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1807,7 +1958,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109476EXTERNALENUS",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1833,7 +1984,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1106877EXTERNALENUS",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1859,7 +2010,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2032568EXTERNALENGLOBAL",
       "first_seen": "2026-12-05T17:51:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1885,7 +2036,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2016092",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1911,7 +2062,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:531283",
       "first_seen": "2026-12-03T18:45:59+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1937,7 +2088,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:530501",
       "first_seen": "2026-12-03T18:45:59+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1963,7 +2114,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:531304",
       "first_seen": "2026-12-03T18:45:59+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -1989,7 +2140,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:531584",
       "first_seen": "2026-12-03T18:45:59+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2010,7 +2161,7 @@
       "company": "Cognition",
       "key": "ashby:cognition:09006ded-b59f-4967-aec4-62b54f0ee787",
       "first_seen": "2026-12-03T15:34:32+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2031,7 +2182,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0152346",
       "first_seen": "2026-12-03T22:48:33+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2057,33 +2208,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:104145718944",
       "first_seen": "2026-12-03T22:48:33+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "104134618832",
-      "req_id": null,
-      "title": "Technical Product Manager - Corporate Footprint",
-      "location": "Allen Park, MI, United States",
-      "location_detail": "Allen Park, MI",
-      "department": "",
-      "published_at": "2026-12-03",
-      "updated_at": null,
-      "url": "https://www.careers.ford.com/en/job/allen-park/technical-product-manager-corporate-footprint/48560/104134618832",
-      "salary": {
-        "min": 115000,
-        "max": 192900,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "hybrid",
-      "remote_confidence": "medium",
-      "company": "Ford",
-      "key": "talentbrew:www.careers.ford.com/en:104134618832",
-      "first_seen": "2026-12-03T22:48:33+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2109,7 +2234,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:104145715360",
       "first_seen": "2026-12-03T22:48:33+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2135,7 +2260,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1108238EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2161,7 +2286,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2029509EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2182,7 +2307,7 @@
       "company": "AutoNation",
       "key": "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026152847EXTERNALENUS",
       "first_seen": "2026-12-04T21:20:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2208,7 +2333,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002238",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2234,7 +2359,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002275",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2260,7 +2385,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:530783",
       "first_seen": "2026-12-02T21:10:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2286,7 +2411,7 @@
       "company": "Rivian & VW Group Technologies",
       "key": "ashby:rivianvw.tech:05f82a54-7e35-436b-8438-afd55ad4f6f4",
       "first_seen": "2026-12-03T15:34:32+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2312,7 +2437,7 @@
       "company": "Toast",
       "key": "greenhouse:toast:8397045",
       "first_seen": "2026-12-03T15:34:32+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2333,7 +2458,7 @@
       "company": "Rivian",
       "key": "jibe:careers.rivian.com:39254",
       "first_seen": "2026-12-02T21:10:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2359,7 +2484,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:529732",
       "first_seen": "2026-12-02T11:32:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2385,7 +2510,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31808EXTERNALENGLOBAL",
       "first_seen": "2026-11-17T22:51:36+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2411,7 +2536,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2030934EXTERNALENGLOBAL",
       "first_seen": "2026-11-18T20:45:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2437,33 +2562,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027999EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "104097306336",
-      "req_id": null,
-      "title": "Product Manager",
-      "location": "Dearborn, MI, United States",
-      "location_detail": "Dearborn, MI",
-      "department": "",
-      "published_at": "2026-12-02",
-      "updated_at": null,
-      "url": "https://www.careers.ford.com/en/job/dearborn/product-manager/48560/104097306336",
-      "salary": {
-        "min": 72480,
-        "max": 162120,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "hybrid",
-      "remote_confidence": "medium",
-      "company": "Ford",
-      "key": "talentbrew:www.careers.ford.com/en:104097306336",
-      "first_seen": "2026-12-02T21:10:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2489,7 +2588,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:101619708224",
       "first_seen": "2026-12-02T21:10:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2515,7 +2614,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31804EXTERNALENGLOBAL",
       "first_seen": "2026-11-18T20:45:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2541,7 +2640,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2029791EXTERNALENGLOBAL",
       "first_seen": "2026-11-11T14:04:16+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2567,7 +2666,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2028004EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2593,7 +2692,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2028932EXTERNALENGLOBAL",
       "first_seen": "2026-12-03T06:06:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2619,7 +2718,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030667",
       "first_seen": "2026-12-03T15:34:32+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2645,7 +2744,7 @@
       "company": "LawnStarter",
       "key": "workable:lawnstarter:0B298EEA92",
       "first_seen": "2026-12-03T15:34:32+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2671,7 +2770,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2019227",
       "first_seen": "2026-12-03T18:45:59+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2697,7 +2796,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1029565EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2723,7 +2822,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1077481EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2744,7 +2843,7 @@
       "company": "General Motors",
       "key": "workday:generalmotors.wd5/Careers_GM:JR-202624518",
       "first_seen": "2026-12-02T21:10:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2770,7 +2869,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030277",
       "first_seen": "2026-12-03T06:06:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2796,7 +2895,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:104040580096",
       "first_seen": "2026-12-01T17:42:22+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2822,7 +2921,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:104040579792",
       "first_seen": "2026-12-01T17:42:22+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2848,7 +2947,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:104034013392",
       "first_seen": "2026-12-01T17:42:22+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2869,7 +2968,7 @@
       "company": "UPS",
       "key": "phenom:www.jobs-ups.com/us/en:UPBUPSGLOBALR26031872EXTERNALENUS",
       "first_seen": "2026-11-11T00:05:55+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2895,7 +2994,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:101004770528",
       "first_seen": "2026-12-02T11:32:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2921,7 +3020,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:104043551056",
       "first_seen": "2026-12-02T11:32:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2947,7 +3046,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109415EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2973,7 +3072,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001888",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -2999,7 +3098,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001590",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3025,7 +3124,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001159",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3051,7 +3150,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2030657EXTERNALENGLOBAL",
       "first_seen": "2026-11-30T16:18:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3077,7 +3176,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:103992117408",
       "first_seen": "2026-11-30T16:18:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3103,7 +3202,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027891EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3124,7 +3223,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:104001573776",
       "first_seen": "2026-11-30T18:46:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3150,7 +3249,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2030901EXTERNALENGLOBAL",
       "first_seen": "2026-12-01T03:30:30+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3176,7 +3275,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2026324EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3202,7 +3301,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1067677EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3228,7 +3327,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1112580EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3254,7 +3353,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2019102",
       "first_seen": "2026-11-30T18:46:04+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3280,7 +3379,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030763",
       "first_seen": "2026-11-30T16:18:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3306,7 +3405,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:103927635984",
       "first_seen": "2026-11-29T13:57:26+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3332,7 +3431,7 @@
       "company": "LawnStarter",
       "key": "workable:lawnstarter:CE8F58A671",
       "first_seen": "2026-11-27T14:13:51+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3358,7 +3457,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:8404531",
       "first_seen": "2026-12-03T15:34:32+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3384,7 +3483,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:529412",
       "first_seen": "2026-11-25T14:12:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3410,7 +3509,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2026141",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3436,7 +3535,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:103787563840",
       "first_seen": "2026-11-26T14:10:48+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3462,7 +3561,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31873EXTERNALENGLOBAL",
       "first_seen": "2026-11-26T14:10:48+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3488,7 +3587,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2016992",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3514,7 +3613,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2029623",
       "first_seen": "2026-11-15T13:43:03+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3540,7 +3639,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2028023",
       "first_seen": "2026-11-18T14:09:53+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3566,7 +3665,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2029674",
       "first_seen": "2026-11-10T14:00:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3592,7 +3691,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2029673",
       "first_seen": "2026-11-13T14:02:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3618,7 +3717,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2027361",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3644,7 +3743,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2016860",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3670,7 +3769,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2017653",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3696,7 +3795,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2027355",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3717,7 +3816,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0122007",
       "first_seen": "2026-11-25T14:12:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3743,7 +3842,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2027360",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3769,7 +3868,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2020401",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3795,7 +3894,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2016350",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3821,7 +3920,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030510",
       "first_seen": "2026-11-26T14:10:48+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3847,7 +3946,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2020111",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3873,7 +3972,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2019756",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3899,7 +3998,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2019242",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3925,7 +4024,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2023471",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3946,7 +4045,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0003236",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3967,7 +4066,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0003304",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3993,7 +4092,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002535",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4019,7 +4118,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002706",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4045,7 +4144,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0003837",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4071,7 +4170,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030526",
       "first_seen": "2026-11-25T14:12:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4097,7 +4196,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2029995",
       "first_seen": "2026-11-26T14:10:48+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4123,7 +4222,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2014812",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4149,7 +4248,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2027434",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4175,7 +4274,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2029425",
       "first_seen": "2026-11-10T14:00:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4201,7 +4300,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2029162",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4227,7 +4326,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2025501",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4253,7 +4352,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2028926",
       "first_seen": "2026-11-03T14:00:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4279,7 +4378,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2025321",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4305,7 +4404,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2020922",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4331,7 +4430,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2026487",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4357,7 +4456,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2025794",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4383,7 +4482,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2024902",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4409,7 +4508,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2024647",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4435,7 +4534,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2011865",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4461,7 +4560,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2026204",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4487,7 +4586,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2008001",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4513,7 +4612,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2026946",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4539,7 +4638,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2030133",
       "first_seen": "2026-11-18T20:45:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4565,7 +4664,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2027072",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4591,7 +4690,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2026207",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4617,7 +4716,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2027838",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4643,7 +4742,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2028509",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4669,7 +4768,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2025433",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4695,7 +4794,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2022611",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4721,7 +4820,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2024923",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4747,7 +4846,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2022876",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4773,7 +4872,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2020110",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4799,7 +4898,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2021069",
       "first_seen": "2026-11-06T06:59:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4825,7 +4924,7 @@
       "company": "NVIDIA",
       "key": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2021455",
       "first_seen": "2026-11-01T04:40:34+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4851,7 +4950,7 @@
       "company": "Housecall Pro",
       "key": "greenhouse:housecall:6270748004",
       "first_seen": "2026-11-25T14:12:01+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4872,7 +4971,7 @@
       "company": "Taskrabbit",
       "key": "greenhouse:taskrabbit:8393506",
       "first_seen": "2026-11-25T14:12:01+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4898,7 +4997,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:529893",
       "first_seen": "2026-11-24T05:54:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4924,7 +5023,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:529895",
       "first_seen": "2026-11-24T05:54:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4950,7 +5049,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:530504",
       "first_seen": "2026-11-24T05:54:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -4976,7 +5075,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:103754193088",
       "first_seen": "2026-11-25T14:12:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5002,7 +5101,7 @@
       "company": "Virgin Galactic",
       "key": "phenom:vgcareers.virgingalactic.com/global/en:VGNVGEUS2255EXTERNALENGLOBAL",
       "first_seen": "2026-10-30T19:12:39+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5028,7 +5127,7 @@
       "company": "Virgin Galactic",
       "key": "phenom:vgcareers.virgingalactic.com/global/en:VGNVGEUS2213EXTERNALENGLOBAL",
       "first_seen": "2026-10-30T19:12:39+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5049,7 +5148,7 @@
       "company": "Experian",
       "key": "smartrecruiters:Experian:744000163242061",
       "first_seen": "2026-11-24T14:13:15+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5075,33 +5174,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:101290417456",
       "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "101714132832",
-      "req_id": null,
-      "title": "Product Specialist - Internal Requirement Applications Development",
-      "location": "Dearborn, MI, United States",
-      "location_detail": "Dearborn, MI",
-      "department": "",
-      "published_at": "2026-11-23",
-      "updated_at": null,
-      "url": "https://www.careers.ford.com/en/job/dearborn/product-specialist-internal-requirement-applications-development/48560/101714132832",
-      "salary": {
-        "min": 86600,
-        "max": 166200,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "hybrid",
-      "remote_confidence": "medium",
-      "company": "Ford",
-      "key": "talentbrew:www.careers.ford.com/en:101714132832",
-      "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5127,7 +5200,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1080649EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5153,7 +5226,7 @@
       "company": "General Motors",
       "key": "workday:generalmotors.wd5/Careers_GM:JR-202624191",
       "first_seen": "2026-11-24T05:54:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5174,7 +5247,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0153200",
       "first_seen": "2026-11-23T14:18:13+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5195,7 +5268,7 @@
       "company": "General Motors",
       "key": "workday:generalmotors.wd5/Careers_GM:JR-202624081",
       "first_seen": "2026-11-24T05:54:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5221,7 +5294,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2023943EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5247,7 +5320,7 @@
       "company": "Aya Healthcare",
       "key": "greenhouse:ayahealthcare:8407353",
       "first_seen": "2026-11-21T13:49:40+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5273,7 +5346,7 @@
       "company": "Care.com",
       "key": "smartrecruiters:Carecom1:3743990017018056",
       "first_seen": "2026-11-21T13:49:40+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5299,7 +5372,7 @@
       "company": "Aya Healthcare",
       "key": "greenhouse:ayahealthcare:8407304",
       "first_seen": "2026-11-21T13:49:40+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5325,7 +5398,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:529528",
       "first_seen": "2026-11-20T20:25:17+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5351,7 +5424,7 @@
       "company": "Toast",
       "key": "greenhouse:toast:8406202",
       "first_seen": "2026-11-21T13:49:40+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5377,7 +5450,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:530189",
       "first_seen": "2026-11-20T14:08:18+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5403,7 +5476,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:103567025056",
       "first_seen": "2026-11-20T20:25:17+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5424,7 +5497,7 @@
       "company": "AutoNation",
       "key": "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026152655EXTERNALENUS",
       "first_seen": "2026-11-21T02:22:39+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5450,7 +5523,7 @@
       "company": "John Deere",
       "key": "eightfold:careers.deere.com:137484553802",
       "first_seen": "2026-12-01T21:12:49+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5476,7 +5549,7 @@
       "company": "Toast",
       "key": "greenhouse:toast:8402925",
       "first_seen": "2026-11-20T14:08:18+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5502,7 +5575,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:103520445312",
       "first_seen": "2026-11-19T18:04:36+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5528,7 +5601,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1093381EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5549,7 +5622,7 @@
       "company": "Jackson Healthcare",
       "key": "workday:jacksonhealthcare.wd1/careers-jacksonhealthcare:JR109516",
       "first_seen": "2026-11-19T14:13:29+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5575,7 +5648,7 @@
       "company": "Motive",
       "key": "greenhouse:gomotive:8940630002",
       "first_seen": "2026-11-19T14:13:29+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5601,7 +5674,7 @@
       "company": "Rivian",
       "key": "jibe:careers.rivian.com:29591",
       "first_seen": "2026-11-18T20:45:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5627,7 +5700,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:103475334912",
       "first_seen": "2026-11-18T19:10:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5653,7 +5726,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:103475334816",
       "first_seen": "2026-11-18T19:10:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5679,7 +5752,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31944EXTERNALENGLOBAL",
       "first_seen": "2026-11-19T06:36:03+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5705,7 +5778,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1104240EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5726,7 +5799,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0138071",
       "first_seen": "2026-11-19T06:36:03+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5752,7 +5825,33 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:8300773",
       "first_seen": "2026-11-18T14:09:53+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "8941487002",
+      "req_id": "P-503418",
+      "title": "Director, Product Finance",
+      "location": "United States - Remote",
+      "location_detail": "United States",
+      "department": "Finance",
+      "published_at": "2026-11-17T18:31:14-05:00",
+      "updated_at": "2026-12-08T17:40:13-05:00",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8941487002",
+      "salary": {
+        "min": 175000,
+        "max": 241000,
+        "currency": "USD",
+        "source": "posting"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Motive",
+      "key": "greenhouse:gomotive:8941487002",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5778,7 +5877,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:8331168",
       "first_seen": "2026-11-19T14:13:29+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5804,7 +5903,7 @@
       "company": "Propel",
       "key": "ashby:propel:8583576c-0768-414f-960d-b85408ff316a",
       "first_seen": "2026-11-22T05:20:47+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5830,7 +5929,7 @@
       "company": "Virgin Galactic",
       "key": "phenom:vgcareers.virgingalactic.com/global/en:VGNVGEUS2247EXTERNALENGLOBAL",
       "first_seen": "2026-10-30T19:12:39+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5856,7 +5955,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:529718",
       "first_seen": "2026-11-17T14:06:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5882,7 +5981,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31359EXTERNALENGLOBAL",
       "first_seen": "2026-11-17T18:57:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5908,7 +6007,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:103452282368",
       "first_seen": "2026-11-18T06:35:02+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5934,7 +6033,7 @@
       "company": "Rivian",
       "key": "jibe:careers.rivian.com:36264",
       "first_seen": "2026-11-17T01:45:53+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5960,7 +6059,7 @@
       "company": "Propel",
       "key": "ashby:propel:21faa4f1-6fff-4f93-8c6b-ced611e4e533",
       "first_seen": "2026-11-22T05:20:47+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -5986,7 +6085,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:103399337232",
       "first_seen": "2026-11-17T01:45:53+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6012,7 +6111,7 @@
       "company": "LawnStarter",
       "key": "workable:lawnstarter:53FE014BF5",
       "first_seen": "2026-11-17T14:06:00+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6038,7 +6137,7 @@
       "company": "LawnStarter",
       "key": "workable:lawnstarter:6D68D26F59",
       "first_seen": "2026-11-17T14:06:00+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6064,7 +6163,7 @@
       "company": "LawnStarter",
       "key": "workable:lawnstarter:2C5975F13F",
       "first_seen": "2026-11-17T14:06:00+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6090,7 +6189,7 @@
       "company": "LawnStarter",
       "key": "workable:lawnstarter:B4A7D23738",
       "first_seen": "2026-11-17T14:06:00+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6111,7 +6210,7 @@
       "company": "General Motors",
       "key": "workday:generalmotors.wd5/Careers_GM:JR-202624288",
       "first_seen": "2026-11-16T18:54:39+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6137,7 +6236,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR0851827EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6163,7 +6262,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR0935951EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6184,7 +6283,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0143453",
       "first_seen": "2026-11-08T00:54:47+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6205,7 +6304,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0150413",
       "first_seen": "2026-11-17T01:45:53+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6226,7 +6325,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0150412",
       "first_seen": "2026-11-17T01:45:53+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6247,7 +6346,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:103351963616",
       "first_seen": "2026-11-16T15:46:33+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6273,7 +6372,7 @@
       "company": "Toast",
       "key": "greenhouse:toast:8383535",
       "first_seen": "2026-11-14T13:42:15+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6299,7 +6398,7 @@
       "company": "Motive",
       "key": "greenhouse:gomotive:8933687002",
       "first_seen": "2026-11-14T13:42:15+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6320,7 +6419,7 @@
       "company": "BusRight",
       "key": "workable:busright:1B13C5DAD8",
       "first_seen": "2026-11-23T20:24:41+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6346,7 +6445,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:520855",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6372,7 +6471,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:521344",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6393,7 +6492,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:528889",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6419,7 +6518,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:527859",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6440,7 +6539,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:516009",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6466,7 +6565,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:526822",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6487,7 +6586,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:487448",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6513,33 +6612,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:525719",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "516241",
-      "req_id": "516241",
-      "title": "Senior Leader: Simulation Product Technical Documentation",
-      "location": "United States",
-      "location_detail": "",
-      "department": "",
-      "published_at": null,
-      "updated_at": null,
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/516241",
-      "salary": {
-        "min": 154200,
-        "max": 277600,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "remote",
-      "remote_confidence": "medium",
-      "company": "Siemens",
-      "key": "avature:jobs.siemens.com/en_US/externaljobs:516241",
-      "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6565,7 +6638,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:526869",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6591,7 +6664,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:478235",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6617,7 +6690,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:528629",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6643,7 +6716,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:521268",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6669,7 +6742,7 @@
       "company": "Siemens",
       "key": "avature:jobs.siemens.com/en_US/externaljobs:526693",
       "first_seen": "2026-11-12T07:37:40+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6695,7 +6768,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:103207574960",
       "first_seen": "2026-11-13T14:02:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6721,7 +6794,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1077542EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6747,7 +6820,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0147632",
       "first_seen": "2026-10-30T06:53:36+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6768,7 +6841,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0151327",
       "first_seen": "2026-11-13T14:02:15+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6789,7 +6862,7 @@
       "company": "Onfleet",
       "key": "rippling:onfleet-careers:513fa756-ad35-413f-991d-01e77d54416e",
       "first_seen": "2026-11-11T00:57:25+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6810,7 +6883,7 @@
       "company": "Life360",
       "key": "greenhouse:life360:8937031002",
       "first_seen": "2026-11-11T14:04:16+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6836,7 +6909,7 @@
       "company": "DoorDash",
       "key": "greenhouse:doordashusa:8360552",
       "first_seen": "2026-11-11T14:04:16+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6862,7 +6935,7 @@
       "company": "Honor",
       "key": "greenhouse:honor:8935840002",
       "first_seen": "2026-11-11T06:47:55+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6888,33 +6961,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:100419356960",
       "first_seen": "2026-11-11T05:15:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "101747571904",
-      "req_id": null,
-      "title": "Director, Product Management",
-      "location": "Dearborn, MI, United States",
-      "location_detail": "Dearborn, MI",
-      "department": "",
-      "published_at": "2026-11-10",
-      "updated_at": null,
-      "url": "https://www.careers.ford.com/en/job/dearborn/director-product-management/48560/101747571904",
-      "salary": {
-        "min": 141700,
-        "max": 268300,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "hybrid",
-      "remote_confidence": "medium",
-      "company": "Ford",
-      "key": "talentbrew:www.careers.ford.com/en:101747571904",
-      "first_seen": "2026-11-11T14:04:16+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6940,7 +6987,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31982EXTERNALENGLOBAL",
       "first_seen": "2026-11-12T07:53:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6961,7 +7008,7 @@
       "company": "Experian",
       "key": "smartrecruiters:Experian:744000160746568",
       "first_seen": "2026-11-10T14:00:01+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -6987,7 +7034,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2024864EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7008,7 +7055,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0146458",
       "first_seen": "2026-10-30T07:05:09+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7034,7 +7081,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0150460",
       "first_seen": "2026-11-10T14:00:01+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7060,7 +7107,7 @@
       "company": "Motive",
       "key": "greenhouse:gomotive:8890306002",
       "first_seen": "2026-11-06T22:48:50+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7081,7 +7128,7 @@
       "company": "Experian",
       "key": "smartrecruiters:Experian:744000160276430",
       "first_seen": "2026-11-06T22:48:50+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7102,7 +7149,7 @@
       "company": "Experian",
       "key": "smartrecruiters:Experian:744000160276860",
       "first_seen": "2026-11-06T22:48:50+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7128,7 +7175,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1081048EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7154,7 +7201,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1080859EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7180,7 +7227,7 @@
       "company": "Serve Robotics",
       "key": "ashby:serverobotics:d7cccd44-efa1-442b-8297-66e9a952ff87",
       "first_seen": "2026-11-06T14:00:14+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7206,7 +7253,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:102876255248",
       "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7227,7 +7274,7 @@
       "company": "onX",
       "key": "greenhouse:onxmaps:4725528006",
       "first_seen": "2026-11-25T23:25:03+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7253,7 +7300,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2019900EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7274,7 +7321,7 @@
       "company": "CHG Healthcare",
       "key": "workday:chghealthcare.wd1/External:JR104622",
       "first_seen": "2026-11-04T13:59:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7300,7 +7347,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027580EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7326,7 +7373,7 @@
       "company": "Scout Motors",
       "key": "greenhouse:scoutmotors:5279028007",
       "first_seen": "2026-11-09T06:47:20+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7352,7 +7399,7 @@
       "company": "Blue River Technology",
       "key": "greenhouse:bluerivertech:8335581",
       "first_seen": "2026-12-01T21:04:24+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7378,7 +7425,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2026133EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7404,7 +7451,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1050178EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7430,7 +7477,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001295",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7456,7 +7503,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001389",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7482,7 +7529,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002160",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7508,7 +7555,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001660",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7534,7 +7581,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002200",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7560,7 +7607,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001718",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7586,7 +7633,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002318",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7612,7 +7659,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002015",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7638,7 +7685,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001966",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7664,7 +7711,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002346",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7690,7 +7737,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001421",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7711,7 +7758,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001723",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7732,7 +7779,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001229",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7758,33 +7805,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001977",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "jbr0001645",
-      "req_id": "JBR0001645",
-      "title": "Director, Product Management",
-      "location": "Santa Clara, California, United States of America",
-      "location_detail": "",
-      "department": "Engineering, Product, & Tech",
-      "published_at": "2026-10-29",
-      "updated_at": null,
-      "url": "https://careers.servicenow.com/jobs/jbr0001645/director-product-management/",
-      "salary": {
-        "min": 221200,
-        "max": 387100,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "hybrid",
-      "remote_confidence": "medium",
-      "company": "ServiceNow",
-      "key": "sitemap:careers.servicenow.com:jbr0001645",
-      "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7810,7 +7831,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002235",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7836,7 +7857,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001818",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7862,7 +7883,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001324",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7888,7 +7909,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002057",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7914,7 +7935,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001759",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7940,7 +7961,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0001214",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7961,7 +7982,7 @@
       "company": "ServiceNow",
       "key": "sitemap:careers.servicenow.com:jbr0002437",
       "first_seen": "2026-12-07T20:24:41+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -7987,7 +8008,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31592EXTERNALENGLOBAL",
       "first_seen": "2026-11-12T07:53:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8008,7 +8029,7 @@
       "company": "General Motors",
       "key": "workday:generalmotors.wd5/Careers_GM:JR-202623223",
       "first_seen": "2026-11-06T22:46:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8034,7 +8055,59 @@
       "company": "Scout Motors",
       "key": "greenhouse:scoutmotors:5275559007",
       "first_seen": "2026-11-09T06:47:20+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "8325411",
+      "req_id": "JR10103",
+      "title": "Specialist Seller - Enterprise Select -(AI Products)",
+      "location": "Remote - CA; Remote - NC",
+      "location_detail": "San Francisco - SF9",
+      "department": "Product Specialists",
+      "published_at": "2026-10-26T15:09:05-04:00",
+      "updated_at": "2026-12-08T09:47:25-05:00",
+      "url": "https://www.samsara.com/company/careers/roles/8325411?gh_jid=8325411",
+      "salary": {
+        "min": 350000,
+        "max": 350000,
+        "currency": "USD",
+        "source": "posting"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Samsara",
+      "key": "greenhouse:samsara:8325411",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "8325410",
+      "req_id": "JR10103",
+      "title": "Specialist Seller - Enterprise Select - (AI Products)",
+      "location": "Remote - CA; Remote - NY; Remote - OH; Remote - TX",
+      "location_detail": "San Francisco - SF9",
+      "department": "Product Specialists",
+      "published_at": "2026-10-26T15:08:46-04:00",
+      "updated_at": "2026-12-08T09:47:22-05:00",
+      "url": "https://www.samsara.com/company/careers/roles/8325410?gh_jid=8325410",
+      "salary": {
+        "min": 350000,
+        "max": 350000,
+        "currency": "USD",
+        "source": "posting"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Samsara",
+      "key": "greenhouse:samsara:8325410",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8060,7 +8133,7 @@
       "company": "Motive",
       "key": "greenhouse:gomotive:8913113002",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8086,7 +8159,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:100453516384",
       "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8112,7 +8185,7 @@
       "company": "Taskrabbit",
       "key": "greenhouse:taskrabbit:8301199",
       "first_seen": "2026-11-01T05:23:21+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8138,7 +8211,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:8315136",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8164,7 +8237,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:8315122",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8190,7 +8263,7 @@
       "company": "Smartsheet",
       "key": "greenhouse:smartsheet:8315864",
       "first_seen": "2026-10-30T06:52:21+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8211,7 +8284,7 @@
       "company": "Garmin",
       "key": "jibe:careers.garmin.com:20355",
       "first_seen": "2026-12-04T06:23:55+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8237,7 +8310,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:102309708864",
       "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8258,33 +8331,7 @@
       "company": "onX",
       "key": "greenhouse:onxmaps:4722280006",
       "first_seen": "2026-11-25T23:25:03+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "102261519472",
-      "req_id": null,
-      "title": "Manager, Data Product Management",
-      "location": "Dearborn, MI, United States",
-      "location_detail": "Dearborn, MI",
-      "department": "",
-      "published_at": "2026-10-21",
-      "updated_at": null,
-      "url": "https://www.careers.ford.com/en/job/dearborn/manager-data-product-management/48560/102261519472",
-      "salary": {
-        "min": 141700,
-        "max": 268300,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "onsite",
-      "remote_confidence": "medium",
-      "company": "Ford",
-      "key": "talentbrew:www.careers.ford.com/en:102261519472",
-      "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8310,7 +8357,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:102261520192",
       "first_seen": "2026-11-06T06:59:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8336,7 +8383,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027733EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8357,7 +8404,7 @@
       "company": "LEGO",
       "key": "workday:lego.wd103/LEGO_External:0000038229",
       "first_seen": "2026-11-25T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8383,7 +8430,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:8300580",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8409,33 +8456,7 @@
       "company": "ChargePoint",
       "key": "greenhouse:chargepoint:8890370002",
       "first_seen": "2026-10-30T06:17:26+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "8301438",
-      "req_id": "2026.10067",
-      "title": "Associate Manager, Product Strategy and Operations",
-      "location": "Los Angeles, CA; San Francisco, CA; New York, NY",
-      "location_detail": "New York",
-      "department": "613 Platform Operations",
-      "published_at": "2026-10-20T12:48:44-04:00",
-      "updated_at": "2026-12-01T13:33:03-05:00",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8301438",
-      "salary": {
-        "min": 105400,
-        "max": 155000,
-        "currency": "USD",
-        "source": "posting"
-      },
-      "us": true,
-      "remote": "unknown",
-      "remote_confidence": "none",
-      "company": "DoorDash",
-      "key": "greenhouse:doordashusa:8301438",
-      "first_seen": "2026-11-02T06:23:44+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8461,7 +8482,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:100012215696",
       "first_seen": "2026-11-11T05:15:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8487,7 +8508,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31557EXTERNALENGLOBAL",
       "first_seen": "2026-11-12T07:53:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8513,7 +8534,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1076817EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8539,7 +8560,7 @@
       "company": "Curri",
       "key": "ashby:curri:76070c78-1a0b-47d1-b9c4-4ec6a82846f9",
       "first_seen": "2026-11-05T23:08:41+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8565,7 +8586,7 @@
       "company": "Rivian & VW Group Technologies",
       "key": "ashby:rivianvw.tech:d452c804-4a81-4482-b977-bf535cc48c35",
       "first_seen": "2026-11-09T06:13:16+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8591,7 +8612,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR28999EXTERNALENGLOBAL",
       "first_seen": "2026-11-12T07:53:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8612,7 +8633,7 @@
       "company": "CHG Healthcare",
       "key": "workday:chghealthcare.wd1/External:JR104551",
       "first_seen": "2026-11-01T05:43:31+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8638,7 +8659,7 @@
       "company": "Life360",
       "key": "greenhouse:life360:8895619002",
       "first_seen": "2026-10-30T06:39:37+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8659,7 +8680,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:102040948656",
       "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8685,7 +8706,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31505EXTERNALENGLOBAL",
       "first_seen": "2026-11-12T07:53:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8711,7 +8732,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:8233947",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8737,7 +8758,7 @@
       "company": "Aurora",
       "key": "ashby:aurora-operations-inc:4e0e2edf-fdbd-4d4d-b589-c863d9de6150",
       "first_seen": "2026-12-04T00:26:42+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8763,7 +8784,7 @@
       "company": "Motive",
       "key": "greenhouse:gomotive:8880889002",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8789,7 +8810,7 @@
       "company": "Toast",
       "key": "greenhouse:toast:8259263",
       "first_seen": "2026-10-29T23:40:13+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8810,7 +8831,7 @@
       "company": "Waabi",
       "key": "lever:waabi:74ff3e1c-821c-4c31-aada-54f4170b5b2e",
       "first_seen": "2026-11-09T19:57:40+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8836,7 +8857,7 @@
       "company": "AutoNation",
       "key": "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026148296EXTERNALENUS",
       "first_seen": "2026-11-02T20:08:55+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8862,7 +8883,7 @@
       "company": "Outside",
       "key": "greenhouse:outside:5425061008",
       "first_seen": "2026-12-04T06:29:50+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8883,7 +8904,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:97521822000",
       "first_seen": "2026-11-11T05:15:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8909,7 +8930,7 @@
       "company": "Curri",
       "key": "ashby:curri:dbabd019-e0e7-46d1-a1d8-554f3fec2232",
       "first_seen": "2026-11-05T23:08:41+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8935,7 +8956,7 @@
       "company": "Nextdoor",
       "key": "greenhouse:nextdoor:8259381",
       "first_seen": "2026-11-01T05:22:03+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8961,7 +8982,7 @@
       "company": "Cisco",
       "key": "phenom:careers.cisco.com/global/en:CISCISGLOBAL2027076EXTERNALENGLOBAL",
       "first_seen": "2026-11-09T23:53:19+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -8987,7 +9008,7 @@
       "company": "Rivian",
       "key": "jibe:careers.rivian.com:34111",
       "first_seen": "2026-11-04T00:50:31+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9013,7 +9034,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:101594058784",
       "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9039,7 +9060,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:101596083584",
       "first_seen": "2026-11-11T05:15:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9065,7 +9086,7 @@
       "company": "Life360",
       "key": "greenhouse:life360:8863976002",
       "first_seen": "2026-10-30T06:39:37+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9091,7 +9112,7 @@
       "company": "CVS Health",
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1054125EXTERNALENUS",
       "first_seen": "2026-12-04T00:06:37+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9117,7 +9138,7 @@
       "company": "John Deere",
       "key": "eightfold:careers.deere.com:137483652298",
       "first_seen": "2026-12-01T21:12:49+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9157,7 +9178,7 @@
       "location_detail": "San Francisco, CA",
       "department": "631 Autonomy Operations",
       "published_at": "2026-09-30T11:57:32-04:00",
-      "updated_at": "2026-12-01T13:33:03-05:00",
+      "updated_at": "2026-12-08T02:51:04-05:00",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8243349",
       "salary": {
         "min": 105400,
@@ -9171,7 +9192,7 @@
       "company": "DoorDash",
       "key": "greenhouse:doordashusa:8243349",
       "first_seen": "2026-11-02T06:23:44+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9197,7 +9218,7 @@
       "company": "Blue River Technology",
       "key": "greenhouse:bluerivertech:8241510",
       "first_seen": "2026-12-01T21:04:24+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9223,7 +9244,7 @@
       "company": "Care.com",
       "key": "smartrecruiters:Carecom1:3743990015782736",
       "first_seen": "2026-11-01T05:29:39+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9249,7 +9270,7 @@
       "company": "Rivian",
       "key": "jibe:careers.rivian.com:31384",
       "first_seen": "2026-11-04T00:50:31+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9275,7 +9296,7 @@
       "company": "AMN Healthcare",
       "key": "workday:amn.wd1/AMN_Careers:Req23778",
       "first_seen": "2026-11-01T04:24:29+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9301,7 +9322,7 @@
       "company": "DoorDash",
       "key": "greenhouse:doordashusa:8237757",
       "first_seen": "2026-11-02T06:23:44+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9327,7 +9348,7 @@
       "company": "Scout Motors",
       "key": "greenhouse:scoutmotors:5249853007",
       "first_seen": "2026-11-09T06:47:20+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9353,33 +9374,7 @@
       "company": "Smartsheet",
       "key": "greenhouse:smartsheet:8233818",
       "first_seen": "2026-10-30T06:52:21+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
-      "status": "open",
-      "closed_at": null
-    },
-    {
-      "job_id": "6206487004",
-      "req_id": "1164",
-      "title": "Senior Product Manager II (Growth)",
-      "location": "United States",
-      "location_detail": "United States",
-      "department": "Product",
-      "published_at": "2026-09-23T11:12:56-04:00",
-      "updated_at": "2026-09-30T14:56:19-04:00",
-      "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6206487004",
-      "salary": {
-        "min": 144000,
-        "max": 179000,
-        "currency": "USD",
-        "source": "description"
-      },
-      "us": true,
-      "remote": "remote",
-      "remote_confidence": "medium",
-      "company": "Housecall Pro",
-      "key": "greenhouse:housecall:6206487004",
-      "first_seen": "2026-11-01T04:25:11+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9405,7 +9400,7 @@
       "company": "Housecall Pro",
       "key": "greenhouse:housecall:6205082004",
       "first_seen": "2026-11-01T04:25:11+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9431,7 +9426,7 @@
       "company": "Rivian",
       "key": "jibe:careers.rivian.com:33675",
       "first_seen": "2026-11-04T00:50:31+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9457,7 +9452,7 @@
       "company": "Smartsheet",
       "key": "greenhouse:smartsheet:8220352",
       "first_seen": "2026-10-30T06:52:21+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9483,7 +9478,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:98847422048",
       "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9509,7 +9504,7 @@
       "company": "Housecall Pro",
       "key": "greenhouse:housecall:6196665004",
       "first_seen": "2026-11-01T04:25:11+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9535,7 +9530,7 @@
       "company": "Housecall Pro",
       "key": "greenhouse:housecall:6196648004",
       "first_seen": "2026-11-01T04:25:11+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9561,7 +9556,7 @@
       "company": "ChargePoint",
       "key": "greenhouse:chargepoint:8807454002",
       "first_seen": "2026-10-30T06:17:26+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9587,7 +9582,7 @@
       "company": "Serve Robotics",
       "key": "ashby:serverobotics:71f193a1-f287-4758-9f75-18e2cf5d45aa",
       "first_seen": "2026-11-01T04:33:03+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9613,7 +9608,7 @@
       "company": "Motive",
       "key": "greenhouse:gomotive:8782064002",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9639,7 +9634,7 @@
       "company": "Housecall Pro",
       "key": "greenhouse:housecall:6190537004",
       "first_seen": "2026-11-01T04:25:11+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9665,7 +9660,7 @@
       "company": "Scout Motors",
       "key": "greenhouse:scoutmotors:5233859007",
       "first_seen": "2026-11-09T06:47:20+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9691,7 +9686,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR30227EXTERNALENGLOBAL",
       "first_seen": "2026-11-12T07:53:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9717,7 +9712,7 @@
       "company": "Thumbtack",
       "key": "ashby:thumbtack:323602c6-082f-4c92-953d-642eccb0ed7f",
       "first_seen": "2026-10-30T05:53:13+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9738,7 +9733,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0120995",
       "first_seen": "2026-10-30T07:05:09+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9759,7 +9754,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0140695",
       "first_seen": "2026-10-30T07:05:09+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9780,7 +9775,7 @@
       "company": "Garmin",
       "key": "jibe:careers.garmin.com:19865",
       "first_seen": "2026-12-04T06:23:55+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9806,7 +9801,7 @@
       "company": "BD",
       "key": "talentbrew:jobs.bd.com/en:99855918272",
       "first_seen": "2026-11-11T05:15:25+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9832,7 +9827,7 @@
       "company": "Life360",
       "key": "greenhouse:life360:8750960002",
       "first_seen": "2026-10-30T06:39:37+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9858,7 +9853,7 @@
       "company": "Aurora",
       "key": "ashby:aurora-operations-inc:dad02f4e-233c-4d85-b043-a34f22b72793",
       "first_seen": "2026-12-04T00:26:42+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9870,7 +9865,7 @@
       "location_detail": "Austin, TX",
       "department": "613 Platform Operations",
       "published_at": "2026-08-14T17:09:16-04:00",
-      "updated_at": "2026-12-01T13:33:03-05:00",
+      "updated_at": "2026-12-08T02:53:31-05:00",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8131068",
       "salary": {
         "min": 105400,
@@ -9884,7 +9879,7 @@
       "company": "DoorDash",
       "key": "greenhouse:doordashusa:8131068",
       "first_seen": "2026-12-02T11:32:11+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9905,7 +9900,7 @@
       "company": "AutoNation",
       "key": "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026143646EXTERNALENUS",
       "first_seen": "2026-11-02T20:08:55+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9926,7 +9921,7 @@
       "company": "AutoNation",
       "key": "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026143821EXTERNALENUS",
       "first_seen": "2026-11-02T20:08:55+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9947,7 +9942,7 @@
       "company": "Ford",
       "key": "talentbrew:www.careers.ford.com/en:99084975648",
       "first_seen": "2026-11-05T20:48:07+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9968,7 +9963,7 @@
       "company": "General Motors",
       "key": "workday:generalmotors.wd5/Careers_GM:JR-202617063",
       "first_seen": "2026-11-06T22:46:00+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9994,7 +9989,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR29879EXTERNALENGLOBAL",
       "first_seen": "2026-11-12T07:53:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10020,7 +10015,7 @@
       "company": "FieldAI",
       "key": "lever:field-ai:8a953c26-d093-4fa2-88ea-9a5e810b2ef3",
       "first_seen": "2026-11-06T22:19:14+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10041,7 +10036,7 @@
       "company": "FieldAI",
       "key": "lever:field-ai:ba73b59a-fb3c-4871-a90d-c2642a41e409",
       "first_seen": "2026-11-06T22:19:14+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10067,7 +10062,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:7982336",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10093,7 +10088,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:7982331",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10119,7 +10114,7 @@
       "company": "Samsara",
       "key": "greenhouse:samsara:7960413",
       "first_seen": "2026-10-29T23:17:57+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10145,7 +10140,7 @@
       "company": "Siemens Healthineers",
       "key": "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR28128EXTERNALENGLOBAL",
       "first_seen": "2026-11-12T07:53:11+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10166,7 +10161,7 @@
       "company": "Garmin",
       "key": "jibe:careers.garmin.com:18490",
       "first_seen": "2026-12-04T06:23:55+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10187,7 +10182,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0105015",
       "first_seen": "2026-10-30T07:05:09+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10208,7 +10203,7 @@
       "company": "Cognition",
       "key": "ashby:cognition:60ac2393-2727-4c88-953b-013e7bb418f8",
       "first_seen": "2026-11-01T04:08:28+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10229,7 +10224,7 @@
       "company": "Waabi",
       "key": "lever:waabi:7b8669d5-c11e-49a3-8cfd-492484999d6d",
       "first_seen": "2026-11-09T19:57:40+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10255,7 +10250,33 @@
       "company": "Smartsheet",
       "key": "greenhouse:smartsheet:7684865",
       "first_seen": "2026-10-30T06:52:21+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "7292081",
+      "req_id": "JR10103",
+      "title": "Specialist Seller, Enterprise Select (AI Products)",
+      "location": "Remote - US",
+      "location_detail": "San Francisco - SF9",
+      "department": "Product Specialists",
+      "published_at": "2025-12-02T17:25:01-05:00",
+      "updated_at": "2026-12-08T09:47:27-05:00",
+      "url": "https://www.samsara.com/company/careers/roles/7292081?gh_jid=7292081",
+      "salary": {
+        "min": 350000,
+        "max": 350000,
+        "currency": "USD",
+        "source": "posting"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Samsara",
+      "key": "greenhouse:samsara:7292081",
+      "first_seen": "2026-12-08T23:53:38+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10267,7 +10288,7 @@
       "location_detail": "New York",
       "department": "322 Product Management",
       "published_at": "2025-07-14T19:29:57-04:00",
-      "updated_at": "2026-12-01T13:33:03-05:00",
+      "updated_at": "2026-12-08T02:50:48-05:00",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7071290",
       "salary": {
         "min": 159800,
@@ -10281,7 +10302,7 @@
       "company": "DoorDash",
       "key": "greenhouse:doordashusa:7071290",
       "first_seen": "2026-11-02T06:23:44+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10302,7 +10323,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0040237",
       "first_seen": "2026-10-30T07:05:09+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10314,7 +10335,7 @@
       "location_detail": "San Francisco, CA",
       "department": "322 Product Management",
       "published_at": "2023-12-15T21:41:58-05:00",
-      "updated_at": "2026-12-01T13:33:03-05:00",
+      "updated_at": "2026-12-08T02:07:35-05:00",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5523275",
       "salary": {
         "min": 130600,
@@ -10328,7 +10349,7 @@
       "company": "DoorDash",
       "key": "greenhouse:doordashusa:5523275",
       "first_seen": "2026-11-02T06:23:44+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10349,7 +10370,7 @@
       "company": "onX",
       "key": "greenhouse:onxmaps:4231741006",
       "first_seen": "2026-11-25T23:25:03+00:00",
-      "last_seen": "2026-12-08T02:45:04+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10370,7 +10391,7 @@
       "company": "Hitachi",
       "key": "workday:hitachi.wd1/hitachi:R0008293",
       "first_seen": "2026-10-30T07:05:09+00:00",
-      "last_seen": "2026-12-08T21:37:22+00:00",
+      "last_seen": "2026-12-08T23:53:38+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -10420,6 +10441,32 @@
       "last_seen": "2026-12-08T02:45:04+00:00",
       "status": "closed",
       "closed_at": "2026-12-08T18:22:15+00:00"
+    },
+    {
+      "job_id": "101747568944",
+      "req_id": null,
+      "title": "Product Transformation Lead",
+      "location": "Dearborn, MI, United States",
+      "location_detail": "Dearborn, MI",
+      "department": "",
+      "published_at": "2026-12-04",
+      "updated_at": null,
+      "url": "https://www.careers.ford.com/en/job/dearborn/product-transformation-lead/48560/101747568944",
+      "salary": {
+        "min": 86600,
+        "max": 166200,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Ford",
+      "key": "talentbrew:www.careers.ford.com/en:101747568944",
+      "first_seen": "2026-12-04T21:20:04+00:00",
+      "last_seen": "2026-12-08T21:37:22+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
     },
     {
       "job_id": "CVSCHLUSR1073672EXTERNALENUS",
@@ -10524,6 +10571,32 @@
       "last_seen": "2026-12-08T18:22:15+00:00",
       "status": "closed",
       "closed_at": "2026-12-08T21:37:22+00:00"
+    },
+    {
+      "job_id": "104134618832",
+      "req_id": null,
+      "title": "Technical Product Manager - Corporate Footprint",
+      "location": "Allen Park, MI, United States",
+      "location_detail": "Allen Park, MI",
+      "department": "",
+      "published_at": "2026-12-03",
+      "updated_at": null,
+      "url": "https://www.careers.ford.com/en/job/allen-park/technical-product-manager-corporate-footprint/48560/104134618832",
+      "salary": {
+        "min": 115000,
+        "max": 192900,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Ford",
+      "key": "talentbrew:www.careers.ford.com/en:104134618832",
+      "first_seen": "2026-12-03T22:48:33+00:00",
+      "last_seen": "2026-12-08T21:37:22+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
     },
     {
       "job_id": "44609",
@@ -11259,6 +11332,32 @@
       "last_seen": "2026-12-04T06:24:35+00:00",
       "status": "closed",
       "closed_at": "2026-12-04T06:25:17+00:00"
+    },
+    {
+      "job_id": "101714132832",
+      "req_id": null,
+      "title": "Product Specialist - Internal Requirement Applications Development",
+      "location": "Dearborn, MI, United States",
+      "location_detail": "Dearborn, MI",
+      "department": "",
+      "published_at": "2026-11-23",
+      "updated_at": null,
+      "url": "https://www.careers.ford.com/en/job/dearborn/product-specialist-internal-requirement-applications-development/48560/101714132832",
+      "salary": {
+        "min": 86600,
+        "max": 166200,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Ford",
+      "key": "talentbrew:www.careers.ford.com/en:101714132832",
+      "first_seen": "2026-11-05T20:48:07+00:00",
+      "last_seen": "2026-12-08T21:37:22+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
     },
     {
       "job_id": "744000162818530",
@@ -12159,6 +12258,32 @@
       "closed_at": "2026-12-04T06:25:17+00:00"
     },
     {
+      "job_id": "516241",
+      "req_id": "516241",
+      "title": "Senior Leader: Simulation Product Technical Documentation",
+      "location": "United States",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/516241",
+      "salary": {
+        "min": 154200,
+        "max": 277600,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "medium",
+      "company": "Siemens",
+      "key": "avature:jobs.siemens.com/en_US/externaljobs:516241",
+      "first_seen": "2026-11-12T07:37:40+00:00",
+      "last_seen": "2026-12-08T21:37:22+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
+    },
+    {
       "job_id": "526186",
       "req_id": "526186",
       "title": "Associate Product Manager - Monarch",
@@ -12933,6 +13058,32 @@
       "last_seen": "2026-11-20T14:08:18+00:00",
       "status": "closed",
       "closed_at": "2026-11-21T13:49:40+00:00"
+    },
+    {
+      "job_id": "101747571904",
+      "req_id": null,
+      "title": "Director, Product Management",
+      "location": "Dearborn, MI, United States",
+      "location_detail": "Dearborn, MI",
+      "department": "",
+      "published_at": "2026-11-10",
+      "updated_at": null,
+      "url": "https://www.careers.ford.com/en/job/dearborn/director-product-management/48560/101747571904",
+      "salary": {
+        "min": 141700,
+        "max": 268300,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "Ford",
+      "key": "talentbrew:www.careers.ford.com/en:101747571904",
+      "first_seen": "2026-11-11T14:04:16+00:00",
+      "last_seen": "2026-12-08T21:37:22+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
     },
     {
       "job_id": "7B1DB704B7",
@@ -14321,6 +14472,32 @@
       "closed_at": "2026-11-09T14:08:43+00:00"
     },
     {
+      "job_id": "jbr0001645",
+      "req_id": "JBR0001645",
+      "title": "Director, Product Management",
+      "location": "Santa Clara, California, United States of America",
+      "location_detail": "",
+      "department": "Engineering, Product, & Tech",
+      "published_at": "2026-10-29",
+      "updated_at": null,
+      "url": "https://careers.servicenow.com/jobs/jbr0001645/director-product-management/",
+      "salary": {
+        "min": 221200,
+        "max": 387100,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "hybrid",
+      "remote_confidence": "medium",
+      "company": "ServiceNow",
+      "key": "sitemap:careers.servicenow.com:jbr0001645",
+      "first_seen": "2026-12-07T20:24:41+00:00",
+      "last_seen": "2026-12-08T21:37:22+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
+    },
+    {
       "job_id": "jbr0001910",
       "req_id": "JBR0001910",
       "title": "Director, Product Management - Security and Risk Partnerships",
@@ -15263,6 +15440,32 @@
       "closed_at": "2026-12-08T02:45:04+00:00"
     },
     {
+      "job_id": "102261519472",
+      "req_id": null,
+      "title": "Manager, Data Product Management",
+      "location": "Dearborn, MI, United States",
+      "location_detail": "Dearborn, MI",
+      "department": "",
+      "published_at": "2026-10-21",
+      "updated_at": null,
+      "url": "https://www.careers.ford.com/en/job/dearborn/manager-data-product-management/48560/102261519472",
+      "salary": {
+        "min": 141700,
+        "max": 268300,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "onsite",
+      "remote_confidence": "medium",
+      "company": "Ford",
+      "key": "talentbrew:www.careers.ford.com/en:102261519472",
+      "first_seen": "2026-11-05T20:48:07+00:00",
+      "last_seen": "2026-12-08T21:37:22+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
+    },
+    {
       "job_id": "CISCISGLOBAL2015048EXTERNALENGLOBAL",
       "req_id": "2015048",
       "title": "Director, Product Management",
@@ -15313,6 +15516,32 @@
       "last_seen": "2026-11-09T14:08:43+00:00",
       "status": "closed",
       "closed_at": "2026-11-10T14:00:01+00:00"
+    },
+    {
+      "job_id": "8301438",
+      "req_id": "2026.10067",
+      "title": "Associate Manager, Product Strategy and Operations",
+      "location": "Los Angeles, CA; San Francisco, CA; New York, NY",
+      "location_detail": "New York",
+      "department": "613 Platform Operations",
+      "published_at": "2026-10-20T12:48:44-04:00",
+      "updated_at": "2026-12-01T13:33:03-05:00",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8301438",
+      "salary": {
+        "min": 105400,
+        "max": 155000,
+        "currency": "USD",
+        "source": "posting"
+      },
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "DoorDash",
+      "key": "greenhouse:doordashusa:8301438",
+      "first_seen": "2026-11-02T06:23:44+00:00",
+      "last_seen": "2026-12-08T02:45:04+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
     },
     {
       "job_id": "744000156543661",
@@ -16585,6 +16814,32 @@
       "last_seen": "2026-12-02T11:32:11+00:00",
       "status": "closed",
       "closed_at": "2026-12-03T15:34:32+00:00"
+    },
+    {
+      "job_id": "6206487004",
+      "req_id": "1164",
+      "title": "Senior Product Manager II (Growth)",
+      "location": "United States",
+      "location_detail": "United States",
+      "department": "Product",
+      "published_at": "2026-09-23T11:12:56-04:00",
+      "updated_at": "2026-09-30T14:56:19-04:00",
+      "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6206487004",
+      "salary": {
+        "min": 144000,
+        "max": 179000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "medium",
+      "company": "Housecall Pro",
+      "key": "greenhouse:housecall:6206487004",
+      "first_seen": "2026-11-01T04:25:11+00:00",
+      "last_seen": "2026-12-08T02:45:04+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08T23:53:38+00:00"
     },
     {
       "job_id": "744000151391394",

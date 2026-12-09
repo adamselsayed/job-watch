@@ -21,6 +21,11 @@
 "first_seen": "2026-12-04",
 "posted": "2026-10-14"
 },
+"ashby:aurora-operations-inc:d601f4cc-02dc-4ef0-9190-65992f7ec227": {
+"company": "Aurora",
+"first_seen": "2026-12-08",
+"posted": "2026-12-08"
+},
 "ashby:aurora-operations-inc:dad02f4e-233c-4d85-b043-a34f22b72793": {
 "company": "Aurora",
 "first_seen": "2026-12-04",
@@ -280,6 +285,11 @@
 "company": "Motive",
 "first_seen": "2026-11-19",
 "posted": "2026-11-18"
+},
+"greenhouse:gomotive:8941487002": {
+"company": "Motive",
+"first_seen": "2026-12-08",
+"posted": "2026-11-17"
 },
 "greenhouse:honor:8935840002": {
 "company": "Honor",
@@ -1986,6 +1996,11 @@
 "first_seen": "2026-12-07",
 "posted": "2026-11-25"
 },
+"sitemap:careers.servicenow.com:jbr0004045": {
+"company": "ServiceNow",
+"first_seen": "2026-12-08",
+"posted": "2026-12-08"
+},
 "sitemap:careers.servicenow.com:jbr0004248": {
 "company": "ServiceNow",
 "first_seen": "2026-12-07",
@@ -2015,6 +2030,16 @@
 "company": "Care.com",
 "first_seen": "2026-11-21",
 "posted": "2026-11-20"
+},
+"smartrecruiters:Carecom1:3743990017316476": {
+"company": "Care.com",
+"first_seen": "2026-12-08",
+"posted": "2026-12-08"
+},
+"smartrecruiters:Carecom1:3743990017318876": {
+"company": "Care.com",
+"first_seen": "2026-12-08",
+"posted": "2026-12-08"
 },
 "smartrecruiters:Experian:744000149963169": {
 "company": "Experian",
@@ -2135,6 +2160,11 @@
 "company": "Experian",
 "first_seen": "2026-12-08",
 "posted": "2026-12-07"
+},
+"smartrecruiters:Experian:744000165965150": {
+"company": "Experian",
+"first_seen": "2026-12-08",
+"posted": "2026-12-08"
 },
 "smartrecruiters:ServiceNow:744000108296495": {
 "company": "ServiceNow",
@@ -3912,5 +3942,5 @@
 "posted": "2026-12-06"
 }
 },
-"updated_at": "2026-12-08T21:54:45+00:00"
+"updated_at": "2026-12-09T00:13:50+00:00"
 }
