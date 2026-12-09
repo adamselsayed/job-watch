@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:12:05.754Z",
+  "updated_at": "2026-12-09T23:13:20.637Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3419,6 +3419,12 @@
       "status": "applied",
       "at": "2026-12-09T23:12:04.239Z",
       "title": "Lead Director, Software Product Management",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1122434EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-09T23:13:19.122Z",
+      "title": "Digital Product Owner, Content Experience (Medicaid)",
       "company": "CVS Health"
     }
   },
