@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:51:06.867Z",
+  "updated_at": "2026-12-09T23:51:15.300Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3474,6 +3474,12 @@
       "at": "2026-12-09T23:51:05.354Z",
       "title": "Head of Product, Angling",
       "company": "onX"
+    },
+    "greenhouse:housecall:6270748004": {
+      "status": "applied",
+      "at": "2026-12-09T23:51:13.787Z",
+      "title": "Senior Product Manager",
+      "company": "Housecall Pro"
     }
   },
   "groups": {
