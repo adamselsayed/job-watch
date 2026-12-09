@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:12:03.945Z",
+  "updated_at": "2026-12-09T23:12:05.754Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3413,6 +3413,12 @@
       "status": "applied",
       "at": "2026-12-09T23:12:02.430Z",
       "title": "Sr. Manager, Digital Product - Partner Channel Scheduling",
+      "company": "CVS Health"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1054125EXTERNALENUS": {
+      "status": "applied",
+      "at": "2026-12-09T23:12:04.239Z",
+      "title": "Lead Director, Software Product Management",
       "company": "CVS Health"
     }
   },
