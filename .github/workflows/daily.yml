@@ -2,8 +2,18 @@ name: Daily job sweep
 
 on:
   schedule:
-    # 13:00 UTC = 6:00 AM Pacific (PDT) / 5:00 AM Pacific (PST)
-    - cron: "0 13 * * *"
+    # Target: one sweep a day at ~9 AM Pacific.
+    # GitHub cron is UTC-only and best-effort (runs can start hours late or be dropped, worst at
+    # minute 0), so there are several off-the-hour slots. The "Is a sweep due?" step lets the first
+    # one that starts at/after 8:50 AM Pacific do the sweep; the rest see today's marker and skip.
+    - cron: "53 15 * * *"   # 8:53 AM PDT (7:53 AM PST: too early, skips)
+    - cron: "23 16 * * *"   # 9:23 AM PDT (8:23 AM PST: too early, skips)
+    - cron: "53 16 * * *"   # 8:53 AM PST / 9:53 AM PDT
+    - cron: "23 17 * * *"   # 9:23 AM PST   -- backups from here on
+    - cron: "53 17 * * *"   # 9:53 AM PST
+    - cron: "53 18 * * *"   # 10:53 AM PST
+    - cron: "53 20 * * *"   # 12:53 PM PST
+    - cron: "53 23 * * *"   # 3:53 PM PST
   workflow_dispatch:
     inputs:
       company:
@@ -27,17 +37,43 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}   # branch tip, not the commit the (possibly delayed) trigger was queued at
+
+      - name: Is a sweep due?
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "Manual run: always sweep."; echo "run=1" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          export TZ=America/Los_Angeles
+          today=$(date +%F); now=$(date +%H%M)
+          last=$(cat data/last-scheduled-sweep.txt 2>/dev/null || true)
+          if [ "$((10#$now))" -lt 850 ]; then
+            echo "It is $now Pacific, before 08:50: a later slot will sweep."; echo "run=0" >> "$GITHUB_OUTPUT"
+          elif [ "$last" = "$today" ]; then
+            echo "Today's scheduled sweep ($today) already ran."; echo "run=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "Sweep due ($today, $now Pacific; last scheduled sweep: ${last:-never})."; echo "run=1" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
+        if: steps.due.outputs.run == '1'
         with:
           python-version: "3.12"
 
       - name: Fetch job boards
+        if: steps.due.outputs.run == '1'
         env:
           JOBWATCH_DEBUG: ${{ inputs.debug }}
         run: python3 scripts/fetch_jobs.py ${{ inputs.company != '' && format('"{0}"', inputs.company) || '' }}
 
+      - name: Mark today's scheduled sweep as done
+        if: steps.due.outputs.run == '1' && github.event_name == 'schedule'
+        run: TZ=America/Los_Angeles date +%F > data/last-scheduled-sweep.txt
+
       - name: Commit updated data
+        if: steps.due.outputs.run == '1'
         run: |
           git config user.name "job-watch bot"
           git config user.email "actions@users.noreply.github.com"

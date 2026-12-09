@@ -12,7 +12,7 @@ scripts/fetch_jobs.py    <- pulls boards, filters, diffs against the last snapsh
 data/jobs.json           <- the snapshot the dashboard reads (written by the script)
 data/changes.log         <- human-readable history of NEW / CLOSED / REOPENED events
 index.html               <- the dashboard (GitHub Pages serves it)
-.github/workflows/daily.yml  <- runs the script at 6 AM Pacific and commits the result
+.github/workflows/daily.yml  <- runs the script at about 9 AM Pacific and commits the result
 ```
 
 ## Watch criteria (edit in `scripts/fetch_jobs.py` **and** `index.html`)
