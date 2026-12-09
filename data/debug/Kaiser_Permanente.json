@@ -1,0 +1,119 @@
+{
+ "first_page": {
+  "keys": [
+   "filters",
+   "results",
+   "hasJobs",
+   "hasContent"
+  ],
+  "html_head": "\r\n\r\n    <section id=\"search-results\" data-keywords=\"product\" data-location=\"\" data-distance=\"50\" data-latitude=\"\" data-longitude=\"\" data-show-radius=\"False\" data-total-results=\"587\" data-total-job-results=\"587\" data-total-pages=\"6\" data-current-page=\"1\" data-records-per-page=\"100\" data-active-facet-id=\"0\" data-custom-facet-name=\"\" data-facet-term=\"\" data-facet-type=\"0\" data-search-results-module-name=\"Search Results\" data-sort-criteria=\"0\" data-sort-direction=\"0\" data-search-type=\"5\" data-ajax-url=\"/en/search-jobs/results\" data-ajax-post-url=\"/en/search-jobs/resultspost\" data-server-error-message=\"There was an error retrieving your results. Please refresh and try again.\" data-keyword-type=\"\" data-location-type=\"\" data-location-path=\"\" data-organization-ids=\"\" data-selector-name=\"searchresults\" data-refined-keywords=\"[]\" data-postal-code=\"\" data-save-jobs=\"true\" data-results-type=\"0\" data-use-noindex=\"true\">\r\n            <h1>587 Job Results for &quot;product&quot;</h1>\r\n\r\n            <section id=\"search-results-list\">\r\n\r\n\r\n                <ul>\r\n<li>\r\n                            <a href=\"/en/job/reno/product-development-product-management-consultant-ii/641/104168503824\" data-job-id=\"104168503824\">\r\n                                <h2>Product Development/Product Management Consultant II</h2>\r\n                                    <span class=\"job-location\">Reno, NV, Remote, Regular, Full-time, Day shift, 40 hours</span>\r\n                            </a>\r\n                          "
+ },
+ "pages": 6,
+ "scanned": 587,
+ "kept_rows": [
+  {
+   "job_id": "104168503824",
+   "req_id": null,
+   "title": "Product Development/Product Management Consultant II",
+   "location": "Reno, NV, US",
+   "location_detail": "Reno, NV, Remote, Regular, Full-time, Day shift, 40 hours",
+   "department": "",
+   "published_at": "2026-12-04",
+   "updated_at": null,
+   "url": "https://www.kaiserpermanentejobs.org/en/job/reno/product-development-product-management-consultant-ii/641/104168503824",
+   "salary": null,
+   "_meta_text": "workplace:  Standard"
+  },
+  {
+   "job_id": "99466030000",
+   "req_id": null,
+   "title": "Product Manager IV, Healthplan Technology Services",
+   "location": "Greensboro, NC, US",
+   "location_detail": "Greensboro, NC, Flexible, Regular, Full-time, Day shift, 40 hours",
+   "department": "",
+   "published_at": "2026-08-20",
+   "updated_at": null,
+   "url": "https://www.kaiserpermanentejobs.org/en/job/greensboro/product-manager-iv-healthplan-technology-services/641/99466030000",
+   "salary": null,
+   "_meta_text": "workplace:  Standard"
+  },
+  {
+   "job_id": "102015064304",
+   "req_id": null,
+   "title": "Product Manager V (Imaging/Cardiology) - Greensboro, NC",
+   "location": "Greensboro, NC, US",
+   "location_detail": "Greensboro, NC, Flexible, Regular, Full-time, Day shift, 40 hours",
+   "department": "",
+   "published_at": "2026-11-02",
+   "updated_at": null,
+   "url": "https://www.kaiserpermanentejobs.org/en/job/greensboro/product-manager-v-imaging-cardiology-greensboro-nc/641/102015064304",
+   "salary": null,
+   "_meta_text": "workplace:  Standard"
+  },
+  {
+   "job_id": "96363142112",
+   "req_id": null,
+   "title": "IT Product Manager IV - Application & Infrastructure Modernization",
+   "location": "Greensboro, NC, US",
+   "location_detail": "Greensboro, NC, Flexible, Regular, Full-time, Day shift, 40 hours",
+   "department": "",
+   "published_at": "2026-09-29",
+   "updated_at": null,
+   "url": "https://www.kaiserpermanentejobs.org/en/job/greensboro/it-product-manager-iv-application-and-infrastructure-modernization/641/96363142112",
+   "salary": null,
+   "_meta_text": "workplace:  Standard"
+  },
+  {
+   "job_id": "101273987216",
+   "req_id": null,
+   "title": "Product Manager IV, Epic, Cogito Analytics",
+   "location": "Greensboro, NC, US",
+   "location_detail": "Greensboro, NC, Flexible, Regular, Full-time, Day shift, 40 hours",
+   "department": "",
+   "published_at": "2026-09-28",
+   "updated_at": null,
+   "url": "https://www.kaiserpermanentejobs.org/en/job/greensboro/product-manager-iv-epic-cogito-analytics/641/101273987216",
+   "salary": null,
+   "_meta_text": "workplace:  Standard"
+  },
+  {
+   "job_id": "100738620624",
+   "req_id": null,
+   "title": "Strategy Consultant V, Medicare Products",
+   "location": "Hyattsville, MD, US",
+   "location_detail": "Hyattsville, MD, Flexible, Regular, Full-time, Day shift, 40 hours",
+   "department": "",
+   "published_at": "2026-09-17",
+   "updated_at": null,
+   "url": "https://www.kaiserpermanentejobs.org/en/job/hyattsville/strategy-consultant-v-medicare-products/641/100738620624",
+   "salary": null,
+   "_meta_text": "workplace:  Standard"
+  },
+  {
+   "job_id": "103155626608",
+   "req_id": null,
+   "title": "Senior Director, MAS/GA Medicare Product Leader",
+   "location": "Atlanta, GA, US; Baltimore, Maryland, United States; Washington, United States; Hyattsville, Maryland, United States",
+   "location_detail": "Atlanta, GA, Flexible, Regular, Full-time, Day shift, 40 hours",
+   "department": "",
+   "published_at": "2026-11-11",
+   "updated_at": null,
+   "url": "https://www.kaiserpermanentejobs.org/en/job/atlanta/senior-director-mas-ga-medicare-product-leader/641/103155626608",
+   "salary": null,
+   "_meta_text": "workplace:  Standard"
+  },
+  {
+   "job_id": "90303339072",
+   "req_id": null,
+   "title": "Lead Product Consultant - Sales Contact Center Platforms",
+   "location": "Oakland, CA, US",
+   "location_detail": "Oakland, CA, Flexible, Regular, Full-time, Day shift, 40 hours",
+   "department": "",
+   "published_at": "2026-11-03",
+   "updated_at": null,
+   "url": "https://www.kaiserpermanentejobs.org/en/job/oakland/lead-product-consultant-sales-contact-center-platforms/641/90303339072",
+   "salary": null,
+   "_meta_text": "workplace:  Standard"
+  }
+ ]
+}
