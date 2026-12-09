@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:50:58.833Z",
+  "updated_at": "2026-12-09T23:51:06.867Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3468,6 +3468,12 @@
       "at": "2026-12-09T23:50:57.320Z",
       "title": "Sr Product Manager, Autonomous Construction",
       "company": "Blue River Technology"
+    },
+    "greenhouse:onxmaps:4725528006": {
+      "status": "applied",
+      "at": "2026-12-09T23:51:05.354Z",
+      "title": "Head of Product, Angling",
+      "company": "onX"
     }
   },
   "groups": {
