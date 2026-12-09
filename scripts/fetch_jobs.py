@@ -1086,6 +1086,10 @@ def fetch_talentbrew(company):
                 if not content:
                     m = re.search(r'class="[^"]*ats-description[^"]*"[^>]*>(.*?)</section>', page_html, re.S)
                     content = strip_html(m.group(1)) if m else ""
+                if not salary and not salary_from_text(content):
+                    # some sites (e.g. Kaiser) show pay in a separate block, not in the description
+                    body = re.sub(r"<(script|style)\b.*?</\1>", " ", page_html, flags=re.S | re.I)
+                    salary = salary_from_text(strip_html(body))
             except Exception as e:          # noqa: BLE001
                 log(f"[{company['name']}] detail fetch failed for {r['id']}: {e}")
         out.append({
