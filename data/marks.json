@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:52:50.536Z",
+  "updated_at": "2026-12-09T23:53:20.034Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3486,6 +3486,12 @@
       "at": "2026-12-09T23:52:49.022Z",
       "title": "Clinical Product Manager, CT",
       "company": "Siemens Healthineers"
+    },
+    "rippling:join-the-hipcamp-team:0d1f6529-5804-46e6-85bc-e78e71484ba8": {
+      "status": "applied",
+      "at": "2026-12-09T23:53:18.520Z",
+      "title": "Sr. Product Manager",
+      "company": "Hipcamp"
     }
   },
   "groups": {
