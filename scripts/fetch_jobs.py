@@ -1517,6 +1517,103 @@ def fetch_breezy(company):
     return out
 
 
+def _sf_location(loc):
+    """SuccessFactors lists locations as "City, ST, CC[, postcode]" with a 2-letter country code, and codes such as
+    IN (India), CA (Canada) or PR (Brazil's Parana) read as US states.  Returns (location with the country spelled
+    out, True if the code is plainly not the US)."""
+    parts = [x.strip() for x in loc.split(",") if x.strip()]
+    while len(parts) > 1 and re.search(r"\d", parts[-1]):          # trailing postcode
+        parts.pop()
+    if len(parts) >= 3 and re.fullmatch(r"[A-Z]{2}", parts[-1]):
+        cc = parts[-1]
+        return ", ".join(parts[:-1] + [COUNTRY_NAMES.get(cc, cc)]), cc != "US"
+    return ", ".join(parts), False
+
+
+def fetch_successfactors(company):
+    """SAP SuccessFactors career sites (classic "Recruiting Marketing" pages: https://<host>/search/?q=...,
+    job pages at /job/<slug>/<id>/, category pages at /go/<name>/<id>/), e.g. jobs.exxonmobil.com.
+    board = "<host>".  The keyword search is read as HTML, 25 rows a page; each matching US role's page is
+    opened for the description, pay and posting date."""
+    host = company["board"].strip("/")
+    base = f"https://{host}"
+    hdr = {"User-Agent": _BROWSER_UA, "Accept": "text/html,application/xhtml+xml"}
+    clean = lambda x: re.sub(r"\s+", " ", strip_html(x or "")).strip()
+    rows, seen, start, total, first, empty_ok = [], set(), 0, None, None, False
+    while start <= 2000:
+        q = urllib.parse.urlencode({"q": " ".join(TITLE_KEYWORDS), "sortColumn": "referencedate", "sortDirection": "desc", "startrow": start})
+        page, _ = _retry(lambda: fetch_text(f"{base}/search/?{q}", timeout=45, headers=hdr), tries=3)
+        if first is None:
+            i = page.find("/job/")
+            first = {"length": len(page), "around_first_job_link": page[max(0, i - 1500): i + 2500] if i >= 0 else page[:3000]}
+            m = re.search(r"\bof\s+([\d,.]+)", clean(next(iter(re.findall(r'class="[^"]*paginationLabel[^"]*"[^>]*>(.*?)</span>', page, re.S)), "")))
+            total = int(re.sub(r"\D", "", m.group(1))) if m else None
+            empty_ok = bool(re.search(r"\bno\b[^<]{0,40}(?:jobs|results|positions|openings|match)", page, re.I))
+        found = 0
+        for tr in re.split(r"<tr\b", page)[1:]:
+            a = re.search(r'<a\b[^>]*href="([^"]*?/job/[^"]*?/(\d+)/?)(?:\?[^"]*)?"[^>]*>(.*?)</a>', tr, re.S)
+            if not a or a.group(2) in seen:
+                continue
+            seen.add(a.group(2)); found += 1
+            cell = lambda name: clean(next(iter(re.findall(r'class="[^"]*\b' + name + r'\b[^"]*"[^>]*>(.*?)</span>', tr, re.S)), ""))
+            href = html.unescape(a.group(1))
+            rows.append({"id": a.group(2), "url": href if href.startswith("http") else base + (href if href.startswith("/") else "/" + href),
+                         "title": clean(a.group(3)), "location": cell("jobLocation"), "posted": cell("jobDate"),
+                         "department": cell("jobDepartment") or cell("jobFacility")})
+        start += 25
+        if not found or (total is not None and start >= total):
+            break
+    if total and len(rows) < 0.9 * min(total, 2000):               # a cut-off list would wrongly close everything missing from it
+        raise ValueError(f"SuccessFactors search returned only {len(rows)} of {total} postings")
+    if not rows and not total and not empty_ok:                    # neither job rows nor a "no results" message: not a page this reader knows
+        debug_dump(company, {"first_page": first, "note": "no job rows and no empty-results message recognised"})
+        raise ValueError("SuccessFactors search page had no job rows in a layout this reader knows")
+    company["_board_total"] = len(rows)
+    def date_of(text):
+        text = (text or "").strip()
+        if re.match(r"\d{4}-\d{2}-\d{2}", text):
+            return text[:10]
+        text = re.sub(r"\b[A-Z]{3,4}\b(?= \d{4}$)", "", text).replace("  ", " ")      # "Mon Dec 07 00:00:00 UTC 2026"
+        for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%m/%d/%Y", "%a %b %d %H:%M:%S %Y"):
+            try: return datetime.strptime(text, fmt).strftime("%Y-%m-%d")
+            except ValueError: pass
+        return None
+    out = []
+    for r in rows:
+        loc, foreign = _sf_location(r["location"])
+        if foreign or not title_matches(r["title"]):
+            continue
+        content, meta, posted, req = "", "", date_of(r["posted"]), None
+        prev = previous_row(company, f"/{r['id']}")
+        try:
+            page, _ = _retry(lambda: fetch_text(r["url"], timeout=45, headers=hdr), tries=2)
+            body = re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S | re.I)
+            i = max(body.find('class="jobdescription"'), body.find('itemprop="description"'))
+            text = strip_html(body[body.rfind("<", 0, i):] if i >= 0 else body)
+            content = re.split(r"Nearest Major Market:|Job Segment:|Find similar jobs", text)[0].strip()
+            m = re.search(r'itemprop="datePosted"[^>]*content="([^"]+)"', page) or re.search(r'content="([^"]+)"[^>]*itemprop="datePosted"', page)
+            posted = (date_of(m.group(1)) if m else None) or posted
+            m = re.search(r"(?:Job|Req(?:uisition)?)\s*(?:ID|Number|#)\s*[:#]?\s*([A-Z]{0,4}-?\d{3,})", text)
+            req = m.group(1) if m else None
+            m = re.search(r'itemprop="jobLocation"[^>]*>(.*?)</span>', page, re.S)
+            page_loc = _sf_location(clean(m.group(1)))[0] if m else ""
+            meta = " ".join(x for x in (r["department"], page_loc) if x)
+        except Exception as e:          # noqa: BLE001 - still listed, so keep the row
+            log(f"[{company['name']}] detail fetch failed for {r['id']}: {e}")
+            if prev:
+                out.append(reuse_row(prev, r["title"]))
+                continue
+        out.append({
+            "job_id": r["id"], "req_id": req, "title": r["title"], "location": loc, "location_detail": "",
+            "department": r["department"], "published_at": posted or (prev or {}).get("published_at"), "updated_at": None,
+            "url": r["url"], "salary": salary_from_text(content) if content else None,
+            "_meta_text": meta, "_content": content,
+        })
+    debug_dump(company, {"first_page": first, "total_reported": total, "scanned": len(rows), "first_rows": rows[:5],
+                         "kept_rows": [{k: v for k, v in o.items() if k != "_content"} | {"_content_head": o["_content"][:400]} for o in out][:10]})
+    return out
+
+
 def fetch_sitemap(company):
     """Career sites that list every job in /sitemap.xml as /jobs/<id>/<title-slug>/ and put schema.org JobPosting data
     on each job page (ServiceNow since Dec 2026; its search pages ignore ?page= because of caching).  board = "<host>" """
@@ -1563,7 +1660,7 @@ def fetch_sitemap(company):
 
 ADAPTERS = {"sitemap": fetch_sitemap, "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "successfactors": fetch_successfactors, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
