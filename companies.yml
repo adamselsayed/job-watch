@@ -470,3 +470,65 @@
   ats: talentbrew
   board: www.kaiserpermanentejobs.org/en
   url: https://www.kaiserpermanentejobs.org/en/business-careers
+
+# --- Oil & Gas (top 10 US companies by market value, added Dec 2026) ---
+
+- name: ExxonMobil
+  industry: Oil & Gas
+  ats: manual   # SAP SuccessFactors site (jobs.exxonmobil.com): no adapter for it yet
+  board: exxonmobil
+  url: https://jobs.exxonmobil.com/search/?q=product
+
+- name: Chevron
+  industry: Oil & Gas
+  ats: talentbrew
+  board: careers.chevron.com/en
+  url: https://careers.chevron.com/en/search-jobs
+
+- name: ConocoPhillips
+  industry: Oil & Gas
+  ats: workday
+  board: conocophillips.wd1/External
+  url: https://careers.conocophillips.com/job-search-results/
+
+- name: Valero
+  industry: Oil & Gas
+  ats: manual   # Oracle Taleo (valero.taleo.net): no adapter for it yet
+  board: valero
+  url: https://valero.taleo.net/careersection/2/jobsearch.ftl?lang=en
+
+- name: Marathon Petroleum
+  industry: Oil & Gas
+  ats: workday
+  board: mpc.wd1/MPCCareers
+  url: https://www.marathonpetroleum.com/Jobs/
+
+- name: Phillips 66
+  industry: Oil & Gas
+  ats: manual   # SAP SuccessFactors site (careers.phillips66.com): no adapter for it yet
+  board: phillips66
+  url: https://careers.phillips66.com/search/?q=product
+
+- name: EOG Resources
+  industry: Oil & Gas
+  ats: manual   # its own careers site (careers.eogresources.com): no adapter for it
+  board: eogresources
+  url: https://careers.eogresources.com/
+
+- name: Occidental Petroleum
+  industry: Oil & Gas
+  ats: workday
+  board: oxy.wd5/Corporate
+  url: https://www.oxy.com/careers/explore-careers
+
+- name: Devon Energy
+  industry: Oil & Gas
+  ats: workday
+  board: devonenergy.wd5/Careers
+  url: https://devonenergy.wd5.myworkdayjobs.com/en-US/Careers
+
+- name: Diamondback Energy
+  industry: Oil & Gas
+  ats: workday
+  board: diamondbackenergy.wd12/DBE
+  url: https://www.diamondbackenergy.com/careers
