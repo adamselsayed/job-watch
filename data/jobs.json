@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:23:48+00:00",
+  "generated_at": "2026-12-10T21:29:47+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1120,11 +1120,11 @@
       "ats": "successfactors",
       "board": "jobs.cmacgm-group.com",
       "url": "https://jobs.cmacgm-group.com/search/?q=product",
-      "fetched_at": "2026-12-10T21:23:48+00:00",
-      "last_total": 312,
+      "fetched_at": "2026-12-10T21:29:47+00:00",
+      "last_total": 311,
       "status": "ok",
       "error": null,
-      "total_jobs": 312,
+      "total_jobs": 311,
       "matched": 0
     },
     {
