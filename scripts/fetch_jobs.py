@@ -1537,10 +1537,23 @@ def _sf_unified_rows(base, page, company):
     m = re.search(r'<html[^>]*\blang="([A-Za-z]{2})-([A-Za-z]{2})"', page)
     locale = f"{m.group(1).lower()}_{m.group(2).upper()}" if m else "en_US"
     rows, seen, total, n = [], set(), None, 0
+    kw = " ".join(TITLE_KEYWORDS)
+    referer = f"{base}/search/?{urllib.parse.urlencode({'q': kw, 'locale': locale})}"
+    hdr = {"User-Agent": _BROWSER_UA, "Accept-Language": "en-US,en;q=0.9"}
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    try:                                                           # the service answers a visitor of the search page: same cookies, same Referer
+        opener.open(urllib.request.Request(referer, headers={**hdr, "Accept": "text/html"}), timeout=45).read()
+    except Exception as e:          # noqa: BLE001
+        log(f"[{company['name']}] search page warm-up failed: {e}")
+    def ask(n):
+        body = {"locale": locale, "pageNumber": n, "sortBy": "", "keywords": kw, "location": "", "facetFilters": {},
+                "brand": "", "skills": [], "categoryId": 0, "alertId": "", "rcmCandidateId": ""}
+        req = urllib.request.Request(f"{base}/services/recruiting/v1/jobs", data=json.dumps(body).encode(), method="POST",
+                                     headers={**hdr, "Accept": "application/json", "Content-Type": "application/json", "Referer": referer})
+        with opener.open(req, timeout=45) as r:
+            return json.loads(r.read().decode("utf-8"))
     while n < 200:
-        data = fetch_json_post(f"{base}/services/recruiting/v1/jobs", {
-            "locale": locale, "pageNumber": n, "sortBy": "", "keywords": " ".join(TITLE_KEYWORDS), "location": "",
-            "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0, "alertId": "", "rcmCandidateId": ""})
+        data = _retry(lambda: ask(n), tries=3)
         if total is None:
             total = int(data.get("totalJobs") or 0)
         found = 0
@@ -1610,9 +1623,13 @@ def fetch_successfactors(company):
         start += found                                            # page size differs by site (25 at ExxonMobil, 15 at Phillips 66)
         if not found or (total is not None and start >= total):
             break
-    if not rows and "searchResultsUnify" in page0:                 # list drawn in the browser: ask the same service the page does
-        rows, total = _sf_unified_rows(base, page0, company)
-        empty_ok = total == 0
+    if not rows:                                                   # no rows in the HTML: the list may be drawn in the browser, so ask the service the page uses
+        try:
+            rows, total = _sf_unified_rows(base, page0, company)
+            log(f"[{company['name']}] listing service: {len(rows)} of {total} postings (page marks it: {'searchResultsUnify' in page0})")
+            empty_ok = total == 0 and "searchResultsUnify" not in page0 and empty_ok      # a site that uses the service and returns nothing for "product" is not believed
+        except Exception as e:          # noqa: BLE001 - classic sites have no such service
+            log(f"[{company['name']}] listing service not available: {e}")
     if total and len(rows) < 0.9 * min(total, 2000):               # a cut-off list would wrongly close everything missing from it
         raise ValueError(f"SuccessFactors search returned only {len(rows)} of {total} postings")
     if not rows and not total and not empty_ok:                    # neither job rows nor a "no results" message: not a page this reader knows
