@@ -1,0 +1,34 @@
+name: Probe boards (temporary)
+on:
+  push:
+    branches: [probe-boards]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          g() { echo; echo "=== $1"; curl -sL -m 40 -A "$UA" -o /tmp/o -w "http=%{http_code} final=%{url_effective} bytes=%{size_download}\n" "$1"; }
+          for t in MSC-MediterraneanShippingCompany MSCMediterraneanShippingCompany MSC MediterraneanShippingCompany MSCMediterraneanShippingCompanySA MSCUSA MSC1; do
+            g "https://api.smartrecruiters.com/v1/companies/$t/postings?limit=2"; head -c 400 /tmp/o; echo
+          done
+          g "https://careers.smartrecruiters.com/MSC-MediterraneanShippingCompany"; grep -o 'jobs.smartrecruiters.com/[A-Za-z0-9_-]*' /tmp/o | sort | uniq -c | head; grep -o 'companyIdentifier[^,]*' /tmp/o | head -3
+          g "https://www.msc.com/en/careers"; grep -oiE 'https?://[a-z0-9./_-]*(smartrecruiters|workday|successfactors|career)[a-zA-Z0-9./_?=&-]*' /tmp/o | sort -u | head -20
+          for t in jdcom jd jdlogistics jdcomus; do g "https://boards-api.greenhouse.io/v1/boards/$t/jobs"; head -c 200 /tmp/o; echo; done
+          g "https://job-boards.greenhouse.io/jdcom"; grep -oE '"(board_token|boardToken|url_token|urlToken)":"[^"]*"' /tmp/o | sort -u | head; grep -oE 'boards-api[a-z.]*greenhouse.io[^"]{0,60}' /tmp/o | sort -u | head -5; grep -oE 'job-boards[a-z.]*greenhouse.io/[a-z0-9]+/jobs/[0-9]+' /tmp/o | head -3
+          g "https://job-boards.greenhouse.io/embed/job_board?for=jdcom"; head -c 200 /tmp/o; echo
+          for h in jobs.cmacgm-group.com career.one-line.com; do
+            g "https://$h/search/?q=product&sortColumn=referencedate&sortDirection=desc&startrow=0"
+            echo "tr=$(grep -c '<tr' /tmp/o) joblinks=$(grep -o '/job/[^\"]*' /tmp/o | sort -u | wc -l)"
+            grep -o '/job/[^"]*' /tmp/o | sort -u | head -8
+            grep -oiE '(paginationLabel|job-tile|jobTitle-link|searchResults|data-[a-z-]*total[a-z-]*="[^"]*"|No (jobs|results)[^<]{0,60}|[0-9]+ (results|jobs))' /tmp/o | sort | uniq -c | head -20
+            grep -oE 'href="[^"]*(search|go)/[^"]*"' /tmp/o | sort -u | head -15
+            g "https://$h/"; grep -oE '<form[^>]*>' /tmp/o | head -5; grep -oE 'href="/[A-Za-z0-9_-]+/(search|go)[^"]*"' /tmp/o | sort -u | head -10; grep -oE '(src|href)="[^"]*\.(js)[^"]*"' /tmp/o | head -8
+            i=$(grep -bo '/job/' /tmp/o | head -1 | cut -d: -f1); [ -n "$i" ] && { echo "--- around first job link"; dd if=/tmp/o bs=1 skip=$((i>800?i-800:0)) count=2200 2>/dev/null; echo; }
+          done
+          g "https://career.one-line.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0"; echo "joblinks=$(grep -o '/job/[^\"]*' /tmp/o | sort -u | wc -l)"; grep -o '/job/[^"]*' /tmp/o | sort -u | head -30
+          i=$(grep -bo '/job/' /tmp/o | head -1 | cut -d: -f1); [ -n "$i" ] && { dd if=/tmp/o bs=1 skip=$((i>1200?i-1200:0)) count=3000 2>/dev/null; echo; }
+          g "https://jobs.cmacgm-group.com/search/?q=&startrow=0"; echo "joblinks=$(grep -o '/job/[^\"]*' /tmp/o | sort -u | wc -l)"; grep -o '/job/[^"]*' /tmp/o | sort -u | head -10
+          i=$(grep -bo '/job/' /tmp/o | head -1 | cut -d: -f1); [ -n "$i" ] && { dd if=/tmp/o bs=1 skip=$((i>1200?i-1200:0)) count=3000 2>/dev/null; echo; } || head -c 3000 /tmp/o
