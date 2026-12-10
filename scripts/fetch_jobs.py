@@ -1530,6 +1530,52 @@ def _sf_location(loc):
     return ", ".join(parts), False
 
 
+def _sf_unified_rows(base, page, company):
+    """Newer SuccessFactors career sites (e.g. jobs.cmacgm-group.com) draw the result list in the browser, so the
+    search page's HTML holds no job rows.  The list comes from POST /services/recruiting/v1/jobs instead, a page at
+    a time.  Returns (rows, total).  Locations there end in a 3-letter country code ("Norfolk, VA, USA")."""
+    m = re.search(r'<html[^>]*\blang="([A-Za-z]{2})-([A-Za-z]{2})"', page)
+    locale = f"{m.group(1).lower()}_{m.group(2).upper()}" if m else "en_US"
+    rows, seen, total, n = [], set(), None, 0
+    while n < 200:
+        data = fetch_json_post(f"{base}/services/recruiting/v1/jobs", {
+            "locale": locale, "pageNumber": n, "sortBy": "", "keywords": " ".join(TITLE_KEYWORDS), "location": "",
+            "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0, "alertId": "", "rcmCandidateId": ""})
+        if total is None:
+            total = int(data.get("totalJobs") or 0)
+        found = 0
+        for item in data.get("jobSearchResult") or []:
+            r = item.get("response") or {}
+            jid = str(r.get("id") or "")
+            if not jid or jid in seen:
+                continue
+            seen.add(jid); found += 1
+            places = []
+            for raw in r.get("jobLocationShort") or []:
+                parts = [re.sub(r"\s+", " ", x).strip() for x in str(raw).split(",") if x.strip()]
+                us = bool(parts) and parts[-1] in ("USA", "US")
+                if us:
+                    parts[-1] = "United States"
+                places.append((us, ", ".join(parts)))
+            places.sort(key=lambda x: not x[0])                    # a US location first when a role lists several
+            start = str(r.get("unifiedStandardStart") or "")       # "09/03/2026": day/month order differs by site, so only
+            d = re.fullmatch(r"(\d{2})/(\d{2})/(\d{4})", start)     # trust it when one of the two numbers can't be a month
+            posted = ""
+            if d and int(d.group(1)) > 12 >= int(d.group(2)):
+                posted = f"{d.group(3)}-{d.group(2)}-{d.group(1)}"
+            elif d and int(d.group(2)) > 12 >= int(d.group(1)):
+                posted = f"{d.group(3)}-{d.group(1)}-{d.group(2)}"
+            slug = html.unescape(str(r.get("unifiedUrlTitle") or r.get("urlTitle") or "job"))
+            rows.append({"id": jid, "url": f"{base}/job/{slug}/{jid}-{locale}",
+                         "title": html.unescape(str(r.get("unifiedStandardTitle") or "")).strip(),
+                         "location": places[0][1] if places else "", "foreign": bool(places) and not places[0][0], "posted": posted,
+                         "department": " - ".join(str(x[0]) for x in (r.get("filter5"), r.get("filter1")) if x)})
+        n += 1
+        if not found or len(rows) >= total:
+            break
+    return rows, total
+
+
 def fetch_successfactors(company):
     """SAP SuccessFactors career sites (classic "Recruiting Marketing" pages: https://<host>/search/?q=...,
     job pages at /job/<slug>/<id>/, category pages at /go/<name>/<id>/), e.g. jobs.exxonmobil.com.
@@ -1544,6 +1590,7 @@ def fetch_successfactors(company):
         q = urllib.parse.urlencode({"q": " ".join(TITLE_KEYWORDS), "sortColumn": "referencedate", "sortDirection": "desc", "startrow": start})
         page, _ = _retry(lambda: fetch_text(f"{base}/search/?{q}", timeout=45, headers=hdr), tries=3)
         if first is None:
+            page0 = page
             i = page.find("/job/")
             first = {"length": len(page), "around_first_job_link": page[max(0, i - 1500): i + 2500] if i >= 0 else page[:3000]}
             m = re.search(r"\bof\s+([\d,.]+)", clean(next(iter(re.findall(r'class="[^"]*paginationLabel[^"]*"[^>]*>(.*?)</span>', page, re.S)), "")))
@@ -1563,6 +1610,9 @@ def fetch_successfactors(company):
         start += found                                            # page size differs by site (25 at ExxonMobil, 15 at Phillips 66)
         if not found or (total is not None and start >= total):
             break
+    if not rows and "searchResultsUnify" in page0:                 # list drawn in the browser: ask the same service the page does
+        rows, total = _sf_unified_rows(base, page0, company)
+        empty_ok = total == 0
     if total and len(rows) < 0.9 * min(total, 2000):               # a cut-off list would wrongly close everything missing from it
         raise ValueError(f"SuccessFactors search returned only {len(rows)} of {total} postings")
     if not rows and not total and not empty_ok:                    # neither job rows nor a "no results" message: not a page this reader knows
@@ -1581,7 +1631,7 @@ def fetch_successfactors(company):
     out = []
     for r in rows:
         loc, foreign = _sf_location(r["location"])
-        if foreign or not title_matches(r["title"]):
+        if r.get("foreign", foreign) or not title_matches(r["title"]):
             continue
         content, meta, posted, req = "", "", date_of(r["posted"]), None
         prev = previous_row(company, f"/{r['id']}")

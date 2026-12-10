@@ -577,15 +577,15 @@
 
 - name: MSC
   industry: Fleet, Logistics & Mobility
-  ats: smartrecruiters   # company identifier taken from careers.smartrecruiters.com/MSC-MediterraneanShippingCompany; not yet confirmed by a live pull
-  board: MSC-MediterraneanShippingCompany
-  url: https://www.msc.com/en/careers
+  ats: manual   # Cornerstone (msc.csod.com): no reader for it yet. Its old SmartRecruiters board is gone
+  board: msc
+  url: https://msc.csod.com/ux/ats/careersite/4/home?c=msc
 
 - name: JD Logistics
   industry: Fleet, Logistics & Mobility
-  ats: greenhouse   # JD.com's board; the US roles on it are JD Logistics
-  board: jdcom
-  url: https://job-boards.greenhouse.io/jdcom
+  ats: workday   # JD.com's board (moved off Greenhouse); the US roles on it are JD Logistics
+  board: jd.wd103/Careers_at_JD
+  url: https://jd.wd103.myworkdayjobs.com/en-US/Careers_at_JD
 
 - name: Amazon
   industry: Fleet, Logistics & Mobility
