@@ -533,3 +533,104 @@
   ats: workday
   board: diamondbackenergy.wd12/DBE
   url: https://www.diamondbackenergy.com/careers
+
+# --- Global shipping & logistics (top container lines + top freight companies by revenue, added Dec 2026) ---
+# FedEx and UPS were already on the list above. ZIM left out on purpose.
+
+- name: Maersk
+  industry: Fleet, Logistics & Mobility
+  ats: workday   # maersk.com/careers/vacancies fronts Workday (R-numbered jobs); tenant/site not yet confirmed by a live pull
+  board: maersk.wd3/Maersk_Careers
+  url: https://www.maersk.com/careers/vacancies
+
+- name: DHL
+  industry: Fleet, Logistics & Mobility
+  ats: phenom
+  board: careers.dhl.com/global/en
+  url: https://careers.dhl.com/global/en/search-results
+  keyword: product   # board has 5,500+ jobs; search "product" instead of scanning everything
+
+- name: Kuehne+Nagel
+  industry: Fleet, Logistics & Mobility
+  ats: phenom
+  board: jobs.kuehne-nagel.com/global/en
+  url: https://jobs.kuehne-nagel.com/global/en/usa
+  keyword: product
+
+- name: DSV
+  industry: Fleet, Logistics & Mobility
+  ats: successfactors   # dsv.com/careers job pages apply through jobs.dsv.com/job/<slug>/<id>/ (includes former DB Schenker)
+  board: jobs.dsv.com
+  url: https://www.dsv.com/en-us/careers/job-search
+
+- name: CMA CGM
+  industry: Fleet, Logistics & Mobility
+  ats: successfactors
+  board: jobs.cmacgm-group.com
+  url: https://jobs.cmacgm-group.com/search/?q=product
+
+- name: Ocean Network Express (ONE)
+  industry: Fleet, Logistics & Mobility
+  ats: successfactors   # North America roles; ONE's Singapore HQ posts separately on SmartRecruiters
+  board: career.one-line.com
+  url: https://us.one-line.com/Careers
+
+- name: MSC
+  industry: Fleet, Logistics & Mobility
+  ats: smartrecruiters   # company identifier taken from careers.smartrecruiters.com/MSC-MediterraneanShippingCompany; not yet confirmed by a live pull
+  board: MSC-MediterraneanShippingCompany
+  url: https://www.msc.com/en/careers
+
+- name: JD Logistics
+  industry: Fleet, Logistics & Mobility
+  ats: greenhouse   # JD.com's board; the US roles on it are JD Logistics
+  board: jdcom
+  url: https://job-boards.greenhouse.io/jdcom
+
+- name: Amazon
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # amazon.jobs: no adapter for it, and a "product" search there returns far more US roles than the rest of the list combined
+  board: amazon
+  url: https://www.amazon.jobs/en/search?base_query=product+manager&loc_query=United+States
+
+- name: USPS
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # corporate jobs sit in the legacy eCareer system: no adapter for it
+  board: usps
+  url: https://about.usps.com/careers/search
+
+- name: Hapag-Lloyd
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # its own job portal on hapag-lloyd.com: no adapter for it
+  board: hapag-lloyd
+  url: https://www.hapag-lloyd.com/en/company/career/vacancies/jobsearch.html
+
+- name: COSCO Shipping
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # North America (Secaucus, NJ) has no public job board; roles show up on LinkedIn / Indeed
+  board: cosco
+  url: https://elines.coscoshipping.com/usa
+
+- name: Evergreen
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # Evergreen Shipping Agency (America) lists US openings on its own site and takes applications by email
+  board: evergreen
+  url: https://www.evergreen-shipping.us
+
+- name: HMM
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # HMM America (Irving, TX) has no public job board; roles show up on LinkedIn / Indeed
+  board: hmm
+  url: https://www.hmm21.com
+
+- name: Yang Ming
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # Yang Ming (America) has no public job board; roles show up on LinkedIn / Indeed
+  board: yangming
+  url: https://www.yangming.com
+
+- name: SF Express
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # small US operation (Carson CA, New York); no public US job board found
+  board: sfexpress
+  url: https://www.sf-international.com/us/en
