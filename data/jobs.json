@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:04:22+00:00",
+  "generated_at": "2026-12-10T21:23:48+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1120,10 +1120,11 @@
       "ats": "successfactors",
       "board": "jobs.cmacgm-group.com",
       "url": "https://jobs.cmacgm-group.com/search/?q=product",
-      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "fetched_at": "2026-12-10T21:23:48+00:00",
+      "last_total": 312,
       "status": "ok",
       "error": null,
-      "total_jobs": 0,
+      "total_jobs": 312,
       "matched": 0
     },
     {
@@ -1142,10 +1143,10 @@
     {
       "name": "MSC",
       "industry": "Fleet, Logistics & Mobility",
-      "ats": "smartrecruiters",
-      "board": "MSC-MediterraneanShippingCompany",
-      "url": "https://www.msc.com/en/careers",
-      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "ats": "manual",
+      "board": "msc",
+      "url": "https://msc.csod.com/ux/ats/careersite/4/home?c=msc",
+      "fetched_at": "2026-12-10T21:23:48+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
@@ -1154,12 +1155,15 @@
     {
       "name": "JD Logistics",
       "industry": "Fleet, Logistics & Mobility",
-      "ats": "greenhouse",
-      "board": "jdcom",
-      "url": "https://job-boards.greenhouse.io/jdcom",
-      "fetched_at": "2026-12-10T21:04:22+00:00",
-      "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "ats": "workday",
+      "board": "jd.wd103/Careers_at_JD",
+      "url": "https://jd.wd103.myworkdayjobs.com/en-US/Careers_at_JD",
+      "fetched_at": "2026-12-10T21:23:48+00:00",
+      "last_total": 346,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 346,
+      "matched": 2
     },
     {
       "name": "Amazon",
@@ -1259,6 +1263,50 @@
     }
   ],
   "jobs": [
+    {
+      "job_id": "JR103384",
+      "req_id": "JR103384",
+      "title": "International Logistics Product Manager",
+      "location": "USA-California-Fontana",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/USA-California-Fontana/_JR103384",
+      "salary": null,
+      "partial": true,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "JD Logistics",
+      "key": "workday:jd.wd103/Careers_at_JD:JR103384",
+      "first_seen": "2026-12-10T21:23:48+00:00",
+      "last_seen": "2026-12-10T21:23:48+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "JR102104",
+      "req_id": "JR102104",
+      "title": "Product Manager (Cross-Border), Marketplace",
+      "location": "Guangdong Shenzhen",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://jd.wd103.myworkdayjobs.com/Careers_at_JD/job/Guangdong-Shenzhen/Product-Manager--Cross-Border---Marketplace_JR102104",
+      "salary": null,
+      "partial": true,
+      "us": null,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "JD Logistics",
+      "key": "workday:jd.wd103/Careers_at_JD:JR102104",
+      "first_seen": "2026-12-10T21:23:48+00:00",
+      "last_seen": "2026-12-10T21:23:48+00:00",
+      "status": "open",
+      "closed_at": null
+    },
     {
       "job_id": "R200804",
       "req_id": "R200804",
