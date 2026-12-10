@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:02:34.869Z",
+  "updated_at": "2026-12-10T21:02:53.350Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -2906,8 +2906,8 @@
       "company": "Housecall Pro"
     },
     "greenhouse:housecall:6205082004": {
-      "status": "open",
-      "at": "2026-12-07T20:40:19.376Z",
+      "status": "applied",
+      "at": "2026-12-10T21:02:51.835Z",
       "title": "Product Manager (Applied AI)",
       "company": "Housecall Pro"
     },
