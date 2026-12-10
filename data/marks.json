@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:53:20.034Z",
+  "updated_at": "2026-12-10T04:49:15.315Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3492,6 +3492,12 @@
       "at": "2026-12-09T23:53:18.520Z",
       "title": "Sr. Product Manager",
       "company": "Hipcamp"
+    },
+    "talentbrew:careers.chevron.com/en:104181920064": {
+      "status": "archived",
+      "at": "2026-12-10T04:49:13.807Z",
+      "title": "Products Commercial Analyst",
+      "company": "Chevron"
     }
   },
   "groups": {
