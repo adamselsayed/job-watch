@@ -1476,6 +1476,11 @@
 "first_seen": "2026-11-16",
 "posted": "2026-11-16"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2030823EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-10",
+"posted": "2026-12-10"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2030901EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-12-01",
@@ -1666,6 +1671,11 @@
 "first_seen": "2026-12-04",
 "posted": "2026-11-09"
 },
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1068486EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-10",
+"posted": "2026-12-10"
+},
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1073672EXTERNALENUS": {
 "company": "CVS Health",
 "first_seen": "2026-12-04",
@@ -1750,6 +1760,11 @@
 "company": "CVS Health",
 "first_seen": "2026-12-04",
 "posted": "2026-11-25"
+},
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1111348EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-10",
+"posted": "2026-12-10"
 },
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1112580EXTERNALENUS": {
 "company": "CVS Health",
@@ -2581,6 +2596,11 @@
 "first_seen": "2026-12-10",
 "posted": "2026-11-18"
 },
+"successfactors:careers.phillips66.com:1457629000": {
+"company": "Phillips 66",
+"first_seen": "2026-12-10",
+"posted": "2026-12-10"
+},
 "successfactors:jobs.exxonmobil.com:1379104000": {
 "company": "ExxonMobil",
 "first_seen": "2026-12-10",
@@ -2715,6 +2735,11 @@
 "company": "BD",
 "first_seen": "2026-12-02",
 "posted": "2026-12-01"
+},
+"talentbrew:jobs.bd.com/en:104438862592": {
+"company": "BD",
+"first_seen": "2026-12-10",
+"posted": "2026-12-10"
 },
 "talentbrew:jobs.bd.com/en:97521822000": {
 "company": "BD",
@@ -3300,6 +3325,16 @@
 "company": "Kaiser Permanente",
 "first_seen": "2026-12-09",
 "posted": "2026-12-04"
+},
+"talentbrew:www.kaiserpermanentejobs.org/en:104421139712": {
+"company": "Kaiser Permanente",
+"first_seen": "2026-12-10",
+"posted": "2026-12-10"
+},
+"talentbrew:www.kaiserpermanentejobs.org/en:104421140208": {
+"company": "Kaiser Permanente",
+"first_seen": "2026-12-10",
+"posted": "2026-12-10"
 },
 "talentbrew:www.kaiserpermanentejobs.org/en:90303339072": {
 "company": "Kaiser Permanente",
@@ -4047,5 +4082,5 @@
 "posted": "2026-12-06"
 }
 },
-"updated_at": "2026-12-10T02:17:55+00:00"
+"updated_at": "2026-12-10T19:52:49+00:00"
 }
