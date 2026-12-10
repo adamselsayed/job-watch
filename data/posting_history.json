@@ -2576,6 +2576,11 @@
 "first_seen": "2026-11-21",
 "posted": "2026-11-20"
 },
+"successfactors:careers.phillips66.com:1451800800": {
+"company": "Phillips 66",
+"first_seen": "2026-12-10",
+"posted": "2026-11-18"
+},
 "successfactors:jobs.exxonmobil.com:1379104000": {
 "company": "ExxonMobil",
 "first_seen": "2026-12-10",
@@ -4042,5 +4047,5 @@
 "posted": "2026-12-06"
 }
 },
-"updated_at": "2026-12-10T02:16:48+00:00"
+"updated_at": "2026-12-10T02:17:55+00:00"
 }

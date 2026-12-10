@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:12:07+00:00",
+  "generated_at": "2026-12-10T02:17:52+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1002,9 +1002,12 @@
       "ats": "successfactors",
       "board": "careers.phillips66.com",
       "url": "https://careers.phillips66.com/search/?q=product",
-      "fetched_at": "2026-12-10T02:12:07+00:00",
-      "status": "error",
-      "error": "SuccessFactors search returned only 30 of 49 postings"
+      "fetched_at": "2026-12-10T02:17:52+00:00",
+      "last_total": 49,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 49,
+      "matched": 1
     },
     {
       "name": "EOG Resources",
@@ -6058,6 +6061,32 @@
       "key": "workday:hitachi.wd1/hitachi:R0138071",
       "first_seen": "2026-11-19T06:36:03+00:00",
       "last_seen": "2026-12-09T21:28:52+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "1451800800",
+      "req_id": null,
+      "title": "Future Talent Pipeline - Sr Advisor I, Commercial Risk Product Control",
+      "location": "Houston, TX, United States",
+      "location_detail": "",
+      "department": "Commercial",
+      "published_at": "2026-11-18",
+      "updated_at": null,
+      "url": "https://careers.phillips66.com/job/Houston-Future-Talent-Pipeline-Sr-Advisor-I%2C-Commercial-Risk-Product-Control-TX-77042/1451800800/",
+      "salary": {
+        "min": 140400,
+        "max": 171600,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Phillips 66",
+      "key": "successfactors:careers.phillips66.com:1451800800",
+      "first_seen": "2026-12-10T02:17:52+00:00",
+      "last_seen": "2026-12-10T02:17:52+00:00",
       "status": "open",
       "closed_at": null
     },
