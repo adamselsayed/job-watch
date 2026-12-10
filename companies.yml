@@ -634,3 +634,9 @@
   ats: manual   # small US operation (Carson CA, New York); no public US job board found
   board: sfexpress
   url: https://www.sf-international.com/us/en
+
+- name: Slate Auto
+  industry: Automotive & EV
+  ats: workday
+  board: recar.wd108/SLATEcareers
+  url: https://recar.wd108.myworkdayjobs.com/SLATEcareers
