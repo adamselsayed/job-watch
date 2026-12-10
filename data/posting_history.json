@@ -2576,6 +2576,31 @@
 "first_seen": "2026-11-21",
 "posted": "2026-11-20"
 },
+"successfactors:jobs.exxonmobil.com:1379104000": {
+"company": "ExxonMobil",
+"first_seen": "2026-12-10",
+"posted": "2026-11-20"
+},
+"successfactors:jobs.exxonmobil.com:1430361100": {
+"company": "ExxonMobil",
+"first_seen": "2026-12-10",
+"posted": "2026-11-12"
+},
+"successfactors:jobs.exxonmobil.com:1447004300": {
+"company": "ExxonMobil",
+"first_seen": "2026-12-10",
+"posted": "2026-12-01"
+},
+"successfactors:jobs.exxonmobil.com:1452973400": {
+"company": "ExxonMobil",
+"first_seen": "2026-12-10",
+"posted": "2026-11-23"
+},
+"talentbrew:careers.chevron.com/en:104181920064": {
+"company": "Chevron",
+"first_seen": "2026-12-10",
+"posted": "2026-12-04"
+},
 "talentbrew:jobs.bd.com/en:100012215696": {
 "company": "BD",
 "first_seen": "2026-11-11",
@@ -3386,6 +3411,11 @@
 "first_seen": "2026-11-05",
 "posted": "2026-11-04"
 },
+"workday:diamondbackenergy.wd12/DBE:R100886": {
+"company": "Diamondback Energy",
+"first_seen": "2026-12-10",
+"posted": "2026-08-25"
+},
 "workday:generalmotors.wd5/Careers_GM:JR-202602596": {
 "company": "General Motors",
 "first_seen": "2026-11-06",
@@ -3585,6 +3615,11 @@
 "company": "LEGO",
 "first_seen": "2026-11-25",
 "posted": "2026-10-21"
+},
+"workday:mpc.wd1/MPCCareers:00024770": {
+"company": "Marathon Petroleum",
+"first_seen": "2026-12-10",
+"posted": "2026-11-24"
 },
 "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR1996264": {
 "company": "NVIDIA",
@@ -4007,5 +4042,5 @@
 "posted": "2026-12-06"
 }
 },
-"updated_at": "2026-12-09T21:49:51+00:00"
+"updated_at": "2026-12-10T02:16:48+00:00"
 }
