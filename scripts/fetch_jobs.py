@@ -1533,7 +1533,7 @@ def _sf_location(loc):
 def fetch_successfactors(company):
     """SAP SuccessFactors career sites (classic "Recruiting Marketing" pages: https://<host>/search/?q=...,
     job pages at /job/<slug>/<id>/, category pages at /go/<name>/<id>/), e.g. jobs.exxonmobil.com.
-    board = "<host>".  The keyword search is read as HTML, 25 rows a page; each matching US role's page is
+    board = "<host>".  The keyword search is read as HTML, a page at a time; each matching US role's page is
     opened for the description, pay and posting date."""
     host = company["board"].strip("/")
     base = f"https://{host}"
@@ -1560,7 +1560,7 @@ def fetch_successfactors(company):
             rows.append({"id": a.group(2), "url": href if href.startswith("http") else base + (href if href.startswith("/") else "/" + href),
                          "title": clean(a.group(3)), "location": cell("jobLocation"), "posted": cell("jobDate"),
                          "department": cell("jobDepartment") or cell("jobFacility")})
-        start += 25
+        start += found                                            # page size differs by site (25 at ExxonMobil, 15 at Phillips 66)
         if not found or (total is not None and start >= total):
             break
     if total and len(rows) < 0.9 * min(total, 2000):               # a cut-off list would wrongly close everything missing from it
