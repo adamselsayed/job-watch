@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:29:54+00:00",
+  "generated_at": "2026-12-10T21:04:22+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1066,7 +1066,12 @@
       "ats": "workday",
       "board": "maersk.wd3/Maersk_Careers",
       "url": "https://www.maersk.com/careers/vacancies",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "last_total": 541,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 541,
+      "matched": 3
     },
     {
       "name": "DHL",
@@ -1075,7 +1080,12 @@
       "board": "careers.dhl.com/global/en",
       "url": "https://careers.dhl.com/global/en/search-results",
       "keyword": "product",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "last_total": 815,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 815,
+      "matched": 1
     },
     {
       "name": "Kuehne+Nagel",
@@ -1084,7 +1094,12 @@
       "board": "jobs.kuehne-nagel.com/global/en",
       "url": "https://jobs.kuehne-nagel.com/global/en/usa",
       "keyword": "product",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "last_total": 261,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 261,
+      "matched": 0
     },
     {
       "name": "DSV",
@@ -1092,7 +1107,12 @@
       "ats": "successfactors",
       "board": "jobs.dsv.com",
       "url": "https://www.dsv.com/en-us/careers/job-search",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "last_total": 1012,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 1012,
+      "matched": 1
     },
     {
       "name": "CMA CGM",
@@ -1100,7 +1120,11 @@
       "ats": "successfactors",
       "board": "jobs.cmacgm-group.com",
       "url": "https://jobs.cmacgm-group.com/search/?q=product",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "Ocean Network Express (ONE)",
@@ -1108,7 +1132,12 @@
       "ats": "successfactors",
       "board": "career.one-line.com",
       "url": "https://us.one-line.com/Careers",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "last_total": 1,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 1,
+      "matched": 0
     },
     {
       "name": "MSC",
@@ -1116,7 +1145,11 @@
       "ats": "smartrecruiters",
       "board": "MSC-MediterraneanShippingCompany",
       "url": "https://www.msc.com/en/careers",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "JD Logistics",
@@ -1124,7 +1157,9 @@
       "ats": "greenhouse",
       "board": "jdcom",
       "url": "https://job-boards.greenhouse.io/jdcom",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "name": "Amazon",
@@ -1132,7 +1167,11 @@
       "ats": "manual",
       "board": "amazon",
       "url": "https://www.amazon.jobs/en/search?base_query=product+manager&loc_query=United+States",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "USPS",
@@ -1140,7 +1179,11 @@
       "ats": "manual",
       "board": "usps",
       "url": "https://about.usps.com/careers/search",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "Hapag-Lloyd",
@@ -1148,7 +1191,11 @@
       "ats": "manual",
       "board": "hapag-lloyd",
       "url": "https://www.hapag-lloyd.com/en/company/career/vacancies/jobsearch.html",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "COSCO Shipping",
@@ -1156,7 +1203,11 @@
       "ats": "manual",
       "board": "cosco",
       "url": "https://elines.coscoshipping.com/usa",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "Evergreen",
@@ -1164,7 +1215,11 @@
       "ats": "manual",
       "board": "evergreen",
       "url": "https://www.evergreen-shipping.us",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "HMM",
@@ -1172,7 +1227,11 @@
       "ats": "manual",
       "board": "hmm",
       "url": "https://www.hmm21.com",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "Yang Ming",
@@ -1180,7 +1239,11 @@
       "ats": "manual",
       "board": "yangming",
       "url": "https://www.yangming.com",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     },
     {
       "name": "SF Express",
@@ -1188,10 +1251,80 @@
       "ats": "manual",
       "board": "sfexpress",
       "url": "https://www.sf-international.com/us/en",
-      "status": "never fetched"
+      "fetched_at": "2026-12-10T21:04:22+00:00",
+      "status": "ok",
+      "error": null,
+      "total_jobs": 0,
+      "matched": 0
     }
   ],
   "jobs": [
+    {
+      "job_id": "R200804",
+      "req_id": "R200804",
+      "title": "Global Product Head of Pharma & Healthcare",
+      "location": "USA North Carolina Charlotte 28273",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/USA-North-Carolina-Charlotte-28273/Global-Product-Head-of-Pharma---Healthcare_R200804",
+      "salary": null,
+      "partial": true,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Maersk",
+      "key": "workday:maersk.wd3/Maersk_Careers:R200804",
+      "first_seen": "2026-12-10T21:04:22+00:00",
+      "last_seen": "2026-12-10T21:04:22+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "R196907",
+      "req_id": "R196907",
+      "title": "Lead Logistics Product Manager",
+      "location": "USA, North Carolina, Charlotte, 28273",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/USA-North-Carolina-Charlotte-28273/Lead-Logistics-Product-Manager_R196907",
+      "salary": null,
+      "partial": true,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Maersk",
+      "key": "workday:maersk.wd3/Maersk_Careers:R196907",
+      "first_seen": "2026-12-10T21:04:22+00:00",
+      "last_seen": "2026-12-10T21:04:22+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "R196891",
+      "req_id": "R196891",
+      "title": "Senior Lead Logistics Product Business Development Manager",
+      "location": "USA, North Carolina, Charlotte, 28273",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/USA-North-Carolina-Charlotte-28273/Senior-Lead-Logistics-Product-Business-Development-Manager_R196891",
+      "salary": null,
+      "partial": true,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Maersk",
+      "key": "workday:maersk.wd3/Maersk_Careers:R196891",
+      "first_seen": "2026-12-10T21:04:22+00:00",
+      "last_seen": "2026-12-10T21:04:22+00:00",
+      "status": "open",
+      "closed_at": null
+    },
     {
       "job_id": "531472",
       "req_id": "531472",
@@ -5842,6 +5975,32 @@
       "closed_at": null
     },
     {
+      "job_id": "1430485533",
+      "req_id": null,
+      "title": "Senior Product Manager, Airfreight",
+      "location": "Iselin, NJ, United States",
+      "location_detail": "",
+      "department": "Product Management",
+      "published_at": "2026-11-21",
+      "updated_at": null,
+      "url": "https://jobs.dsv.com/job/Iselin-Senior-Product-Manager%2C-Airfreight-NJ-08830/1430485533/",
+      "salary": {
+        "min": 115000,
+        "max": 145000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "DSV",
+      "key": "successfactors:jobs.dsv.com:1430485533",
+      "first_seen": "2026-12-10T21:04:22+00:00",
+      "last_seen": "2026-12-10T21:04:22+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
       "job_id": "8407353",
       "req_id": "JR100405",
       "title": "Product Manager IV (Platform Product Manager)",
@@ -7964,6 +8123,27 @@
       "key": "talentbrew:www.kaiserpermanentejobs.org/en:90303339072",
       "first_seen": "2026-12-09T04:00:38+00:00",
       "last_seen": "2026-12-10T19:29:54+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "DPDHGLOBAL11171665ENGLOBALEXTERNALTALENTREEF",
+      "req_id": "11171665",
+      "title": "Strategy Product Development Manager II",
+      "location": "Westerville, Ohio, United States of America",
+      "location_detail": "Westerville, Ohio, 43082, United States of America",
+      "department": "Consulting, Data Analysis and Project Management",
+      "published_at": "2026-11-03T00:00:00.000+0000",
+      "updated_at": null,
+      "url": "https://careers.dhl.com/global/en/job/DPDHGLOBAL11171665ENGLOBALEXTERNALTALENTREEF/Strategy-Product-Development-Manager-II",
+      "salary": null,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "DHL",
+      "key": "phenom:careers.dhl.com/global/en:DPDHGLOBAL11171665ENGLOBALEXTERNALTALENTREEF",
+      "first_seen": "2026-12-10T21:04:22+00:00",
+      "last_seen": "2026-12-10T21:04:22+00:00",
       "status": "open",
       "closed_at": null
     },

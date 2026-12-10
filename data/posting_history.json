@@ -1521,6 +1521,11 @@
 "first_seen": "2026-12-09",
 "posted": "2026-12-09"
 },
+"phenom:careers.dhl.com/global/en:DPDHGLOBAL11171665ENGLOBALEXTERNALTALENTREEF": {
+"company": "DHL",
+"first_seen": "2026-12-10",
+"posted": "2026-11-03"
+},
 "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSP100628EXTERNALENGLOBAL": {
 "company": "Siemens Healthineers",
 "first_seen": "2026-11-12",
@@ -2600,6 +2605,11 @@
 "company": "Phillips 66",
 "first_seen": "2026-12-10",
 "posted": "2026-12-10"
+},
+"successfactors:jobs.dsv.com:1430485533": {
+"company": "DSV",
+"first_seen": "2026-12-10",
+"posted": "2026-11-21"
 },
 "successfactors:jobs.exxonmobil.com:1379104000": {
 "company": "ExxonMobil",
@@ -4082,5 +4092,5 @@
 "posted": "2026-12-06"
 }
 },
-"updated_at": "2026-12-10T19:52:49+00:00"
+"updated_at": "2026-12-10T21:09:05+00:00"
 }
