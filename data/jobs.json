@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:29:47+00:00",
+  "generated_at": "2026-12-10T22:40:05+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1260,6 +1260,19 @@
       "error": null,
       "total_jobs": 0,
       "matched": 0
+    },
+    {
+      "name": "Slate Auto",
+      "industry": "Automotive & EV",
+      "ats": "workday",
+      "board": "recar.wd108/SLATEcareers",
+      "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers",
+      "fetched_at": "2026-12-10T22:40:05+00:00",
+      "last_total": 97,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 97,
+      "matched": 4
     }
   ],
   "jobs": [
@@ -7664,6 +7677,32 @@
       "closed_at": null
     },
     {
+      "job_id": "JR100958",
+      "req_id": "JR100958",
+      "title": "Sr. Product Manager, Customer Success",
+      "location": "Remote WA, United States of America",
+      "location_detail": "",
+      "department": "Re:Car, Inc",
+      "published_at": "2026-11-12",
+      "updated_at": null,
+      "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-WA/Sr-Product-Manager--Sales---Services_JR100958",
+      "salary": {
+        "min": 155854,
+        "max": 233781,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Slate Auto",
+      "key": "workday:recar.wd108/SLATEcareers:JR100958",
+      "first_seen": "2026-12-10T22:40:05+00:00",
+      "last_seen": "2026-12-10T22:40:05+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
       "job_id": "513fa756-ad35-413f-991d-01e77d54416e",
       "req_id": null,
       "title": "Vice President of Product",
@@ -8857,6 +8896,27 @@
       "closed_at": null
     },
     {
+      "job_id": "JR101624",
+      "req_id": "JR101624",
+      "title": "Manufacturing Product Integration Manager",
+      "location": "Warsaw, Indiana, United States of America",
+      "location_detail": "",
+      "department": "Re:Car, Inc",
+      "published_at": "2026-10-29",
+      "updated_at": null,
+      "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Manufacturing-Product-Integration-Manager_JR101624",
+      "salary": null,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Slate Auto",
+      "key": "workday:recar.wd108/SLATEcareers:JR101624",
+      "first_seen": "2026-12-10T22:40:05+00:00",
+      "last_seen": "2026-12-10T22:40:05+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
       "job_id": "SHDSHWUSR31592EXTERNALENGLOBAL",
       "req_id": "R-31592",
       "title": "Product Sales Executive, Digital and Automation – Minnesota/Wisconsin",
@@ -8926,6 +8986,27 @@
       "key": "greenhouse:scoutmotors:5275559007",
       "first_seen": "2026-11-09T06:47:20+00:00",
       "last_seen": "2026-12-08T23:53:38+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "JR101618",
+      "req_id": "JR101618",
+      "title": "Manufacturing Product Integration Manager",
+      "location": "Warsaw, Indiana, United States of America",
+      "location_detail": "",
+      "department": "Re:Car, Inc",
+      "published_at": "2026-10-27",
+      "updated_at": null,
+      "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Manufacturing-Product-Integration-Manager_JR101618",
+      "salary": null,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Slate Auto",
+      "key": "workday:recar.wd108/SLATEcareers:JR101618",
+      "first_seen": "2026-12-10T22:40:05+00:00",
+      "last_seen": "2026-12-10T22:40:05+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9931,6 +10012,32 @@
       "key": "talentbrew:jobs.bd.com/en:101596083584",
       "first_seen": "2026-11-11T05:15:25+00:00",
       "last_seen": "2026-12-10T19:29:54+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "JR101489",
+      "req_id": "JR101489",
+      "title": "Principal Product Manager, AI-Powered Personalization & Discovery",
+      "location": "Remote WA; Troy, Michigan, United States of America",
+      "location_detail": "",
+      "department": "Re:Car, Inc",
+      "published_at": "2026-10-05",
+      "updated_at": null,
+      "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-WA/Principal-Product-Manager--AI-Powered-Personalization---Discovery_JR101489-1",
+      "salary": {
+        "min": 156000,
+        "max": 260000,
+        "currency": "USD",
+        "source": "description"
+      },
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Slate Auto",
+      "key": "workday:recar.wd108/SLATEcareers:JR101489",
+      "first_seen": "2026-12-10T22:40:05+00:00",
+      "last_seen": "2026-12-10T22:40:05+00:00",
       "status": "open",
       "closed_at": null
     },
