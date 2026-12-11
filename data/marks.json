@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:36:44.864Z",
+  "updated_at": "2026-12-11T19:36:57.959Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4010,6 +4010,21 @@
       "work": "onsite",
       "min": 180000,
       "max": 220000,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
+    },
+    "talentbrew:www.careers.ford.com/en:102261520192": {
+      "at": "2026-12-11T19:36:56.439Z",
+      "added": "2026-12-11T19:36:56.439000",
+      "pos": 17,
+      "title": "Senior Manager, Product Management - UEV Services & Upgrades",
+      "company": "Ford",
+      "url": "https://www.careers.ford.com/en/job/long-beach/senior-manager-product-management-uev-services-and-upgrades/48560/102261520192",
+      "location": "Long Beach, CA, United States",
+      "work": "hybrid",
+      "min": 148800,
+      "max": 281700,
       "bonusPct": null,
       "equity": null,
       "vestYears": 4
