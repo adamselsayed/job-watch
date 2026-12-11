@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:45:37.486Z",
+  "updated_at": "2026-12-11T08:45:39.061Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3940,20 +3940,8 @@
       "vestYears": 4
     },
     "greenhouse:toast:8259263": {
-      "at": "2026-12-03T21:11:05.068Z",
-      "added": "2026-12-03T21:10:56.010000",
-      "pos": 7,
-      "title": "Principal Product Manager,  Kitchen Commercial Lead",
-      "company": "Toast",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8259263",
-      "location": "Remote, US",
-      "work": "remote",
-      "min": 190000,
-      "max": 304000,
-      "bonusPct": null,
-      "equity": null,
-      "vestYears": 4,
-      "stage": "discussion"
+      "removed": true,
+      "at": "2026-12-11T08:45:37.558Z"
     },
     "avature:jobs.siemens.com/en_US/externaljobs:531273": {
       "at": "2026-12-04T22:30:05.522Z",
