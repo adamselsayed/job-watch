@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:37:44.368Z",
+  "updated_at": "2026-12-11T19:43:24.000Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3894,7 +3894,7 @@
       "at": "2026-12-02T22:11:44.195Z"
     },
     "greenhouse:bluerivertech:8241510": {
-      "at": "2026-12-11T19:37:42.866Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-02T03:52:00.495000",
       "pos": 12,
       "title": "Sr Product Manager, Autonomous Construction",
@@ -3904,13 +3904,19 @@
       "work": "remote",
       "min": 142000,
       "max": 250000,
-      "bonusPct": null,
-      "equity": null,
+      "bonusPct": 20,
+      "equity": 0,
       "vestYears": 4,
-      "stage": "pursuing"
+      "stage": "pursuing",
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "guess from parent John Deere on Levels.fyi (PM Grade 9: bonus about 24% of base, no stock); no Levels.fyi data for Blue River itself",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     },
     "greenhouse:bluerivertech:8335581": {
-      "at": "2026-12-11T19:37:42.866Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-02T03:52:01.415000",
       "pos": 13,
       "title": "Sr Product Manager, Large Ag Autonomy",
@@ -3920,13 +3926,19 @@
       "work": "remote",
       "min": 142000,
       "max": 250000,
-      "bonusPct": null,
-      "equity": null,
+      "bonusPct": 20,
+      "equity": 0,
       "vestYears": 4,
-      "stage": "pursuing"
+      "stage": "pursuing",
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "guess from parent John Deere on Levels.fyi (PM Grade 9: bonus about 24% of base, no stock); no Levels.fyi data for Blue River itself",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     },
     "talentbrew:jobs.bd.com/en:101619708224": {
-      "at": "2026-12-11T19:37:30.509Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-02T21:59:37.786000",
       "pos": 17,
       "title": "Sr Global Product Manager",
@@ -3936,16 +3948,22 @@
       "work": "",
       "min": 146000,
       "max": 233600,
-      "bonusPct": null,
-      "equity": null,
-      "vestYears": 4
+      "bonusPct": 12,
+      "equity": 40000,
+      "vestYears": 4,
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "guess: no Levels.fyi level data for BD; scaled down from the Associate Director estimate",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     },
     "phenom:www.jobs-ups.com/us/en:UPBUPSGLOBALR26044376EXTERNALENUS": {
       "removed": true,
       "at": "2026-12-03T07:56:45.253Z"
     },
     "ashby:rivianvw.tech:05f82a54-7e35-436b-8438-afd55ad4f6f4": {
-      "at": "2026-12-11T19:27:38.580Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-03T20:02:29.063000",
       "pos": 3,
       "title": "Sr. Product Manager, Mapping",
@@ -3955,17 +3973,23 @@
       "work": "hybrid",
       "min": 132100,
       "max": 181600,
-      "bonusPct": null,
-      "equity": null,
+      "bonusPct": 0,
+      "equity": 120000,
       "vestYears": 4,
-      "stage": "pursuing"
+      "stage": "pursuing",
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "guess: no Levels.fyi PM data for the joint venture or Rivian; assumes Rivian-style stock and no cash bonus",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     },
     "greenhouse:toast:8259263": {
       "removed": true,
       "at": "2026-12-11T08:45:37.558Z"
     },
     "avature:jobs.siemens.com/en_US/externaljobs:531273": {
-      "at": "2026-12-11T19:37:30.509Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-04T22:30:05.522000",
       "pos": 18,
       "title": "Senior Teamcenter Platform Product Manager (Remote Position, US Based)",
@@ -3975,16 +3999,22 @@
       "work": "remote",
       "min": null,
       "max": null,
-      "bonusPct": null,
-      "equity": null,
-      "vestYears": 4
+      "bonusPct": 8,
+      "equity": 50000,
+      "vestYears": 4,
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "Levels.fyi Siemens PM averages, US: T9 base $171K, stock $12.6K a year, bonus $12K; T10 base $190K. No salary posted",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     },
     "greenhouse:outside:5425061008": {
       "removed": true,
       "at": "2026-12-07T06:41:14.104Z"
     },
     "phenom:careers.pods.com/us/en:PODPODUSMGRII007191EXTERNALENUS": {
-      "at": "2026-12-11T19:27:38.580Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-11T19:26:46.899000",
       "pos": 1,
       "title": "Sr Product Manager, New Service Vertical",
@@ -3994,13 +4024,19 @@
       "work": "hybrid",
       "min": null,
       "max": null,
-      "bonusPct": null,
-      "equity": null,
+      "bonusPct": 10,
+      "equity": 0,
       "vestYears": 4,
-      "stage": "interview"
+      "stage": "interview",
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "guess: no Levels.fyi data for PODS; private, pension-fund owned, so no stock assumed. No salary posted",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     },
     "greenhouse:scoutmotors:5279028007": {
-      "at": "2026-12-11T19:37:42.866Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-11T19:36:25.416000",
       "pos": 7,
       "title": "Senior Manager,  Digital Product Management-Vehicle Transaction Platform",
@@ -4010,13 +4046,19 @@
       "work": "onsite",
       "min": 180000,
       "max": 220000,
-      "bonusPct": null,
-      "equity": null,
+      "bonusPct": 15,
+      "equity": 0,
       "vestYears": 4,
-      "stage": "pursuing"
+      "stage": "pursuing",
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "guess: no Levels.fyi data for Scout; Volkswagen subsidiary with no stock of its own",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     },
     "talentbrew:www.careers.ford.com/en:102261520192": {
-      "at": "2026-12-11T19:37:42.866Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-11T19:36:56.439000",
       "pos": 6,
       "title": "Senior Manager, Product Management - UEV Services & Upgrades",
@@ -4026,13 +4068,19 @@
       "work": "hybrid",
       "min": 148800,
       "max": 281700,
-      "bonusPct": null,
-      "equity": null,
+      "bonusPct": 10,
+      "equity": 40000,
       "vestYears": 4,
-      "stage": "pursuing"
+      "stage": "pursuing",
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "Levels.fyi Ford averages, US: Senior PM bonus 11% and stock $8K a year; Principal PM bonus 8% and stock $11.7K a year",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     },
     "workday:recar.wd108/SLATEcareers:JR100958": {
-      "at": "2026-12-11T19:37:42.866Z",
+      "at": "2026-12-11T19:43:24.000Z",
       "added": "2026-12-11T19:37:07.385000",
       "pos": 8,
       "title": "Sr. Product Manager, Customer Success",
@@ -4042,10 +4090,16 @@
       "work": "remote",
       "min": 155854,
       "max": 233781,
-      "bonusPct": null,
-      "equity": null,
+      "bonusPct": 0,
+      "equity": 120000,
       "vestYears": 4,
-      "stage": "pursuing"
+      "stage": "pursuing",
+      "est": {
+        "bonus": true,
+        "equity": true,
+        "note": "guess: no Levels.fyi data for Slate; private startup (paper equity), no cash bonus assumed",
+        "at": "2026-12-11T19:43:24.000Z"
+      }
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:00:00.000Z",
+  "updated_at": "2026-12-11T19:43:24.000Z",
   "note": "Compiled by Claude from public sources. Grades are Claude's opinion of stability, not financial advice.",
   "briefs": {
     "ServiceNow": {
@@ -2175,6 +2175,988 @@
         }
       ],
       "asOf": "2026-12-01"
+    },
+    "Ford": {
+      "ownership": {
+        "type": "Public",
+        "detail": "NYSE: F · Dearborn, MI · the Ford family controls about 40% of the votes through Class B shares"
+      },
+      "fortune": {
+        "rank": "#22",
+        "note": "2026 Fortune 500, per a third-party copy of the list; down three places and one ahead of GM. #38 on the Global 500"
+      },
+      "revenue": {
+        "value": "$187.3B",
+        "period": "2025, up 1%; a record and the fifth straight year of growth"
+      },
+      "profit": {
+        "value": "−$8.2B",
+        "note": "net loss, 2025, after large EV write-downs; $6.8B before special items (adjusted EBIT). 2026 adjusted EBIT guidance was raised in October to $10.5–11B"
+      },
+      "employees": {
+        "value": "~169,000",
+        "note": "worldwide; about 30,700 US salaried, down roughly 5,300 from the 2020 peak"
+      },
+      "revenueMix": [
+        {
+          "label": "Ford Blue",
+          "pct": 54,
+          "detail": "$101.0B. Gas and hybrid vehicles: F-150, Bronco, Maverick, Explorer. Earned $3.0B (EBIT) in 2025, down from $5.3B."
+        },
+        {
+          "label": "Ford Pro",
+          "pct": 35,
+          "detail": "More than $66B. Commercial trucks and vans (Super Duty, Transit) plus fleet software and service. Earned $6.8B at a double-digit margin; paid software subscriptions grew 30%."
+        },
+        {
+          "label": "Ford Credit",
+          "pct": 7,
+          "detail": "About $13B by subtraction. The captive lender: car loans and leases for buyers and dealer inventory financing. Earned $2.6B before tax, up 55%."
+        },
+        {
+          "label": "Ford Model e",
+          "pct": 4,
+          "detail": "$6.7B, up 73%. Electric vehicles and the software platform. Lost $4.8B in 2025; Ford expects a $4.0–4.5B loss in 2026. The UEV program this role supports sits here."
+        }
+      ],
+      "mixNote": "Segment revenue for 2025 from the earnings release. Ford Credit's share is the remainder after the three vehicle segments, so treat it as approximate.",
+      "roadmap": {
+        "current": [
+          "Universal EV (UEV) platform: a midsize electric pickup at about $30,000, built in Louisville and due in 2027, designed by the Long Beach team of roughly 350",
+          "Growing Ford Pro software and services, the most profitable part of the company",
+          "More hybrids and off-road trims (Raptor and similar are over 20% of US sales)",
+          "Ford Energy, a new battery-storage business, and US battery-cell production that started in November 2026",
+          "Ending car production in Cologne, Germany by June 2028"
+        ],
+        "future": [
+          "Target of an 8% adjusted EBIT margin by 2029",
+          "More body styles on the UEV platform after the pickup (reports mention a crossover and vans)",
+          "Shrinking Model e losses each year; no firm break-even date",
+          "Using the UEV production system to change how Ford builds vehicles generally"
+        ]
+      },
+      "layoffs": [
+        {
+          "date": "Dec 2026",
+          "detail": "Cologne Niehl plant, Germany, as vehicle production there ends in June 2028",
+          "size": "About 2,300"
+        },
+        {
+          "date": "Feb 2026",
+          "detail": "BlueOval SK battery plant workers in Kentucky, after Ford and SK On ended their venture",
+          "size": "About 1,500"
+        },
+        {
+          "date": "Nov 2024",
+          "detail": "Europe, mostly Germany and the UK, by the end of 2027",
+          "size": "About 4,000, roughly 14% of Europe"
+        },
+        {
+          "date": "Jun 2023",
+          "detail": "US salaried engineers and other staff across gas, EV and software teams",
+          "size": "Several hundred"
+        },
+        {
+          "date": "Aug 2022",
+          "detail": "Salaried and contract staff in the US, Canada and India",
+          "size": "About 3,000, 6% of US and Canada salaried"
+        }
+      ],
+      "layoffNote": "No company-wide US layoff in 2026. US salaried headcount has still fallen about 15% since 2020 through smaller rounds, and the CEO has said AI will replace many white-collar jobs. The Nov 2024 entry is from my recollection and was not re-checked today.",
+      "competitors": [
+        "General Motors",
+        "Toyota",
+        "Stellantis (Ram, Jeep)",
+        "Tesla",
+        "Hyundai and Kia",
+        "Honda",
+        "Volkswagen Group (incl. Scout)",
+        "Rivian",
+        "Slate Auto",
+        "BYD and other Chinese EV makers"
+      ],
+      "grade": {
+        "letter": "B-",
+        "why": [
+          "Record revenue, a raised 2026 profit outlook and a commercial business (Ford Pro) earning $6.8B a year",
+          "Marked down for the $8.2B net loss in 2025 and an EV unit still losing $4–5B a year; Ford has reset its EV plans more than once",
+          "For this role: UEV is the CEO's flagship bet, which protects it for now, but it has no revenue until the 2027 launch and its future depends on that launch landing"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "High",
+          "text": "Ford Credit is a wholly owned lender making interest-bearing car loans and leases and financing dealer inventory. It is central to how Ford sells vehicles, and Ford recently won approval for an industrial bank to widen its funding.",
+          "rev": "About 7%",
+          "profit": "About 38%",
+          "basis": "Ford Credit revenue of roughly $13B (by subtraction) against $187.3B for 2025; its $2.6B pre-tax profit against Ford's $6.8B adjusted EBIT, which includes it."
+        },
+        "defense": {
+          "level": "Low",
+          "text": "No defense unit comparable to GM Defense was found. Ford sells standard trucks and vans to government fleets, including the military, as ordinary fleet sales.",
+          "rev": "Not disclosed",
+          "profit": "Not disclosed",
+          "basis": "Ford does not report government or military sales separately."
+        }
+      },
+      "sources": [
+        {
+          "title": "Ford Q4 and full-year 2025 results",
+          "url": "https://s205.q4cdn.com/882619693/files/doc_financials/2025/q4/Ford-Q4-2025-Earnings-Press-Release.pdf"
+        },
+        {
+          "title": "Q4 2025 earnings call takeaways",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/02/10/ford-f-q4-2025-earnings-call-transcript/"
+        },
+        {
+          "title": "2026 guidance raised (CBT News)",
+          "url": "https://www.cbtnews.com/?p=164437"
+        },
+        {
+          "title": "2026 Fortune rankings (Ford Authority)",
+          "url": "https://fordauthority.com/2026/07/ford-beats-gm-by-one-spot-in-2026-global-fortune-500-list/"
+        },
+        {
+          "title": "Universal EV platform announcement",
+          "url": "https://www.fromtheroad.ford.com/us/en/articles/2025/ford-affordable-electric-vehicle-platform-midsize-electric-truck"
+        },
+        {
+          "title": "Long Beach EV development center (Quartz)",
+          "url": "https://qz.com/ford-ev-skunkworks-long-beach-electric-pickup-050526"
+        },
+        {
+          "title": "Detroit salaried job cuts (CNBC)",
+          "url": "https://www.cnbc.com/2026/05/15/general-motors-ford-stellantis-job-cuts-ai.html"
+        },
+        {
+          "title": "Ford layoff timeline",
+          "url": "https://www.metaintro.com/layoffs/ford"
+        },
+        {
+          "title": "2026 cuts summary",
+          "url": "https://goodallresearch.com/ford-layoffs"
+        }
+      ],
+      "asOf": "2026-12-11"
+    },
+    "Siemens": {
+      "ownership": {
+        "type": "Public",
+        "detail": "Frankfurt: SIE · Munich, Germany · Teamcenter belongs to Siemens Digital Industries Software, based in Plano, TX"
+      },
+      "fortune": {
+        "rank": "Global 500",
+        "note": "German company, so not on the US Fortune 500; I did not confirm its 2026 Global 500 position"
+      },
+      "revenue": {
+        "value": "€83.4B",
+        "period": "fiscal 2026 (ended Sep 30, 2026), up 8% on a comparable basis; orders up 25% to €108.2B"
+      },
+      "profit": {
+        "value": "€9.5B",
+        "note": "net income, fiscal 2026; the industrial businesses earned a record 16.3% margin and €13.3B of free cash flow"
+      },
+      "employees": {
+        "value": "~319,000",
+        "note": "worldwide at Sep 30, 2026"
+      },
+      "revenueMix": [
+        {
+          "label": "Siemens Healthineers",
+          "pct": 29,
+          "detail": "Medical imaging, diagnostics and cancer therapy. Being spun off to shareholders in fiscal 2027, after which it leaves these numbers."
+        },
+        {
+          "label": "Smart Infrastructure",
+          "pct": 28,
+          "detail": "Building technology, electrical distribution and grid equipment. The fastest-growing unit, driven by data-center demand; expects 11–13% growth in fiscal 2027."
+        },
+        {
+          "label": "Digital Industries",
+          "pct": 23,
+          "detail": "Factory automation hardware plus industrial software. The software part (Teamcenter, NX, Altair simulation, Dotmatics) had €7.2B of revenue, about 9% of the group, growing 13%. This role sits here."
+        },
+        {
+          "label": "Mobility",
+          "pct": 16,
+          "detail": "Trains, signalling and rail service. Expects 6–8% growth in fiscal 2027."
+        },
+        {
+          "label": "Financial Services and other",
+          "pct": 4,
+          "detail": "Equipment leasing and project lending to customers, plus smaller portfolio companies."
+        }
+      ],
+      "mixNote": "Segment shares are approximate and based on my recollection of fiscal 2025 proportions; the fiscal 2026 release I read gave group totals and the software figure but not a segment table.",
+      "roadmap": {
+        "current": [
+          "\"ONE Tech Company\" program: selling software, hardware and AI together by customer industry",
+          "Industrial AI and the Xcelerator software platform; total digital revenue grew 16% to €10.9B",
+          "Integrating Altair (simulation, closed Mar 2025) and Dotmatics (life-sciences R&D software)",
+          "Data-center electrical equipment, with record order intake"
+        ],
+        "future": [
+          "Spinning off most of its Healthineers stake to shareholders during fiscal 2027",
+          "Fiscal 2027 guidance: 9–11% comparable growth; Digital Industries 8–12% at a 20–22% margin",
+          "Mid-term growth ambition raised to 6–9% a year without Healthineers",
+          "More bolt-on software acquisitions"
+        ]
+      },
+      "layoffs": [
+        {
+          "date": "Mar 2025",
+          "detail": "Factory automation business within Digital Industries, by Sep 2027; 2,600 of them in Germany",
+          "size": "5,600, about 8% of that business"
+        },
+        {
+          "date": "Mar 2025",
+          "detail": "Electric-vehicle charging business within Smart Infrastructure",
+          "size": "About 450, a third of the unit"
+        }
+      ],
+      "layoffNote": "The 2025 program was described as the largest since 2017 and hit automation hardware, mainly in Germany and China. I found no cuts at the software business where Teamcenter sits; I did not specifically check for post-acquisition cuts at Altair.",
+      "competitors": [
+        "Dassault Systèmes",
+        "PTC",
+        "Autodesk",
+        "Synopsys (Ansys)",
+        "SAP",
+        "Rockwell Automation",
+        "Schneider Electric (AVEVA)",
+        "ABB",
+        "Honeywell",
+        "Emerson (AspenTech)"
+      ],
+      "grade": {
+        "letter": "A-",
+        "why": [
+          "Record orders, profit and cash flow in fiscal 2026, with a €143B order backlog",
+          "Industrial software is the growth priority and is growing 13% on recurring revenue, which is where this role sits",
+          "Marked down for the 6,000 job cuts announced in 2025 and for a lot of change at once: the Healthineers spin-off and two large software acquisitions still being absorbed"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "Low",
+          "text": "Siemens Financial Services leases equipment and lends to customers and projects, earning interest. It supports sales of Siemens products and is small next to the industrial businesses.",
+          "rev": "About 1–2%",
+          "profit": "About 5%",
+          "basis": "My rough estimate from earlier annual reports, not checked against fiscal 2026 figures."
+        },
+        "defense": {
+          "level": "Moderate",
+          "text": "Teamcenter and Siemens design software are widely used by aerospace and defense manufacturers, and Siemens named aerospace and defense among its strongest software markets in 2026. A US subsidiary, Siemens Government Technologies, sells to federal agencies including the military. Siemens does not make weapons.",
+          "rev": "Not disclosed",
+          "profit": "Not disclosed",
+          "basis": "No defense share is published. Relevant to this role because defense contractors are a core Teamcenter customer group."
+        }
+      },
+      "sources": [
+        {
+          "title": "Siemens fiscal 2026 results",
+          "url": "https://press.siemens.com/global/en/node/7496"
+        },
+        {
+          "title": "Q3 fiscal 2026 press call",
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:c6e2b939-210a-4ca5-8d54-54c301e2dd23/Presserede_Q3_2026_Presseformat_EN.pdf"
+        },
+        {
+          "title": "2025 job cuts (Bloomberg)",
+          "url": "https://bnnbloomberg.ca/business/company-news/2025/03/18/siemens-to-cut-6000-jobs-in-automation-ev-charging-businesses"
+        },
+        {
+          "title": "2025 job cuts detail (HCA)",
+          "url": "https://www.hcamag.com/us/specialization/recruitment/siemens-to-cut-5600-jobs-worldwide/529105"
+        },
+        {
+          "title": "Altair acquisition closed",
+          "url": "https://news.siemens.com/vi-vn/siemens-altair-engineering-closing/"
+        },
+        {
+          "title": "Strategy and mid-term targets",
+          "url": "https://press.siemens.com/jp/en/node/299"
+        }
+      ],
+      "asOf": "2026-12-11"
+    },
+    "Scout Motors": {
+      "ownership": {
+        "type": "Private",
+        "detail": "Wholly owned by Volkswagen Group · headquarters moving to Charlotte, NC · plant in Blythewood, SC"
+      },
+      "fortune": {
+        "rank": "Not ranked",
+        "note": "Subsidiary; parent Volkswagen is on the Fortune Global 500"
+      },
+      "revenue": {
+        "value": "None yet",
+        "period": "Pre-production. First customer deliveries are now expected in 2028"
+      },
+      "profit": {
+        "value": "Not disclosed",
+        "note": "Spending only, funded by Volkswagen. The plant's cost has reportedly risen by $1B to about $3B"
+      },
+      "employees": {
+        "value": "1,800+",
+        "note": "November 2026, including more than 900 in South Carolina"
+      },
+      "revenueMix": [
+        {
+          "label": "Scout Traveler (SUV)",
+          "pct": null,
+          "detail": "Not on sale yet. Offered as a battery EV or with a gas range extender, which most reservation holders have chosen."
+        },
+        {
+          "label": "Scout Terra (pickup)",
+          "pct": null,
+          "detail": "Not on sale yet. Same platform and powertrain choices."
+        },
+        {
+          "label": "Direct sales and service",
+          "pct": null,
+          "detail": "Scout plans to sell and service vehicles itself rather than through dealers. This is the platform this role would manage."
+        }
+      ],
+      "mixNote": "No revenue yet. More than 160,000 reservations have been taken.",
+      "roadmap": {
+        "current": [
+          "Building validation vehicles at Blythewood since November 2026; the plant is about 85% complete",
+          "Defending its direct-to-consumer sales model against dealer lawsuits in several states",
+          "Vehicle software on the Rivian and VW Group Technologies platform",
+          "Opening the Charlotte headquarters (1,200 planned jobs)"
+        ],
+        "future": [
+          "Customer deliveries in 2028, after earlier targets of 2026 and 2027",
+          "Plant capacity of 200,000 vehicles a year and about 4,000 South Carolina jobs at full rate",
+          "Audi is expected to share the plant"
+        ]
+      },
+      "layoffs": [],
+      "layoffNote": "No layoffs found at Scout, which is still hiring. Its parent is under heavy pressure: Volkswagen approved up to 50,000 job cuts by 2030 in September 2026, mostly in Germany.",
+      "competitors": [
+        "Rivian",
+        "Ford (Bronco, F-150)",
+        "Jeep",
+        "Toyota (4Runner, Tacoma)",
+        "GM (GMC, Chevrolet)",
+        "Ram (range-extended Ramcharger)",
+        "Tesla",
+        "Land Rover",
+        "Ineos",
+        "Slate Auto"
+      ],
+      "grade": {
+        "letter": "C+",
+        "why": [
+          "Backed by Volkswagen, with a nearly finished plant and strong reservation numbers",
+          "Marked down because it has no revenue, the launch has slipped two years to 2028, the plant is about $1B over budget and the parent is cutting tens of thousands of jobs",
+          "For this role: the vehicle transaction platform is the thing dealers are suing to stop. That makes the work important, but a court loss could force a change of sales model"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "Low",
+          "text": "Nothing is sold yet, so there is no lending today. A vehicle transaction platform would normally include loan and lease checkout, most likely through Volkswagen's own finance arm. That is my inference from the role title, not something Scout has confirmed; worth asking in an interview.",
+          "rev": "0% today",
+          "profit": "0% today",
+          "basis": "Pre-revenue."
+        },
+        "defense": {
+          "level": "None found",
+          "text": "Consumer trucks and SUVs. No military or defense business found.",
+          "rev": "0%",
+          "profit": "0%",
+          "basis": ""
+        }
+      },
+      "sources": [
+        {
+          "title": "Production center fact sheet, Nov 2026",
+          "url": "https://theevreport.com/scout-motors-production-center-blythewood-fact-sheet"
+        },
+        {
+          "title": "Validation builds and 2028 deliveries (Electrek)",
+          "url": "https://electrek.co/2026/11/17/scout-motors-validation-builds-south-carolina-deliveries-2028/"
+        },
+        {
+          "title": "Plant progress (SC Daily Gazette)",
+          "url": "https://www.newsfromthestates.com/node/438227"
+        },
+        {
+          "title": "Plant $1B over budget",
+          "url": "https://www.aol.com/articles/scout-hasn-t-started-selling-134500541.html"
+        },
+        {
+          "title": "Dealer class action over direct sales",
+          "url": "https://www.cbtnews.com/vw-sued-by-dealerships-over-scout-ev-sales/"
+        },
+        {
+          "title": "Dealer lawsuits by state (Carscoops)",
+          "url": "https://www.carscoops.com/2026/03/lawyered-up-vw-dealers-want-a-slice-of-the-scout-pie/"
+        },
+        {
+          "title": "Charlotte headquarters",
+          "url": "https://www.cbtnews.com/scout-motors-to-bring-1200-jobs-hq/"
+        },
+        {
+          "title": "Volkswagen job cuts",
+          "url": "https://www.refolk.ai/blog/vw-50000-cuts-2026-ev-engineer-sourcing-playbook"
+        }
+      ],
+      "asOf": "2026-12-11"
+    },
+    "Slate Auto": {
+      "ownership": {
+        "type": "Private",
+        "detail": "Venture-backed (Jeff Bezos, TWG Global) · Troy, MI · founded 2022 · about $1.4B raised"
+      },
+      "fortune": {
+        "rank": "Not ranked",
+        "note": "Private startup"
+      },
+      "revenue": {
+        "value": "None yet",
+        "period": "First customer deliveries are promised before Dec 31, 2026; none had been reported when I checked"
+      },
+      "profit": {
+        "value": "Not disclosed",
+        "note": "Pre-revenue. Last raise was a $650M Series C in April 2026"
+      },
+      "employees": {
+        "value": "Not disclosed",
+        "note": "More than 400 in mid-2025; likely well above that now"
+      },
+      "revenueMix": [
+        {
+          "label": "Slate Truck",
+          "pct": null,
+          "detail": "A two-seat electric pickup at $24,950 plus $1,450 destination, built in one configuration in Warsaw, Indiana."
+        },
+        {
+          "label": "SUV versions and kits",
+          "pct": null,
+          "detail": "Squareback and Fastback SUV versions at $29,950, or a roughly $5,000 kit that converts the truck."
+        },
+        {
+          "label": "Accessories",
+          "pct": null,
+          "detail": "More than 200 planned, most under $500. Slate is counting on these for margin since the base truck is sold bare."
+        },
+        {
+          "label": "Service and ownership",
+          "pct": null,
+          "detail": "Service through RepairPal's 4,000-plus independent shops rather than its own centers. This role covers the customer side of that."
+        }
+      ],
+      "mixNote": "No revenue yet. More than 160,000 reservations, each with a small refundable deposit.",
+      "roadmap": {
+        "current": [
+          "Starting assembly in Warsaw, Indiana this month and delivering the first trucks",
+          "Converting reservations into paid orders (preorders opened in June 2026)",
+          "Late-stage fixes: one report says a prototype was pulled from testing over charging and warning-light problems",
+          "New CEO since March 2026: Peter Faricy, formerly head of Amazon Marketplace"
+        ],
+        "future": [
+          "Ramping the plant toward a stated 150,000 vehicles a year",
+          "Most reservation holders will wait into 2027 or later for delivery",
+          "Likely to need more funding before it is self-sustaining (my view, not a company statement)"
+        ]
+      },
+      "layoffs": [],
+      "layoffNote": "No layoffs found; the company has been hiring toward launch.",
+      "competitors": [
+        "Ford (Maverick; $30,000 electric pickup due 2027)",
+        "Toyota (Tacoma)",
+        "Tesla",
+        "Rivian (R2, R3)",
+        "Telo Trucks",
+        "Hyundai (Santa Cruz)",
+        "Chevrolet (Bolt)",
+        "Nissan",
+        "Kia",
+        "Scout Motors"
+      ],
+      "grade": {
+        "letter": "C",
+        "why": [
+          "Well funded for its stage ($1.4B) with strong reservation numbers and a clear low-price niche",
+          "Marked down because it has not delivered a vehicle yet, has one product, lost the federal EV tax credit its pricing was built on, and changed CEO nine months before launch",
+          "New car companies rarely get through the production ramp without trouble, and Ford's $30,000 pickup arrives in 2027"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "None found",
+          "text": "No lending or finance arm found. I did not find how Slate plans to offer customer financing.",
+          "rev": "0%",
+          "profit": "0%",
+          "basis": ""
+        },
+        "defense": {
+          "level": "None found",
+          "text": "Consumer vehicles. No military or defense business found.",
+          "rev": "0%",
+          "profit": "0%",
+          "basis": ""
+        }
+      },
+      "sources": [
+        {
+          "title": "Series C announcement",
+          "url": "https://www.streetinsider.com/PRNewswire/Slate+Raises+%24650+Million+in+Series+C+Round/26303718.html"
+        },
+        {
+          "title": "Series C coverage (TechCrunch)",
+          "url": "https://techcrunch.com/2026/04/13/slate-auto-raises-650m-to-fund-its-affordable-ev-truck-plans"
+        },
+        {
+          "title": "Series C and CEO change (The EV Report)",
+          "url": "https://theevreport.com/slate-auto-closes-650-million-series-c-to-fund-ev-truck-launch"
+        },
+        {
+          "title": "December production start",
+          "url": "https://tinytrucktracker.com/news/slate-production-december/"
+        },
+        {
+          "title": "Delivery timing and prototype issue",
+          "url": "https://www.torquenews.com/18013/slate-just-told-buyers-deliveries-its-24950-electric-truck-still-start-month-it-pulled"
+        },
+        {
+          "title": "Pricing and versions",
+          "url": "https://carcody.com/slates-tiny-electric-truck-takes-on-nevada-heat-as-production-nears/"
+        },
+        {
+          "title": "Company background",
+          "url": "https://en.wikipedia.org/wiki/Slate_Auto"
+        }
+      ],
+      "asOf": "2026-12-11"
+    },
+    "Rivian & VW Group Technologies": {
+      "ownership": {
+        "type": "Private",
+        "detail": "50/50 joint venture of Rivian (NASDAQ: RIVN) and Volkswagen Group · Palo Alto, CA · started Nov 2024"
+      },
+      "fortune": {
+        "rank": "Not ranked",
+        "note": "Joint venture; Volkswagen is on the Fortune Global 500"
+      },
+      "revenue": {
+        "value": "Not disclosed",
+        "period": "Reported inside Rivian's software and services segment. Volkswagen has committed up to $5.8B to Rivian and the venture through 2027"
+      },
+      "profit": {
+        "value": "Not disclosed",
+        "note": "Rivian, which consolidates the venture, has never had a profitable year"
+      },
+      "employees": {
+        "value": "1,500+",
+        "note": "November 2025; teams in the US, Canada, Sweden, Serbia and Berlin"
+      },
+      "revenueMix": [
+        {
+          "label": "Development work for Volkswagen Group",
+          "pct": null,
+          "detail": "Electrical architecture and vehicle software for future VW, Audi and Scout models, paid for by Volkswagen."
+        },
+        {
+          "label": "Rivian vehicle software",
+          "pct": null,
+          "detail": "The same platform runs the Rivian R2, launched June 2026, and updates the existing fleet. Mapping and navigation are part of this."
+        },
+        {
+          "label": "Technology licences",
+          "pct": null,
+          "detail": "Volkswagen paid for licences to Rivian's existing technology; an AI voice assistant was added to the deal in October 2026."
+        }
+      ],
+      "mixNote": "No percentages published. In practice nearly all funding comes from Volkswagen.",
+      "roadmap": {
+        "current": [
+          "Software for the Rivian R2, now in customer hands",
+          "Preparing the first Volkswagen model on the shared architecture for 2027",
+          "Winter-testing milestone completed in 2026, releasing a $1B payment",
+          "Licensing Rivian's AI assistant to Volkswagen"
+        ],
+        "future": [
+          "Rolling the platform out across Volkswagen brands, including Scout in 2028",
+          "Rivian R3 and later models",
+          "Volkswagen's funding commitment runs through 2027; what follows has not been announced"
+        ]
+      },
+      "layoffs": [
+        {
+          "date": "Jun 2026",
+          "detail": "Rivian (parent): service, sales and marketing staff. The venture was not named",
+          "size": "Under 2%, about 300"
+        },
+        {
+          "date": "Oct 2025",
+          "detail": "Rivian (parent): company-wide after the EV tax credit ended",
+          "size": "About 600, 4.5%"
+        },
+        {
+          "date": "Jun 2025",
+          "detail": "Rivian (parent): salaried manufacturing staff",
+          "size": "About 140, 1%"
+        }
+      ],
+      "layoffNote": "No layoffs found at the venture itself, which grew from about 1,000 to more than 1,500 people in its first year. Both parents are cutting elsewhere: Rivian as listed, and Volkswagen up to 50,000 jobs by 2030.",
+      "competitors": [
+        "Tesla",
+        "Google (Android Automotive, Maps)",
+        "HERE Technologies",
+        "TomTom",
+        "Mapbox",
+        "NVIDIA",
+        "Qualcomm",
+        "Xpeng (VW's partner in China)",
+        "Bosch",
+        "Aptiv"
+      ],
+      "grade": {
+        "letter": "B-",
+        "why": [
+          "Funded by a multi-year Volkswagen commitment, growing headcount, and its software is already shipping in the Rivian R2",
+          "Marked down because it depends on two parents under strain: Rivian has never been profitable and has cut staff at least four times since 2024, and Volkswagen is in its largest restructuring",
+          "The funding plan ends in 2027, and joint ventures between carmakers often get reshaped"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "None found",
+          "text": "Builds vehicle software. No lending or financial products.",
+          "rev": "0%",
+          "profit": "0%",
+          "basis": ""
+        },
+        "defense": {
+          "level": "None found",
+          "text": "Passenger-vehicle software for Rivian and Volkswagen brands. No military or defense customers found.",
+          "rev": "0%",
+          "profit": "0%",
+          "basis": ""
+        }
+      },
+      "sources": [
+        {
+          "title": "Joint venture launch (Volkswagen Group)",
+          "url": "https://www.volkswagen-group.com/en/press-releases/faster-leaner-more-efficient-rivian-and-volkswagen-group-announce-the-launch-of-their-joint-venture-18828"
+        },
+        {
+          "title": "One-year progress update",
+          "url": "https://www.volkswagen-group.com/en/press-releases/one-year-after-its-founding-joint-venture-between-volkswagen-group-and-rivian-shows-strong-progress-19980"
+        },
+        {
+          "title": "AI assistant added (TechCrunch)",
+          "url": "https://techcrunch.com/2026/10/29/rivian-expands-joint-venture-with-vw-to-include-ai-assistant/"
+        },
+        {
+          "title": "Rivian June 2026 layoffs (Electrek)",
+          "url": "https://electrek.co/2026/06/16/rivian-layoffs-r2-launch-profitability/"
+        },
+        {
+          "title": "Rivian headcount and the venture",
+          "url": "https://eletric-vehicles.com/rivian/rivian-increases-headcount-in-2025-as-vws-joint-venture-consolidation-offsets-layoffs/"
+        },
+        {
+          "title": "Volkswagen job cuts",
+          "url": "https://www.refolk.ai/blog/vw-50000-cuts-2026-ev-engineer-sourcing-playbook"
+        }
+      ],
+      "asOf": "2026-12-11"
+    },
+    "PODS": {
+      "ownership": {
+        "type": "Private",
+        "detail": "Owned by Ontario Teachers' Pension Plan since 2015 (bought for more than $1B) · Clearwater, FL · founded 1998"
+      },
+      "fortune": {
+        "rank": "Not ranked",
+        "note": "Private, and below the Fortune 500 revenue cutoff of $7.5B"
+      },
+      "revenue": {
+        "value": "~$980M",
+        "period": "Annual, as reported by the Business Observer in Jan 2026; the company publishes no financials"
+      },
+      "profit": {
+        "value": "Not disclosed",
+        "note": ""
+      },
+      "employees": {
+        "value": "2,000+",
+        "note": "per its own job posting; outside directories say about 3,000"
+      },
+      "revenueMix": [
+        {
+          "label": "Moving",
+          "pct": null,
+          "detail": "Container moves, local and long-distance. More than 7 million moves completed, over 2 million of them long-distance."
+        },
+        {
+          "label": "Storage",
+          "pct": null,
+          "detail": "Monthly container rental, kept at the customer's property or in one of 240-plus PODS storage centers."
+        },
+        {
+          "label": "Business customers",
+          "pct": null,
+          "detail": "Containers for retailers, contractors and renovations, plus corporate relocation."
+        },
+        {
+          "label": "Add-on services",
+          "pct": null,
+          "detail": "Packing and loading help through partners, supplies and protection plans."
+        },
+        {
+          "label": "New service vertical",
+          "pct": null,
+          "detail": "Unnamed and unlaunched. The posting calls it one of the most important parts of the strategy; this role would build it."
+        }
+      ],
+      "mixNote": "No breakdown published. Moving and storage are sold together, and some US and overseas territories are run by franchisees.",
+      "roadmap": {
+        "current": [
+          "New CEO Jim Gimeson since January 2026, hired from WASH Multifamily Laundry and described by the board as growth-focused",
+          "Building a new service line alongside moving and storage",
+          "Product organization described by an employee as growing"
+        ],
+        "future": [
+          "No public targets",
+          "The owner has held PODS for nearly 12 years, long for a pension-fund investment, so a sale or refinancing is plausible (my speculation)",
+          "Demand follows how often people move house, which has been low while mortgage rates are high"
+        ]
+      },
+      "layoffs": [],
+      "layoffNote": "No layoffs found in news or state WARN filings. Several anonymous Glassdoor reviews describe recurring layoffs that sweep whole departments; I could not verify them, but it is worth asking about.",
+      "competitors": [
+        "U-Haul (U-Box)",
+        "1-800-PACK-RAT",
+        "U-Pack (ArcBest)",
+        "Zippy Shell",
+        "UNITS Moving and Portable Storage",
+        "United Van Lines and Mayflower",
+        "Public Storage",
+        "Extra Space Storage",
+        "Penske Truck Rental",
+        "Two Men and a Truck"
+      ],
+      "grade": {
+        "letter": "B-",
+        "why": [
+          "The best-known name in container moving, about $1B in revenue and a patient pension-fund owner",
+          "Marked down for having no public finances, dependence on a weak housing market, and a CEO still in his first year, which often brings reorganization",
+          "For this role: a new, unproven service line is a good build opportunity but is the kind of bet that gets cut first if priorities change"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "None found",
+          "text": "Rents containers and sells moving services. No lending products found.",
+          "rev": "0%",
+          "profit": "0%",
+          "basis": ""
+        },
+        "defense": {
+          "level": "None found",
+          "text": "No defense products. It does move household goods for military families and offers them a discount.",
+          "rev": "0%",
+          "profit": "0%",
+          "basis": ""
+        }
+      },
+      "sources": [
+        {
+          "title": "New CEO and revenue (Business Observer)",
+          "url": "https://www.businessobserverfl.com/news/2026/jan/14/clearwater-based-pods-new-ceo/"
+        },
+        {
+          "title": "CEO announcement",
+          "url": "https://www.cbinsights.com/company/pods"
+        },
+        {
+          "title": "Role description",
+          "url": "https://himalayas.app/companies/pods/jobs/sr-product-manager-new-service-vertical"
+        },
+        {
+          "title": "Ownership history",
+          "url": "https://en.wikipedia.org/wiki/PODS_(company)"
+        },
+        {
+          "title": "Ontario Teachers' acquisition",
+          "url": "https://www.insideselfstorage.com/portable-storage/ontario-teachers-pension-plan-completes-purchase-of-pods-portable-storage-business-for-1b"
+        },
+        {
+          "title": "Employee reviews (Glassdoor)",
+          "url": "https://www.glassdoor.com/FAQ/PODS-Question-FAQ200132-E40838.htm"
+        },
+        {
+          "title": "Clearwater WARN notices",
+          "url": "https://warnfirehose.com/data/layoffs/florida/clearwater"
+        }
+      ],
+      "asOf": "2026-12-11"
+    },
+    "Blue River Technology": {
+      "ownership": {
+        "type": "Subsidiary",
+        "detail": "Wholly owned by Deere & Company (NYSE: DE) since 2017, bought for $305M · Santa Clara, CA"
+      },
+      "fortune": {
+        "rank": "Not ranked",
+        "note": "Parent Deere is a Fortune 500 company; I did not confirm its 2026 position"
+      },
+      "revenue": {
+        "value": "$47.7B (Deere)",
+        "period": "Parent, fiscal 2026 (ended Nov 1, 2026), up 4%. Blue River's own figures are not published"
+      },
+      "profit": {
+        "value": "$4.86B (Deere)",
+        "note": "parent net income, fiscal 2026, down 3%; fiscal 2027 forecast $4.5–5.25B"
+      },
+      "employees": {
+        "value": "Not disclosed",
+        "note": "Blue River is a few hundred people by outside estimates; Deere has about 30,000 in the US"
+      },
+      "revenueMix": [
+        {
+          "label": "Production & Precision Ag",
+          "pct": 33,
+          "detail": "$15.7B. Large tractors, combines, sprayers and precision technology, including See & Spray. Sales fell again in 2026; Deere forecasts a 5–15% recovery in fiscal 2027. The Large Ag Autonomy role serves this segment."
+        },
+        {
+          "label": "Construction & Forestry",
+          "pct": 29,
+          "detail": "$13.9B. Earthmoving, roadbuilding (Wirtgen) and forestry machines, growing on data-center and infrastructure work. The Autonomous Construction role serves this segment."
+        },
+        {
+          "label": "Small Ag & Turf",
+          "pct": 25,
+          "detail": "$11.7B. Mid-size and compact tractors, hay equipment, mowers and Gators."
+        },
+        {
+          "label": "Financial Services",
+          "pct": 12,
+          "detail": "$5.5B. John Deere Financial: loans and leases to farmers and contractors and financing for dealers. Net income $885M."
+        }
+      ],
+      "mixNote": "Deere's fiscal 2026 segment figures. Blue River builds technology for the equipment segments and has no revenue line of its own.",
+      "roadmap": {
+        "current": [
+          "See & Spray Gen 2 for model year 2027, extended to wheat, barley and canola; used on more than 5 million acres in 2025",
+          "Autonomy for large tractors and tillage, and now for construction machines",
+          "Folding in Deere's robotics acquisitions (Bear Flag, Sentera, Orchard Robotics)",
+          "Lower-cost and retrofit versions so more farmers can afford the technology"
+        ],
+        "future": [
+          "Deere calls 2026 the bottom of the farm-equipment cycle and expects large-ag sales to recover in 2027",
+          "A long-stated goal of a fully autonomous corn and soybean production system by 2030 (from memory)",
+          "$20B of planned US investment over the decade"
+        ]
+      },
+      "layoffs": [
+        {
+          "date": "Oct 2026",
+          "detail": "Deere: temporary layoff talks at its forestry machine factory in Joensuu, Finland",
+          "size": "About 367"
+        },
+        {
+          "date": "Sep 2025",
+          "detail": "Deere: Waterloo, Iowa factory workers",
+          "size": "101"
+        },
+        {
+          "date": "Aug 2025",
+          "detail": "Deere: three factories in Illinois and Iowa",
+          "size": "238"
+        },
+        {
+          "date": "Jul 2024",
+          "detail": "Deere: salaried office staff worldwide, the round most relevant to a product role",
+          "size": "Not disclosed"
+        },
+        {
+          "date": "Jul 2024",
+          "detail": "Deere: production workers in Illinois and Iowa",
+          "size": "Nearly 600"
+        }
+      ],
+      "layoffNote": "All entries are Deere's; I found none specific to Blue River. Deere has cut more than 3,500 jobs since October 2023, mostly factory roles, and recalled over 300 workers in 2026 as construction demand improved.",
+      "competitors": [
+        "CNH (Case IH, Raven)",
+        "AGCO (PTx Trimble)",
+        "Kubota",
+        "Caterpillar",
+        "Komatsu",
+        "Carbon Robotics",
+        "Bedrock Robotics",
+        "Built Robotics",
+        "Monarch Tractor",
+        "Trimble"
+      ],
+      "grade": {
+        "letter": "B+",
+        "why": [
+          "Deere stayed solidly profitable through a deep farm downturn ($4.9B in fiscal 2026) and kept R&D spending up; autonomy is central to its strategy",
+          "Demand looks to be turning: construction is growing and Deere expects large ag to recover in 2027",
+          "Marked down because Deere cut salaried staff in 2024, the business is cyclical and tariff-exposed, and a small tech subsidiary's scope depends on the parent's priorities"
+        ]
+      },
+      "concern": {
+        "interest": {
+          "level": "High",
+          "text": "John Deere Financial makes interest-bearing loans and leases to equipment buyers and finances dealer inventory. It is a core part of how Deere sells machines. Blue River itself has no lending activity.",
+          "rev": "About 12%",
+          "profit": "About 18%",
+          "basis": "Financial Services revenue of $5.5B against $47.7B, and its $885M net income against Deere's $4.86B, fiscal 2026."
+        },
+        "defense": {
+          "level": "Low",
+          "text": "Deere sells militarized versions of its construction equipment and utility vehicles to the US armed forces. It is a small sideline and Blue River's farm and construction autonomy work is not aimed at it.",
+          "rev": "Not disclosed",
+          "profit": "Not disclosed",
+          "basis": "From my general knowledge of Deere's government sales; not reported separately and not re-checked today."
+        }
+      },
+      "sources": [
+        {
+          "title": "Deere fiscal 2026 results",
+          "url": "https://finviz.com/news/427213/deere-reports-net-income-of-1051-billion-for-fourth-quarter-4860-billion-for-fiscal-year"
+        },
+        {
+          "title": "Q4 2026 segment detail (Manufacturing Dive)",
+          "url": "https://www.manufacturingdive.com/news/deere-posts-q4-2026-decline-tractor-business-optimistic-outlook-2027/875763/"
+        },
+        {
+          "title": "Q3 2026: cycle bottom",
+          "url": "https://finviz.com/news/383975/deere-reports-third-quarter-net-income-of-1379-billion"
+        },
+        {
+          "title": "Blue River Technology",
+          "url": "https://bluerivertechnology.com/"
+        },
+        {
+          "title": "See & Spray Gen 2",
+          "url": "https://www.deere.com/en/news/all-news/deere-updated-sprayer-technology/"
+        },
+        {
+          "title": "Deere acquisition of Blue River (TechCrunch)",
+          "url": "https://techcrunch.com/?p=1537024"
+        },
+        {
+          "title": "2024 salaried cuts (Manufacturing Dive)",
+          "url": "https://www.manufacturingdive.com/news/deere-lays-off-salaried-workers-as-sales-tank/722530/"
+        },
+        {
+          "title": "2025 layoffs running total (The Gazette)",
+          "url": "https://www.thegazette.com/?p=404315"
+        },
+        {
+          "title": "2026 recalls (Construction Equipment)",
+          "url": "https://www.constructionequipment.com/industry-news/news/55371187/john-deere-recalls-nearly-50-workers-as-production-demand-ticks-up"
+        }
+      ],
+      "asOf": "2026-12-11"
     }
   }
 }
