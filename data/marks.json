@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:45:27.867Z",
+  "updated_at": "2026-12-11T08:45:37.486Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3818,26 +3818,8 @@
       "at": "2026-12-02T23:43:59.028Z"
     },
     "greenhouse:chargepoint:8890370002": {
-      "at": "2026-12-02T23:43:45.049Z",
-      "added": "2026-11-27T05:45:03.955000",
-      "pos": 6,
-      "title": "Staff Product Manager, Residential Charging & Home Energy Management",
-      "company": "ChargePoint",
-      "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8890370002",
-      "location": "US",
-      "work": "hybrid",
-      "min": 182608,
-      "max": 241500,
-      "bonusPct": 0,
-      "equity": 80000,
-      "vestYears": 4,
-      "stage": "pursuing",
-      "est": {
-        "bonus": true,
-        "equity": true,
-        "note": "guess from one Levels.fyi submission",
-        "at": "2026-11-28T00:09:32.000Z"
-      }
+      "removed": true,
+      "at": "2026-12-11T08:45:35.984Z"
     },
     "greenhouse:onxmaps:4725528006": {
       "at": "2026-12-03T21:11:05.068Z",
