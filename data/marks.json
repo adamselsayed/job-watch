@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:36:41.801Z",
+  "updated_at": "2026-12-11T19:36:44.864Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3582,7 +3582,8 @@
       "ChargePoint",
       "AutoNation",
       "LEGO",
-      "Ford"
+      "Ford",
+      "Slate Auto"
     ],
     "tertiary": [
       "onX",
@@ -3635,7 +3636,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-11T19:36:40.285Z"
+    "at": "2026-12-11T19:36:43.348Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
