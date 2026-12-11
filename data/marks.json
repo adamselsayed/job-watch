@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:32:00.105Z",
+  "updated_at": "2026-12-11T07:32:28.579Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3534,6 +3534,12 @@
       "at": "2026-12-10T21:02:33.352Z",
       "title": "AI Product Director, UPS Digital – Cognitive Logistics Solutions",
       "company": "UPS"
+    },
+    "workday:mpc.wd1/MPCCareers:00025651": {
+      "status": "archived",
+      "at": "2026-12-11T07:32:27.070Z",
+      "title": "Fundamental Trading Analyst (Clean Products and Renewables)",
+      "company": "Marathon Petroleum"
     }
   },
   "groups": {
