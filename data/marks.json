@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:45:46.806Z",
+  "updated_at": "2026-12-11T08:45:50.877Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3668,7 +3668,7 @@
       "stage": "discussion"
     },
     "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026143821EXTERNALENUS": {
-      "at": "2026-12-11T08:45:45.305Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-11-21T02:24:49.875000",
       "title": "Director, Product",
       "company": "AutoNation",
@@ -3680,7 +3680,7 @@
       "bonusPct": 20,
       "equity": 100000,
       "vestYears": 4,
-      "pos": 15,
+      "pos": 1,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3702,9 +3702,9 @@
       "at": "2026-12-03T18:47:04.341Z"
     },
     "smartrecruiters:Experian:744000152972234": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-11-22T05:47:55.857000",
-      "pos": 8,
+      "pos": 5,
       "title": "Director, Product Management (Remote)",
       "company": "Experian",
       "url": "https://jobs.experian.com/job/director-product-management-remote-in-united-states-jid-6279",
@@ -3746,9 +3746,9 @@
       "stage": "discussion"
     },
     "ashby:propel:8583576c-0768-414f-960d-b85408ff316a": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-11-22T07:14:10.090000",
-      "pos": 14,
+      "pos": 11,
       "title": "Forward Deployed Product Manager",
       "company": "Propel",
       "url": "https://jobs.ashbyhq.com/propel/8583576c-0768-414f-960d-b85408ff316a",
@@ -3767,9 +3767,9 @@
       }
     },
     "workable:busright:1B13C5DAD8": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-11-23T20:30:17.545000",
-      "pos": 9,
+      "pos": 6,
       "title": "Head of Product",
       "company": "BusRight",
       "url": "https://apply.workable.com/busright/j/1B13C5DAD8/",
@@ -3823,9 +3823,9 @@
       "at": "2026-12-11T08:45:35.984Z"
     },
     "greenhouse:onxmaps:4725528006": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-11-27T06:25:12.572000",
-      "pos": 10,
+      "pos": 7,
       "title": "Head of Product, Angling",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4725528006",
@@ -3845,9 +3845,9 @@
       }
     },
     "greenhouse:onxmaps:4722280006": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-11-27T06:27:09.380000",
-      "pos": 11,
+      "pos": 8,
       "title": "Product Launch Manager",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4722280006",
@@ -3875,9 +3875,9 @@
       "at": "2026-12-02T22:11:44.195Z"
     },
     "greenhouse:bluerivertech:8241510": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-12-02T03:52:00.495000",
-      "pos": 12,
+      "pos": 9,
       "title": "Sr Product Manager, Autonomous Construction",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
@@ -3891,9 +3891,9 @@
       "stage": "pursuing"
     },
     "greenhouse:bluerivertech:8335581": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-12-02T03:52:01.415000",
-      "pos": 13,
+      "pos": 10,
       "title": "Sr Product Manager, Large Ag Autonomy",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
@@ -3907,9 +3907,9 @@
       "stage": "pursuing"
     },
     "talentbrew:jobs.bd.com/en:101619708224": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-12-02T21:59:37.786000",
-      "pos": 16,
+      "pos": 12,
       "title": "Sr Global Product Manager",
       "company": "BD",
       "url": "https://jobs.bd.com/en/job/san-diego/sr-global-product-manager/159/101619708224",
@@ -3926,9 +3926,9 @@
       "at": "2026-12-03T07:56:45.253Z"
     },
     "ashby:rivianvw.tech:05f82a54-7e35-436b-8438-afd55ad4f6f4": {
-      "at": "2026-12-03T21:11:05.068Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-12-03T20:02:29.063000",
-      "pos": 17,
+      "pos": 13,
       "title": "Sr. Product Manager, Mapping",
       "company": "Rivian & VW Group Technologies",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/05f82a54-7e35-436b-8438-afd55ad4f6f4",
@@ -3945,9 +3945,9 @@
       "at": "2026-12-11T08:45:37.558Z"
     },
     "avature:jobs.siemens.com/en_US/externaljobs:531273": {
-      "at": "2026-12-04T22:30:05.522Z",
+      "at": "2026-12-11T08:45:49.376Z",
       "added": "2026-12-04T22:30:05.522000",
-      "pos": 18,
+      "pos": 14,
       "title": "Senior Teamcenter Platform Product Manager (Remote Position, US Based)",
       "company": "Siemens",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531273",
