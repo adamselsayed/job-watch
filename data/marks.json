@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:32:28.579Z",
+  "updated_at": "2026-12-11T08:45:27.867Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3884,26 +3884,8 @@
       }
     },
     "workday:generalmotors.wd5/Careers_GM:JR-202624816": {
-      "at": "2026-12-02T23:43:31.828Z",
-      "added": "2026-12-01T18:16:44.094000",
-      "pos": 1,
-      "title": "Staff Product Manager, AV Ecosystem",
-      "company": "General Motors",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Staff-Product-Manager--AV-Ecosystem_JR-202624816-1",
-      "location": "Sunnyvale, California, United States of America; Remote - United States; Seattle, Washington, United States of America",
-      "work": "remote",
-      "min": 134700,
-      "max": 245000,
-      "bonusPct": 15,
-      "equity": 34000,
-      "vestYears": 4,
-      "stage": "discussion",
-      "est": {
-        "bonus": true,
-        "equity": true,
-        "note": "Levels.fyi average at GM L8, US: about $27K bonus and $8.6K stock a year on $181K base (Bay Area autonomy offers can run far higher)",
-        "at": "2026-12-01T18:29:44.000Z"
-      }
+      "removed": true,
+      "at": "2026-12-11T08:45:26.364Z"
     },
     "phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR31962EXTERNALENGLOBAL": {
       "removed": true,
