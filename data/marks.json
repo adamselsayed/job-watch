@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:27:40.082Z",
+  "updated_at": "2026-12-11T19:27:50.287Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3664,7 +3664,7 @@
       "at": "2026-12-11T07:31:58.587Z"
     },
     "talentbrew:jobs.bd.com/en:103567025056": {
-      "at": "2026-12-11T19:27:38.580Z",
+      "at": "2026-12-11T19:27:48.785Z",
       "added": "2026-11-21T02:24:27.338000",
       "title": "Associate Director, Lead Product Manager",
       "company": "BD",
@@ -3676,7 +3676,7 @@
       "bonusPct": 15,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 6,
+      "pos": 5,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3720,9 +3720,9 @@
       "at": "2026-12-03T18:47:04.341Z"
     },
     "smartrecruiters:Experian:744000152972234": {
-      "at": "2026-12-11T19:27:38.580Z",
+      "at": "2026-12-11T19:27:48.785Z",
       "added": "2026-11-22T05:47:55.857000",
-      "pos": 4,
+      "pos": 6,
       "title": "Director, Product Management (Remote)",
       "company": "Experian",
       "url": "https://jobs.experian.com/job/director-product-management-remote-in-united-states-jid-6279",
@@ -3742,9 +3742,9 @@
       "stage": "interview"
     },
     "lever:field-ai:8a953c26-d093-4fa2-88ea-9a5e810b2ef3": {
-      "at": "2026-12-11T19:27:38.580Z",
+      "at": "2026-12-11T19:27:48.785Z",
       "added": "2026-11-22T06:03:14.404000",
-      "pos": 5,
+      "pos": 4,
       "title": "Senior Product Manager, Core Platform (Customer Portal & Data Delivery)",
       "company": "FieldAI",
       "url": "https://jobs.lever.co/field-ai/8a953c26-d093-4fa2-88ea-9a5e810b2ef3",
