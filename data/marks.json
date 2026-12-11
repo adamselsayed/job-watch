@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:27:27.186Z",
+  "updated_at": "2026-12-11T19:27:35.804Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3982,7 +3982,7 @@
       "at": "2026-12-07T06:41:14.104Z"
     },
     "phenom:careers.pods.com/us/en:PODPODUSMGRII007191EXTERNALENUS": {
-      "at": "2026-12-11T19:27:25.686Z",
+      "at": "2026-12-11T19:27:34.302Z",
       "added": "2026-12-11T19:26:46.899000",
       "pos": 15,
       "title": "Sr Product Manager, New Service Vertical",
@@ -3995,7 +3995,7 @@
       "bonusPct": null,
       "equity": null,
       "vestYears": 4,
-      "stage": "discussion"
+      "stage": "interview"
     }
   }
 }
