@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:02:53.350Z",
+  "updated_at": "2026-12-11T07:32:00.105Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3636,26 +3636,8 @@
       "stage": "interview"
     },
     "greenhouse:chargepoint:8807454002": {
-      "at": "2026-12-02T23:43:45.049Z",
-      "added": "2026-11-21T02:24:16.938000",
-      "title": "Staff Product Manager, Fleet Software",
-      "company": "ChargePoint",
-      "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8807454002",
-      "location": "US-CA-Remote",
-      "work": "remote",
-      "min": 178500,
-      "max": 241500,
-      "bonusPct": 0,
-      "equity": 80000,
-      "vestYears": 4,
-      "pos": 5,
-      "est": {
-        "bonus": false,
-        "equity": true,
-        "note": "guess from one Levels.fyi submission",
-        "at": "2026-11-22T06:05:05.877Z"
-      },
-      "stage": "discussion"
+      "removed": true,
+      "at": "2026-12-11T07:31:58.587Z"
     },
     "talentbrew:jobs.bd.com/en:103567025056": {
       "at": "2026-12-02T23:43:48.440Z",
