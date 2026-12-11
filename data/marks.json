@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:27:16.833Z",
+  "updated_at": "2026-12-11T19:27:19.433Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3664,7 +3664,7 @@
       "at": "2026-12-11T07:31:58.587Z"
     },
     "talentbrew:jobs.bd.com/en:103567025056": {
-      "at": "2026-12-11T08:46:03.575Z",
+      "at": "2026-12-11T19:27:17.932Z",
       "added": "2026-11-21T02:24:27.338000",
       "title": "Associate Director, Lead Product Manager",
       "company": "BD",
@@ -3676,7 +3676,7 @@
       "bonusPct": 15,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 6,
+      "pos": 5,
       "est": {
         "bonus": true,
         "equity": true,
@@ -3764,9 +3764,9 @@
       "stage": "discussion"
     },
     "ashby:propel:8583576c-0768-414f-960d-b85408ff316a": {
-      "at": "2026-12-11T08:45:54.900Z",
+      "at": "2026-12-11T19:27:17.932Z",
       "added": "2026-11-22T07:14:10.090000",
-      "pos": 12,
+      "pos": 11,
       "title": "Forward Deployed Product Manager",
       "company": "Propel",
       "url": "https://jobs.ashbyhq.com/propel/8583576c-0768-414f-960d-b85408ff316a",
@@ -3785,9 +3785,9 @@
       }
     },
     "workable:busright:1B13C5DAD8": {
-      "at": "2026-12-11T08:45:54.900Z",
+      "at": "2026-12-11T19:27:17.932Z",
       "added": "2026-11-23T20:30:17.545000",
-      "pos": 7,
+      "pos": 6,
       "title": "Head of Product",
       "company": "BusRight",
       "url": "https://apply.workable.com/busright/j/1B13C5DAD8/",
@@ -3807,9 +3807,9 @@
       "stage": "pursuing"
     },
     "greenhouse:housecall:6270748004": {
-      "at": "2026-12-11T19:27:15.332Z",
+      "at": "2026-12-11T19:27:17.932Z",
       "added": "2026-11-27T05:07:32.650000",
-      "pos": 5,
+      "pos": 12,
       "title": "Senior Product Manager",
       "company": "Housecall Pro",
       "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6270748004",
@@ -3840,9 +3840,9 @@
       "at": "2026-12-11T08:45:35.984Z"
     },
     "greenhouse:onxmaps:4725528006": {
-      "at": "2026-12-11T08:45:54.900Z",
+      "at": "2026-12-11T19:27:17.932Z",
       "added": "2026-11-27T06:25:12.572000",
-      "pos": 8,
+      "pos": 7,
       "title": "Head of Product, Angling",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4725528006",
@@ -3862,9 +3862,9 @@
       }
     },
     "greenhouse:onxmaps:4722280006": {
-      "at": "2026-12-11T08:45:54.900Z",
+      "at": "2026-12-11T19:27:17.932Z",
       "added": "2026-11-27T06:27:09.380000",
-      "pos": 9,
+      "pos": 8,
       "title": "Product Launch Manager",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4722280006",
@@ -3892,9 +3892,9 @@
       "at": "2026-12-02T22:11:44.195Z"
     },
     "greenhouse:bluerivertech:8241510": {
-      "at": "2026-12-11T08:45:54.900Z",
+      "at": "2026-12-11T19:27:17.932Z",
       "added": "2026-12-02T03:52:00.495000",
-      "pos": 10,
+      "pos": 9,
       "title": "Sr Product Manager, Autonomous Construction",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
@@ -3908,9 +3908,9 @@
       "stage": "pursuing"
     },
     "greenhouse:bluerivertech:8335581": {
-      "at": "2026-12-11T08:45:54.900Z",
+      "at": "2026-12-11T19:27:17.932Z",
       "added": "2026-12-02T03:52:01.415000",
-      "pos": 11,
+      "pos": 10,
       "title": "Sr Product Manager, Large Ag Autonomy",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
