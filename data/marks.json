@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:36:57.959Z",
+  "updated_at": "2026-12-11T19:37:08.901Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4025,6 +4025,21 @@
       "work": "hybrid",
       "min": 148800,
       "max": 281700,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
+    },
+    "workday:recar.wd108/SLATEcareers:JR100958": {
+      "at": "2026-12-11T19:37:07.385Z",
+      "added": "2026-12-11T19:37:07.385000",
+      "pos": 18,
+      "title": "Sr. Product Manager, Customer Success",
+      "company": "Slate Auto",
+      "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-WA/Sr-Product-Manager--Sales---Services_JR100958",
+      "location": "Remote WA, United States of America",
+      "work": "remote",
+      "min": 155854,
+      "max": 233781,
       "bonusPct": null,
       "equity": null,
       "vestYears": 4
