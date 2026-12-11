@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:27:50.287Z",
+  "updated_at": "2026-12-11T19:36:26.933Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3996,6 +3996,21 @@
       "equity": null,
       "vestYears": 4,
       "stage": "interview"
+    },
+    "greenhouse:scoutmotors:5279028007": {
+      "at": "2026-12-11T19:36:25.416Z",
+      "added": "2026-12-11T19:36:25.416000",
+      "pos": 16,
+      "title": "Senior Manager,  Digital Product Management-Vehicle Transaction Platform",
+      "company": "Scout Motors",
+      "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5279028007",
+      "location": "San Ramon, California, United States; Charlotte, North Carolina, United States",
+      "work": "onsite",
+      "min": 180000,
+      "max": 220000,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   }
 }
