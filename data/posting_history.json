@@ -221,6 +221,11 @@
 "first_seen": "2026-11-02",
 "posted": "2026-10-20"
 },
+"greenhouse:doordashusa:8310740": {
+"company": "DoorDash",
+"first_seen": "2026-12-11",
+"posted": "2026-10-22"
+},
 "greenhouse:doordashusa:8311047": {
 "company": "DoorDash",
 "first_seen": "2026-11-02",
@@ -235,6 +240,11 @@
 "company": "DoorDash",
 "first_seen": "2026-12-05",
 "posted": "2026-12-04"
+},
+"greenhouse:doordashusa:8472859": {
+"company": "DoorDash",
+"first_seen": "2026-12-11",
+"posted": "2026-12-10"
 },
 "greenhouse:fleetio:5241221007": {
 "company": "Fleetio",
@@ -395,6 +405,11 @@
 "company": "Outside",
 "first_seen": "2026-12-04",
 "posted": "2026-10-07"
+},
+"greenhouse:outside:5500373008": {
+"company": "Outside",
+"first_seen": "2026-12-11",
+"posted": "2026-12-09"
 },
 "greenhouse:samsara:7292081": {
 "company": "Samsara",
@@ -2211,6 +2226,16 @@
 "first_seen": "2026-12-08",
 "posted": "2026-12-08"
 },
+"smartrecruiters:Experian:744000166327589": {
+"company": "Experian",
+"first_seen": "2026-12-11",
+"posted": "2026-12-09"
+},
+"smartrecruiters:Experian:744000166512874": {
+"company": "Experian",
+"first_seen": "2026-12-11",
+"posted": "2026-12-10"
+},
 "smartrecruiters:ServiceNow:744000108296495": {
 "company": "ServiceNow",
 "first_seen": "2026-10-30",
@@ -3666,6 +3691,11 @@
 "first_seen": "2026-11-25",
 "posted": "2026-10-21"
 },
+"workday:maersk.wd3/Maersk_Careers:R196891": {
+"company": "Maersk",
+"first_seen": "2026-12-10",
+"posted": "2026-09-10"
+},
 "workday:mpc.wd1/MPCCareers:00024770": {
 "company": "Marathon Petroleum",
 "first_seen": "2026-12-10",
@@ -4112,5 +4142,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-10T23:17:45+00:00"
+"updated_at": "2026-12-11T08:25:42+00:00"
 }
