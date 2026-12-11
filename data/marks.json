@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:26:45.581Z",
+  "updated_at": "2026-12-11T19:26:49.564Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3552,6 +3552,12 @@
       "at": "2026-12-11T19:26:44.065Z",
       "title": "Senior Product Manager",
       "company": "PODS"
+    },
+    "phenom:careers.pods.com/us/en:PODPODUSMGRII007191EXTERNALENUS": {
+      "status": "applied",
+      "at": "2026-12-11T19:26:48.049Z",
+      "title": "Sr Product Manager, New Service Vertical",
+      "company": "PODS"
     }
   },
   "groups": {
@@ -3975,6 +3981,21 @@
     "greenhouse:outside:5425061008": {
       "removed": true,
       "at": "2026-12-07T06:41:14.104Z"
+    },
+    "phenom:careers.pods.com/us/en:PODPODUSMGRII007191EXTERNALENUS": {
+      "at": "2026-12-11T19:26:46.899Z",
+      "added": "2026-12-11T19:26:46.899000",
+      "pos": 15,
+      "title": "Sr Product Manager, New Service Vertical",
+      "company": "PODS",
+      "url": "https://careers.pods.com/us/en/job/PODPODUSMGRII007191EXTERNALENUS/Sr-Product-Manager-New-Service-Vertical",
+      "location": "Clearwater, FL, USA",
+      "work": "hybrid",
+      "min": null,
+      "max": null,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   }
 }
