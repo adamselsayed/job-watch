@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:37:08.901Z",
+  "updated_at": "2026-12-11T19:37:24.162Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4000,7 +4000,7 @@
       "stage": "interview"
     },
     "greenhouse:scoutmotors:5279028007": {
-      "at": "2026-12-11T19:36:25.416Z",
+      "at": "2026-12-11T19:37:20.728Z",
       "added": "2026-12-11T19:36:25.416000",
       "pos": 16,
       "title": "Senior Manager,  Digital Product Management-Vehicle Transaction Platform",
@@ -4012,10 +4012,11 @@
       "max": 220000,
       "bonusPct": null,
       "equity": null,
-      "vestYears": 4
+      "vestYears": 4,
+      "stage": "pursuing"
     },
     "talentbrew:www.careers.ford.com/en:102261520192": {
-      "at": "2026-12-11T19:36:56.439Z",
+      "at": "2026-12-11T19:37:21.860Z",
       "added": "2026-12-11T19:36:56.439000",
       "pos": 17,
       "title": "Senior Manager, Product Management - UEV Services & Upgrades",
@@ -4027,10 +4028,11 @@
       "max": 281700,
       "bonusPct": null,
       "equity": null,
-      "vestYears": 4
+      "vestYears": 4,
+      "stage": "pursuing"
     },
     "workday:recar.wd108/SLATEcareers:JR100958": {
-      "at": "2026-12-11T19:37:07.385Z",
+      "at": "2026-12-11T19:37:22.660Z",
       "added": "2026-12-11T19:37:07.385000",
       "pos": 18,
       "title": "Sr. Product Manager, Customer Success",
@@ -4042,7 +4044,8 @@
       "max": 233781,
       "bonusPct": null,
       "equity": null,
-      "vestYears": 4
+      "vestYears": 4,
+      "stage": "pursuing"
     }
   }
 }
