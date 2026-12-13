@@ -1531,10 +1531,20 @@
 "first_seen": "2026-12-05",
 "posted": "2026-12-04"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2032738EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-13",
+"posted": "2026-12-11"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2032972EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-12-09",
 "posted": "2026-12-09"
+},
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2033552EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-13",
+"posted": "2026-12-11"
 },
 "phenom:careers.dhl.com/global/en:DPDHGLOBAL11171665ENGLOBALEXTERNALTALENTREEF": {
 "company": "DHL",
@@ -3716,6 +3726,11 @@
 "first_seen": "2026-12-10",
 "posted": "2026-11-24"
 },
+"workday:mpc.wd1/MPCCareers:00025679": {
+"company": "Marathon Petroleum",
+"first_seen": "2026-12-13",
+"posted": "2026-12-11"
+},
 "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR1996264": {
 "company": "NVIDIA",
 "first_seen": "2026-11-01",
@@ -4157,5 +4172,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-11T19:23:46+00:00"
+"updated_at": "2026-12-13T06:15:33+00:00"
 }
