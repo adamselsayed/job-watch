@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:04:25.326Z",
+  "updated_at": "2026-12-13T06:05:49.113Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3576,6 +3576,18 @@
       "at": "2026-12-13T06:04:23.816Z",
       "title": "Director, Product Finance",
       "company": "Motive"
+    },
+    "workday:maersk.wd3/Maersk_Careers:R200804": {
+      "status": "archived",
+      "at": "2026-12-13T06:05:46.799Z",
+      "title": "Global Product Head of Pharma & Healthcare",
+      "company": "Maersk"
+    },
+    "workday:maersk.wd3/Maersk_Careers:R196907": {
+      "status": "archived",
+      "at": "2026-12-13T06:05:48.266Z",
+      "title": "Lead Logistics Product Manager",
+      "company": "Maersk"
     }
   },
   "groups": {
