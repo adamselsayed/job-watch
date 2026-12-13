@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:43:24.000Z",
+  "updated_at": "2026-12-13T05:48:44.099Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3574,6 +3574,7 @@
       "Hertz",
       "Scout Motors",
       "Rivian & VW Group Technologies",
+      "Slate Auto",
       "Blue River Technology",
       "Aurora",
       "onX",
@@ -3582,8 +3583,7 @@
       "ChargePoint",
       "AutoNation",
       "LEGO",
-      "Ford",
-      "Slate Auto"
+      "Ford"
     ],
     "tertiary": [
       "onX",
@@ -3636,7 +3636,7 @@
       "BusRight"
     ],
     "collapsed": [],
-    "at": "2026-12-11T19:36:43.348Z"
+    "at": "2026-12-13T05:48:42.587Z"
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
