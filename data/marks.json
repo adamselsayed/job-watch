@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:06:00.596Z",
+  "updated_at": "2026-12-13T06:06:35.730Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3594,6 +3594,12 @@
       "at": "2026-12-13T06:05:59.563Z",
       "title": "Senior Lead Logistics Product Business Development Manager",
       "company": "Maersk"
+    },
+    "workday:jd.wd103/Careers_at_JD:JR102104": {
+      "status": "archived",
+      "at": "2026-12-13T06:06:34.212Z",
+      "title": "Product Manager (Cross-Border), Marketplace",
+      "company": "JD Logistics"
     }
   },
   "groups": {
