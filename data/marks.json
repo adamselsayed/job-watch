@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:50:03.661Z",
+  "updated_at": "2026-12-13T06:04:25.326Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3570,6 +3570,12 @@
       "at": "2026-12-13T05:50:02.144Z",
       "title": "Strategy Product Development Manager II",
       "company": "DHL"
+    },
+    "greenhouse:gomotive:8941487002": {
+      "status": "archived",
+      "at": "2026-12-13T06:04:23.816Z",
+      "title": "Director, Product Finance",
+      "company": "Motive"
     }
   },
   "groups": {
