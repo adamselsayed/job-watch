@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:48:46.813Z",
+  "updated_at": "2026-12-13T05:49:41.291Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3558,6 +3558,12 @@
       "at": "2026-12-11T19:26:48.049Z",
       "title": "Sr Product Manager, New Service Vertical",
       "company": "PODS"
+    },
+    "successfactors:jobs.dsv.com:1430485533": {
+      "status": "archived",
+      "at": "2026-12-13T05:49:39.777Z",
+      "title": "Senior Product Manager, Airfreight",
+      "company": "DSV"
     }
   },
   "groups": {
