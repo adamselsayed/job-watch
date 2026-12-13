@@ -346,6 +346,11 @@
 "first_seen": "2026-11-25",
 "posted": "2026-11-24"
 },
+"greenhouse:housecall:6290635004": {
+"company": "Housecall Pro",
+"first_seen": "2026-12-13",
+"posted": "2026-12-11"
+},
 "greenhouse:komodohealth:8599153002": {
 "company": "Komodo Health",
 "first_seen": "2026-10-30",
@@ -4172,5 +4177,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-13T06:15:33+00:00"
+"updated_at": "2026-12-13T06:48:37+00:00"
 }
