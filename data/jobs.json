@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:28:03+00:00",
+  "generated_at": "2026-12-14T22:29:40+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1292,7 +1292,7 @@
       "ats": "probe",
       "board": "probe",
       "url": "https://example.com",
-      "fetched_at": "2026-12-14T22:28:03+00:00",
+      "fetched_at": "2026-12-14T22:29:40+00:00",
       "status": "ok",
       "error": null,
       "total_jobs": 0,
