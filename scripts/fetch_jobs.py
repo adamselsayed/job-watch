@@ -1726,33 +1726,22 @@ def fetch_sitemap(company):
 
 
 def fetch_probe(company):
-    """TEMP: second pass for the field-service companies."""
+    """TEMP: what runs careers.evercommerce.com."""
     UA = {"User-Agent": _BROWSER_UA, "Accept": "*/*"}
-    def get(u, js=True):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r:
-                t = r.read().decode("utf-8", "replace")
-            return json.loads(t) if js else t
-        except Exception as e:      # noqa: BLE001
-            return f"ERR {str(e)[:60]}"
     out = {}
-    for t in ["servicefusion", "mhelpdesk", "Xplor", "evercommerce", "EverCommerce", "thryv", "Thryv"]:
-        d = get(f"https://api.smartrecruiters.com/v1/companies/{t}/postings")
-        out[f"sr:{t}"] = [(p.get("name"), (p.get("company") or {}).get("name"), (p.get("location") or {}).get("city"), (p.get("location") or {}).get("country")) for p in (d.get("content") or [])][:6] if isinstance(d, dict) else d
-        if isinstance(d, dict): out[f"sr:{t}:total"] = d.get("totalFound")
-    for t in ["evercommerce", "kickserv"]:
-        d = get(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs")
-        out[f"gh:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
-        d = get(f"https://api.lever.co/v0/postings/{t}?mode=json")
-        out[f"lever:{t}"] = len(d) if isinstance(d, list) else d
-    pats = r'(greenhouse|lever\.co|ashbyhq|myworkdayjobs|smartrecruiters|icims|comeet|jobvite|rippling|workable|bamboohr|breezy|paylocity|adp\.com|ultipro|ukg|dayforce|jazzhr|applytojob|recruitee|teamtailor|pinpoint|hirebridge)[^"\'\s<>]{0,90}'
-    for co, u in [("Workiz", "https://www.workiz.com/careers/"), ("Thryv", "https://corporate.thryv.com/careers/"),
-                  ("Kickserv", "https://www.kickserv.com/careers"), ("Service Fusion", "https://www.servicefusion.com/careers"),
-                  ("mHelpDesk", "https://www.mhelpdesk.com/careers/")]:
-        h = get(u, js=False)
-        out[f"page:{co}"] = sorted(set(re.findall(pats, h, re.I)))[:12] if not h.startswith("ERR") else h
-        if co == "Workiz" and not h.startswith("ERR"):
-            out["workiz:comeet"] = re.findall(r'comeet[^"\'<>]{0,200}', h)[:6]
+    try:
+        with urllib.request.urlopen(urllib.request.Request("https://careers.evercommerce.com/", headers=UA), timeout=30) as r:
+            h = r.read().decode("utf-8", "replace"); out["final_url"] = r.geturl()
+        out["hits"] = sorted(set(re.findall(r'(greenhouse|lever\.co|ashbyhq|myworkdayjobs|smartrecruiters|icims|jobvite|rippling|workable|bamboohr|phenom|jibe|avature|successfactors|ultipro|ukg|paylocity|adp)[^"\'\s<>]{0,90}', h, re.I)))[:15]
+        out["head"] = h[:600]
+    except Exception as e:      # noqa: BLE001
+        out["err"] = str(e)
+    for t in ["evercommerce", "EverCommerce"]:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"https://api.lever.co/v0/postings/{t}?mode=json", headers=UA), timeout=20) as r:
+                out[f"lever:{t}"] = len(json.loads(r.read()))
+        except Exception as e:      # noqa: BLE001
+            out[f"lever:{t}"] = str(e)[:40]
     debug_dump(company, out)
     return []
 
