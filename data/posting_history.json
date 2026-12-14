@@ -51,6 +51,16 @@
 "first_seen": "2026-11-05",
 "posted": "2026-10-06"
 },
+"ashby:jobber:2b8ae7cc-d8df-4d4f-889c-a1cd9c533c9d": {
+"company": "Jobber",
+"first_seen": "2026-12-14",
+"posted": "2026-09-09"
+},
+"ashby:jobber:77ebef80-ac93-4e62-9e2e-675675a36897": {
+"company": "Jobber",
+"first_seen": "2026-12-14",
+"posted": "2026-11-19"
+},
 "ashby:propel:21faa4f1-6fff-4f93-8c6b-ced611e4e533": {
 "company": "Propel",
 "first_seen": "2026-11-22",
@@ -4177,5 +4187,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-14T22:30:29+00:00"
+"updated_at": "2026-12-14T22:31:01+00:00"
 }

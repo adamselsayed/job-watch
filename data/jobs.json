@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:30:28+00:00",
+  "generated_at": "2026-12-14T22:31:01+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1288,15 +1288,81 @@
       "matched": 3
     },
     {
-      "name": "ZZ Probe",
-      "ats": "probe",
-      "board": "probe",
-      "url": "https://example.com",
-      "fetched_at": "2026-12-14T22:30:28+00:00",
+      "name": "Jobber",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "ashby",
+      "board": "jobber",
+      "url": "https://jobs.ashbyhq.com/jobber",
+      "fetched_at": "2026-12-14T22:31:01+00:00",
+      "last_total": 40,
       "status": "ok",
       "error": null,
-      "total_jobs": 0,
-      "matched": 0
+      "total_jobs": 40,
+      "matched": 2
+    },
+    {
+      "name": "FieldPulse",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "rippling",
+      "board": "fieldpulse",
+      "url": "https://ats.rippling.com/fieldpulse/jobs",
+      "status": "never fetched"
+    },
+    {
+      "name": "Service Fusion",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "smartrecruiters",
+      "board": "servicefusion",
+      "url": "https://careers.smartrecruiters.com/servicefusion",
+      "status": "never fetched"
+    },
+    {
+      "name": "FieldEdge (Xplor)",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "smartrecruiters",
+      "board": "Xplor",
+      "url": "https://careers.smartrecruiters.com/Xplor",
+      "status": "never fetched"
+    },
+    {
+      "name": "mHelpDesk",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "smartrecruiters",
+      "board": "mhelpdesk",
+      "url": "https://careers.smartrecruiters.com/mhelpdesk",
+      "status": "never fetched"
+    },
+    {
+      "name": "EverCommerce (Kickserv)",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "phenom",
+      "board": "careers.evercommerce.com/us/en",
+      "url": "https://careers.evercommerce.com/us/en/search-results",
+      "status": "never fetched"
+    },
+    {
+      "name": "Workiz",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "manual",
+      "board": "workiz",
+      "url": "https://www.workiz.com/careers/",
+      "status": "never fetched"
+    },
+    {
+      "name": "Thryv",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "manual",
+      "board": "thryv",
+      "url": "https://www.thryv.com/careers",
+      "status": "never fetched"
+    },
+    {
+      "name": "ServiceM8",
+      "industry": "Home Services & Local Marketplaces",
+      "ats": "manual",
+      "board": "servicem8",
+      "url": "https://servicem8.com/careers",
+      "status": "never fetched"
     }
   ],
   "jobs": [
@@ -6489,6 +6555,27 @@
       "closed_at": null
     },
     {
+      "job_id": "77ebef80-ac93-4e62-9e2e-675675a36897",
+      "req_id": null,
+      "title": "Senior Product Manager, Customer Experience",
+      "location": "Remote",
+      "location_detail": "",
+      "department": "Product Management / Product Management",
+      "published_at": "2026-11-19T16:09:12.859+00:00",
+      "updated_at": null,
+      "url": "https://jobs.ashbyhq.com/jobber/77ebef80-ac93-4e62-9e2e-675675a36897",
+      "salary": null,
+      "us": null,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Jobber",
+      "key": "ashby:jobber:77ebef80-ac93-4e62-9e2e-675675a36897",
+      "first_seen": "2026-12-14T22:31:01+00:00",
+      "last_seen": "2026-12-14T22:31:01+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
       "job_id": "103520445312",
       "req_id": null,
       "title": "Group Product Manager, Vehicle Care",
@@ -10617,6 +10704,27 @@
       "key": "workday:maersk.wd3/Maersk_Careers:R196891",
       "first_seen": "2026-12-10T21:04:22+00:00",
       "last_seen": "2026-12-14T18:59:25+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "2b8ae7cc-d8df-4d4f-889c-a1cd9c533c9d",
+      "req_id": null,
+      "title": "Staff Product Manager, Fintech New Bets",
+      "location": "Remote",
+      "location_detail": "",
+      "department": "Product Management / Product Management",
+      "published_at": "2026-09-09T20:56:33.481+00:00",
+      "updated_at": null,
+      "url": "https://jobs.ashbyhq.com/jobber/2b8ae7cc-d8df-4d4f-889c-a1cd9c533c9d",
+      "salary": null,
+      "us": null,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "Jobber",
+      "key": "ashby:jobber:2b8ae7cc-d8df-4d4f-889c-a1cd9c533c9d",
+      "first_seen": "2026-12-14T22:31:01+00:00",
+      "last_seen": "2026-12-14T22:31:01+00:00",
       "status": "open",
       "closed_at": null
     },
