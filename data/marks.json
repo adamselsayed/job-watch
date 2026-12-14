@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:06:35.730Z",
+  "updated_at": "2026-12-14T23:50:08.627Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3600,6 +3600,12 @@
       "at": "2026-12-13T06:06:34.212Z",
       "title": "Product Manager (Cross-Border), Marketplace",
       "company": "JD Logistics"
+    },
+    "rippling:fieldpulse:efebb108-3d13-4024-803f-0b991c0c6c08": {
+      "status": "archived",
+      "at": "2026-12-14T23:50:07.098Z",
+      "title": "Product Manager",
+      "company": "FieldPulse"
     }
   },
   "groups": {
