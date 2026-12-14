@@ -646,3 +646,8 @@
   ats: phenom
   board: careers.pods.com/us/en
   url: https://careers.pods.com/us/en/search-results
+
+- name: ZZ Probe
+  ats: probe
+  board: probe
+  url: https://example.com

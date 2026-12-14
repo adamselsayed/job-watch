@@ -1725,9 +1725,63 @@ def fetch_sitemap(company):
     return out
 
 
+def fetch_probe(company):
+    """TEMP: try likely board names on common job-board systems for several companies."""
+    cands = {
+        "Jobber": ["jobber", "getjobber", "octopusinc"],
+        "Workiz": ["workiz", "workizinc"],
+        "FieldPulse": ["fieldpulse", "field-pulse"],
+        "Service Fusion": ["servicefusion", "service-fusion"],
+        "FieldEdge": ["fieldedge", "xplortechnologies", "xplor"],
+        "ServiceM8": ["servicem8"],
+        "Kickserv": ["kickserv"],
+        "mHelpDesk": ["mhelpdesk"],
+        "Thryv": ["thryv", "thryvinc"],
+    }
+    def tryj(u):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return json.loads(r.read().decode("utf-8", "replace"))
+        except Exception as e:      # noqa: BLE001
+            return None
+    def n(d, *keys):
+        if isinstance(d, list):
+            return len(d)
+        if isinstance(d, dict):
+            for k in keys:
+                if isinstance(d.get(k), list):
+                    return len(d[k])
+            if isinstance(d.get("totalFound"), int):
+                return d["totalFound"]
+        return None
+    out = {}
+    for co, toks in cands.items():
+        hits = {}
+        for t in toks:
+            checks = {
+                "greenhouse": (f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs", ("jobs",)),
+                "lever": (f"https://api.lever.co/v0/postings/{t}?mode=json", ()),
+                "ashby": (f"https://api.ashbyhq.com/posting-api/job-board/{t}", ("jobs",)),
+                "workable": (f"https://apply.workable.com/api/v1/widget/accounts/{t}", ("jobs",)),
+                "breezy": (f"https://{t}.breezy.hr/json", ()),
+                "bamboohr": (f"https://{t}.bamboohr.com/careers/list", ("result",)),
+                "rippling": (f"https://api.rippling.com/platform/api/ats/v1/board/{t}/jobs", ("items", "jobs", "results")),
+                "smartrecruiters": (f"https://api.smartrecruiters.com/v1/companies/{t}/postings", ("content",)),
+                "recruitee": (f"https://{t}.recruitee.com/api/offers", ("offers",)),
+            }
+            for sys_, (u, keys) in checks.items():
+                c = n(tryj(u), *keys)
+                if c is not None and (c > 0 or sys_ in ("greenhouse", "ashby", "workable")):
+                    hits[f"{sys_}:{t}"] = c
+        out[co] = hits
+    debug_dump(company, out)
+    return []
+
+
 ADAPTERS = {"sitemap": fetch_sitemap, "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "successfactors": fetch_successfactors, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "successfactors": fetch_successfactors, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
