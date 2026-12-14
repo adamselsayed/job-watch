@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:32:05+00:00",
+  "generated_at": "2026-12-14T22:32:23+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1345,7 +1345,12 @@
       "ats": "smartrecruiters",
       "board": "mhelpdesk",
       "url": "https://careers.smartrecruiters.com/mhelpdesk",
-      "status": "never fetched"
+      "fetched_at": "2026-12-14T22:32:23+00:00",
+      "last_total": 2,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 2,
+      "matched": 0
     },
     {
       "name": "EverCommerce (Kickserv)",
