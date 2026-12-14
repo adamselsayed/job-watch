@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:31:01+00:00",
+  "generated_at": "2026-12-14T22:31:20+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1306,7 +1306,12 @@
       "ats": "rippling",
       "board": "fieldpulse",
       "url": "https://ats.rippling.com/fieldpulse/jobs",
-      "status": "never fetched"
+      "fetched_at": "2026-12-14T22:31:20+00:00",
+      "last_total": 18,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 18,
+      "matched": 1
     },
     {
       "name": "Service Fusion",
@@ -1366,6 +1371,27 @@
     }
   ],
   "jobs": [
+    {
+      "job_id": "efebb108-3d13-4024-803f-0b991c0c6c08",
+      "req_id": null,
+      "title": "Product Manager",
+      "location": "Dallas, TX",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://ats.rippling.com/fieldpulse/jobs/efebb108-3d13-4024-803f-0b991c0c6c08",
+      "salary": null,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "FieldPulse",
+      "key": "rippling:fieldpulse:efebb108-3d13-4024-803f-0b991c0c6c08",
+      "first_seen": "2026-12-14T22:31:20+00:00",
+      "last_seen": "2026-12-14T22:31:20+00:00",
+      "status": "open",
+      "closed_at": null
+    },
     {
       "job_id": "532714",
       "req_id": "532714",
