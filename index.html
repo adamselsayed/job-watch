@@ -1877,6 +1877,18 @@
     }
     return 'none';
   }
+  // Where the GitHub run a pull started stands: 'running' | 'success' | 'failed' | 'unknown' (not visible yet,
+  // or the token can't read Actions).
+  async function serverPullState(since) {
+    try {
+      const r = await api('actions/workflows/pull.yml/runs?event=push&per_page=5', { cache: 'no-store' });
+      if (!r.ok) return 'unknown';
+      const runs = ((await r.json()).workflow_runs || []).filter(w => new Date(w.created_at) >= since);
+      if (!runs.length) return 'unknown';
+      if (runs.some(w => w.status !== 'completed')) return 'running';
+      return runs.some(w => w.conclusion === 'success') ? 'success' : 'failed';
+    } catch (_) { return 'unknown'; }
+  }
   async function readServerData() {
     const r = await api(`contents/${DATA_URL.replace(/^\.?\//, '')}?ref=main`, { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } });
     if (!r.ok) throw new Error(`GitHub ${r.status}`);
@@ -1895,7 +1907,7 @@
     const list = $('#pullList'); list.innerHTML = '';
     const rows = new Map(companies.map(c => { const li = pullRow(c); list.append(li); return [c.name, li]; }));
     const hint = $('#pullHint'); hint.hidden = true;
-    let done = 0, newTotal = 0, failed = 0;
+    let done = 0, newTotal = 0, failed = 0, timedOut = 0;
     const total = companies.length;
     const stop = pullStopCtl = new AbortController();
     const stopped = () => stop.signal.aborted;
@@ -1960,13 +1972,24 @@
       try { await requestServerPull(names); }
       catch (err) { for (const c of server) finish(rows.get(c.name), { status: 'err', msg: err.message }); return; }
       for (const c of server) setRow(rows.get(c.name), 'gh run', 'Running on GitHub…', null);
-      hint.hidden = false; hint.textContent = 'Workday, Phenom and Oracle boards are pulled by GitHub (usually 1–3 minutes). You can close this; results appear when it finishes.';
+      const started = Date.now();
+      const say = () => {
+        const m = Math.floor((Date.now() - started) / 60000);
+        hint.hidden = false;
+        hint.textContent = `Workday, Phenom and Oracle boards are pulled by GitHub and all report back together when its run ends (a few minutes for a handful, 30+ for all of them).${m ? ` Running for ${m} min.` : ''} You can close this; results appear when it finishes.`;
+      };
+      say();
       const pending = new Set(names);
       const known = new Map(server.map(c => [c.name, new Set(data.jobs.filter(j => j.company === c.name).map(j => j.key))]));
-      const deadline = Date.now() + 10 * 60000;
+      // Stay on "Running" for as long as GitHub really is running: the pull isn't finished until its run is.
+      const deadline = started + 90 * 60000;
+      let ended = null;                       // set once GitHub reports the run over
       while (pending.size && Date.now() < deadline && !stopped()) {
-        await wait(12000);
+        await wait(Date.now() - started < 3 * 60000 ? 12000 : 30000);
         if (stopped()) break;
+        say();
+        const state = await serverPullState(new Date(t0));
+        if (state === 'running') continue;    // results are committed only at the end, so nothing to read yet
         let fresh; try { fresh = await readServerData(); } catch (_) { continue; }
         for (const name of [...pending]) {
           const sc = fresh.companies.find(x => x.name === name);
@@ -1981,6 +2004,7 @@
           finish(rows.get(name), sc.status === 'ok' ? { status: 'ok', n } : { status: 'err', msg: (sc.error || 'error').slice(0, 80) });
         }
         if (!pending.size) render();
+        else if (state !== 'unknown') { ended = state; break; }   // the run is over and these never came back
       }
       if (stopped() && pending.size) {         // already sent: try to cancel the run on GitHub too
         let how = 'denied'; try { how = await cancelServerPull(new Date(t0)); } catch (_) {}
@@ -1991,8 +2015,17 @@
           : "GitHub had already started its part and your Sync token isn't allowed to cancel Actions runs, so that run will finish in the background. To let Stop cancel it too, give the token Actions read/write access.";
         sum(); return;
       }
-      for (const name of pending) { done++; setRow(rows.get(name), 'gh', 'Still running on GitHub', null); }
-      if (pending.size) { sum(); hint.textContent = 'GitHub is taking longer than usual. Results will be on the dashboard after the run finishes — refresh in a few minutes.'; }
+      if (!pending.size) { hint.hidden = true; return; }
+      if (ended) {                             // GitHub finished without fresh data for these
+        for (const name of pending) finish(rows.get(name), { status: 'err', msg: ended === 'failed' ? 'GitHub run failed' : 'no update from GitHub' });
+        hint.textContent = ended === 'failed' ? 'The GitHub run failed or was cancelled, so these boards were not updated. Check the Actions tab in the repo.'
+          : 'The GitHub run finished but did not update these boards.';
+        render(); return;
+      }
+      // Gave up watching: leave the rows still (no moving bar) and uncounted rather than calling them done.
+      timedOut = pending.size;
+      for (const name of pending) { const li = rows.get(name); setRow(li, 'skip', 'No answer yet', 0); li.querySelector('.st').title = 'GitHub had not reported back when the dashboard stopped watching'; }
+      sum(); hint.textContent = 'Stopped watching GitHub after 90 minutes. If its run finishes, the results will be on the dashboard after a refresh.';
     };
 
     try {
@@ -2002,8 +2035,8 @@
         if (!pullDlg.open) toast(`Pull stopped after ${done} of ${total} boards.`);
         return;
       }
-      $('#pullTitle').textContent = 'Pull finished';
-      if (!pullDlg.open) toast(`Pull finished: ${newTotal ? newTotal + ' new role' + (newTotal > 1 ? 's' : '') : 'nothing new'} across ${total} boards` + (failed ? `, ${failed} failed` : '') + '.');
+      $('#pullTitle').textContent = timedOut ? 'Pull incomplete' : 'Pull finished';
+      if (!pullDlg.open) toast(`Pull ${timedOut ? 'incomplete' : 'finished'}: ${newTotal ? newTotal + ' new role' + (newTotal > 1 ? 's' : '') : 'nothing new'} across ${done} boards` + (failed ? `, ${failed} failed` : '') + (timedOut ? `, ${timedOut} unanswered` : '') + '.');
     } finally { pullRun = null; if (pullStopCtl === stop) pullStopCtl = null; stopBtn.hidden = true; pullLabel('Pull all now'); btn.disabled = false; render(); }
   });
 
