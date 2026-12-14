@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:31:44+00:00",
+  "generated_at": "2026-12-14T22:32:05+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1332,7 +1332,12 @@
       "ats": "smartrecruiters",
       "board": "Xplor",
       "url": "https://careers.smartrecruiters.com/Xplor",
-      "status": "never fetched"
+      "fetched_at": "2026-12-14T22:32:05+00:00",
+      "last_total": 12,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 12,
+      "matched": 2
     },
     {
       "name": "mHelpDesk",
@@ -8312,6 +8317,48 @@
       "key": "ashby:serverobotics:d7cccd44-efa1-442b-8297-66e9a952ff87",
       "first_seen": "2026-11-06T14:00:14+00:00",
       "last_seen": "2026-12-14T05:56:13+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "744000159941074",
+      "req_id": "REF3670R",
+      "title": "Product Operations Leader",
+      "location": "Remote - Remote, OR, United States",
+      "location_detail": "",
+      "department": "",
+      "published_at": "2026-11-05T17:42:26.764Z",
+      "updated_at": null,
+      "url": "https://jobs.smartrecruiters.com/Xplor/744000159941074-product-operations-leader",
+      "salary": null,
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "FieldEdge (Xplor)",
+      "key": "smartrecruiters:Xplor:744000159941074",
+      "first_seen": "2026-12-14T22:32:05+00:00",
+      "last_seen": "2026-12-14T22:32:05+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "744000159941109",
+      "req_id": "REF3671N",
+      "title": "VP of Product ",
+      "location": "Remote - Remote, OR, United States",
+      "location_detail": "",
+      "department": "",
+      "published_at": "2026-11-05T17:42:05.353Z",
+      "updated_at": null,
+      "url": "https://jobs.smartrecruiters.com/Xplor/744000159941109-vp-of-product-",
+      "salary": null,
+      "us": true,
+      "remote": "remote",
+      "remote_confidence": "high",
+      "company": "FieldEdge (Xplor)",
+      "key": "smartrecruiters:Xplor:744000159941109",
+      "first_seen": "2026-12-14T22:32:05+00:00",
+      "last_seen": "2026-12-14T22:32:05+00:00",
       "status": "open",
       "closed_at": null
     },
