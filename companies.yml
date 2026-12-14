@@ -647,7 +647,56 @@
   board: careers.pods.com/us/en
   url: https://careers.pods.com/us/en/search-results
 
-- name: ZZ Probe
-  ats: probe
-  board: probe
-  url: https://example.com
+- name: Jobber
+  industry: Home Services & Local Marketplaces
+  ats: ashby
+  board: jobber
+  url: https://jobs.ashbyhq.com/jobber
+
+- name: FieldPulse
+  industry: Home Services & Local Marketplaces
+  ats: rippling
+  board: fieldpulse
+  url: https://ats.rippling.com/fieldpulse/jobs
+
+- name: Service Fusion
+  industry: Home Services & Local Marketplaces
+  ats: smartrecruiters
+  board: servicefusion
+  url: https://careers.smartrecruiters.com/servicefusion
+
+- name: FieldEdge (Xplor)
+  industry: Home Services & Local Marketplaces
+  ats: smartrecruiters
+  board: Xplor   # FieldEdge posts under its parent, Xplor Technologies
+  url: https://careers.smartrecruiters.com/Xplor
+
+- name: mHelpDesk
+  industry: Home Services & Local Marketplaces
+  ats: smartrecruiters
+  board: mhelpdesk
+  url: https://careers.smartrecruiters.com/mhelpdesk
+
+- name: EverCommerce (Kickserv)
+  industry: Home Services & Local Marketplaces
+  ats: phenom
+  board: careers.evercommerce.com/us/en   # Kickserv and mHelpDesk's parent; EverPro is its home-services group
+  url: https://careers.evercommerce.com/us/en/search-results
+
+- name: Workiz
+  industry: Home Services & Local Marketplaces
+  ats: manual   # hires through Comeet; product roles are in Tel Aviv
+  board: workiz
+  url: https://www.workiz.com/careers/
+
+- name: Thryv
+  industry: Home Services & Local Marketplaces
+  ats: manual   # careers site blocks automated reads
+  board: thryv
+  url: https://www.thryv.com/careers
+
+- name: ServiceM8
+  industry: Home Services & Local Marketplaces
+  ats: manual   # own careers page; hires in Australia
+  board: servicem8
+  url: https://servicem8.com/careers

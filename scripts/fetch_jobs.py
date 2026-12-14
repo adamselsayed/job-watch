@@ -1725,30 +1725,9 @@ def fetch_sitemap(company):
     return out
 
 
-def fetch_probe(company):
-    """TEMP: what runs careers.evercommerce.com."""
-    UA = {"User-Agent": _BROWSER_UA, "Accept": "*/*"}
-    out = {}
-    try:
-        with urllib.request.urlopen(urllib.request.Request("https://careers.evercommerce.com/", headers=UA), timeout=30) as r:
-            h = r.read().decode("utf-8", "replace"); out["final_url"] = r.geturl()
-        out["hits"] = sorted(set(re.findall(r'(greenhouse|lever\.co|ashbyhq|myworkdayjobs|smartrecruiters|icims|jobvite|rippling|workable|bamboohr|phenom|jibe|avature|successfactors|ultipro|ukg|paylocity|adp)[^"\'\s<>]{0,90}', h, re.I)))[:15]
-        out["head"] = h[:600]
-    except Exception as e:      # noqa: BLE001
-        out["err"] = str(e)
-    for t in ["evercommerce", "EverCommerce"]:
-        try:
-            with urllib.request.urlopen(urllib.request.Request(f"https://api.lever.co/v0/postings/{t}?mode=json", headers=UA), timeout=20) as r:
-                out[f"lever:{t}"] = len(json.loads(r.read()))
-        except Exception as e:      # noqa: BLE001
-            out[f"lever:{t}"] = str(e)[:40]
-    debug_dump(company, out)
-    return []
-
-
 ADAPTERS = {"sitemap": fetch_sitemap, "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
-            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "probe": fetch_probe, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "successfactors": fetch_successfactors, "unknown": fetch_unknown, "manual": lambda company: []}
+            "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "successfactors": fetch_successfactors, "unknown": fetch_unknown, "manual": lambda company: []}
 
 
 # --------------------------------------------------------------- filtering --
