@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:31:20+00:00",
+  "generated_at": "2026-12-14T22:31:44+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1319,7 +1319,12 @@
       "ats": "smartrecruiters",
       "board": "servicefusion",
       "url": "https://careers.smartrecruiters.com/servicefusion",
-      "status": "never fetched"
+      "fetched_at": "2026-12-14T22:31:44+00:00",
+      "last_total": 1,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 1,
+      "matched": 0
     },
     {
       "name": "FieldEdge (Xplor)",
