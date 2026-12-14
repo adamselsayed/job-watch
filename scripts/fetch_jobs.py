@@ -1726,55 +1726,33 @@ def fetch_sitemap(company):
 
 
 def fetch_probe(company):
-    """TEMP: try likely board names on common job-board systems for several companies."""
-    cands = {
-        "Jobber": ["jobber", "getjobber", "octopusinc"],
-        "Workiz": ["workiz", "workizinc"],
-        "FieldPulse": ["fieldpulse", "field-pulse"],
-        "Service Fusion": ["servicefusion", "service-fusion"],
-        "FieldEdge": ["fieldedge", "xplortechnologies", "xplor"],
-        "ServiceM8": ["servicem8"],
-        "Kickserv": ["kickserv"],
-        "mHelpDesk": ["mhelpdesk"],
-        "Thryv": ["thryv", "thryvinc"],
-    }
-    def tryj(u):
+    """TEMP: second pass for the field-service companies."""
+    UA = {"User-Agent": _BROWSER_UA, "Accept": "*/*"}
+    def get(u, js=True):
         try:
-            req = urllib.request.Request(u, headers={"User-Agent": _BROWSER_UA, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=25) as r:
-                return json.loads(r.read().decode("utf-8", "replace"))
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r:
+                t = r.read().decode("utf-8", "replace")
+            return json.loads(t) if js else t
         except Exception as e:      # noqa: BLE001
-            return None
-    def n(d, *keys):
-        if isinstance(d, list):
-            return len(d)
-        if isinstance(d, dict):
-            for k in keys:
-                if isinstance(d.get(k), list):
-                    return len(d[k])
-            if isinstance(d.get("totalFound"), int):
-                return d["totalFound"]
-        return None
+            return f"ERR {str(e)[:60]}"
     out = {}
-    for co, toks in cands.items():
-        hits = {}
-        for t in toks:
-            checks = {
-                "greenhouse": (f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs", ("jobs",)),
-                "lever": (f"https://api.lever.co/v0/postings/{t}?mode=json", ()),
-                "ashby": (f"https://api.ashbyhq.com/posting-api/job-board/{t}", ("jobs",)),
-                "workable": (f"https://apply.workable.com/api/v1/widget/accounts/{t}", ("jobs",)),
-                "breezy": (f"https://{t}.breezy.hr/json", ()),
-                "bamboohr": (f"https://{t}.bamboohr.com/careers/list", ("result",)),
-                "rippling": (f"https://api.rippling.com/platform/api/ats/v1/board/{t}/jobs", ("items", "jobs", "results")),
-                "smartrecruiters": (f"https://api.smartrecruiters.com/v1/companies/{t}/postings", ("content",)),
-                "recruitee": (f"https://{t}.recruitee.com/api/offers", ("offers",)),
-            }
-            for sys_, (u, keys) in checks.items():
-                c = n(tryj(u), *keys)
-                if c is not None and (c > 0 or sys_ in ("greenhouse", "ashby", "workable")):
-                    hits[f"{sys_}:{t}"] = c
-        out[co] = hits
+    for t in ["servicefusion", "mhelpdesk", "Xplor", "evercommerce", "EverCommerce", "thryv", "Thryv"]:
+        d = get(f"https://api.smartrecruiters.com/v1/companies/{t}/postings")
+        out[f"sr:{t}"] = [(p.get("name"), (p.get("company") or {}).get("name"), (p.get("location") or {}).get("city"), (p.get("location") or {}).get("country")) for p in (d.get("content") or [])][:6] if isinstance(d, dict) else d
+        if isinstance(d, dict): out[f"sr:{t}:total"] = d.get("totalFound")
+    for t in ["evercommerce", "kickserv"]:
+        d = get(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs")
+        out[f"gh:{t}"] = len(d.get("jobs", [])) if isinstance(d, dict) else d
+        d = get(f"https://api.lever.co/v0/postings/{t}?mode=json")
+        out[f"lever:{t}"] = len(d) if isinstance(d, list) else d
+    pats = r'(greenhouse|lever\.co|ashbyhq|myworkdayjobs|smartrecruiters|icims|comeet|jobvite|rippling|workable|bamboohr|breezy|paylocity|adp\.com|ultipro|ukg|dayforce|jazzhr|applytojob|recruitee|teamtailor|pinpoint|hirebridge)[^"\'\s<>]{0,90}'
+    for co, u in [("Workiz", "https://www.workiz.com/careers/"), ("Thryv", "https://corporate.thryv.com/careers/"),
+                  ("Kickserv", "https://www.kickserv.com/careers"), ("Service Fusion", "https://www.servicefusion.com/careers"),
+                  ("mHelpDesk", "https://www.mhelpdesk.com/careers/")]:
+        h = get(u, js=False)
+        out[f"page:{co}"] = sorted(set(re.findall(pats, h, re.I)))[:12] if not h.startswith("ERR") else h
+        if co == "Workiz" and not h.startswith("ERR"):
+            out["workiz:comeet"] = re.findall(r'comeet[^"\'<>]{0,200}', h)[:6]
     debug_dump(company, out)
     return []
 
