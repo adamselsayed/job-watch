@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:32:40+00:00",
+  "generated_at": "2026-12-14T23:16:19+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -838,7 +838,7 @@
       "ats": "greenhouse",
       "board": "outside",
       "url": "https://www.outsideinc.com/openings/",
-      "fetched_at": "2026-12-14T05:56:13+00:00",
+      "fetched_at": "2026-12-14T23:16:19+00:00",
       "last_total": 7,
       "status": "ok",
       "error": null,
@@ -1364,14 +1364,6 @@
       "error": null,
       "total_jobs": 70,
       "matched": 0
-    },
-    {
-      "name": "Workiz",
-      "industry": "Home Services & Local Marketplaces",
-      "ats": "manual",
-      "board": "workiz",
-      "url": "https://www.workiz.com/careers/",
-      "status": "never fetched"
     },
     {
       "name": "Thryv",
@@ -2039,7 +2031,7 @@
       "company": "Outside",
       "key": "greenhouse:outside:5500373008",
       "first_seen": "2026-12-11T07:50:30+00:00",
-      "last_seen": "2026-12-14T05:56:13+00:00",
+      "last_seen": "2026-12-14T23:16:19+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -9967,7 +9959,7 @@
       "company": "Outside",
       "key": "greenhouse:outside:5425061008",
       "first_seen": "2026-12-04T06:29:50+00:00",
-      "last_seen": "2026-12-14T05:56:13+00:00",
+      "last_seen": "2026-12-14T23:16:19+00:00",
       "status": "open",
       "closed_at": null
     },
