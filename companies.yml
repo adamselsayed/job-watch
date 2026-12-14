@@ -683,12 +683,6 @@
   board: careers.evercommerce.com/us/en   # Kickserv and mHelpDesk's parent; EverPro is its home-services group
   url: https://careers.evercommerce.com/us/en/search-results
 
-- name: Workiz
-  industry: Home Services & Local Marketplaces
-  ats: manual   # hires through Comeet; product roles are in Tel Aviv
-  board: workiz
-  url: https://www.workiz.com/careers/
-
 - name: Thryv
   industry: Home Services & Local Marketplaces
   ats: manual   # careers site blocks automated reads
