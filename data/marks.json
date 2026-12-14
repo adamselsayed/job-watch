@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:50:08.627Z",
+  "updated_at": "2026-12-14T23:50:13.388Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3606,6 +3606,12 @@
       "at": "2026-12-14T23:50:07.098Z",
       "title": "Product Manager",
       "company": "FieldPulse"
+    },
+    "ashby:jobber:2b8ae7cc-d8df-4d4f-889c-a1cd9c533c9d": {
+      "status": "archived",
+      "at": "2026-12-14T23:50:11.870Z",
+      "title": "Staff Product Manager, Fintech New Bets",
+      "company": "Jobber"
     }
   },
   "groups": {
