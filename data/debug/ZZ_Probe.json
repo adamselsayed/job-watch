@@ -1,0 +1,24 @@
+{
+ "Jobber": {
+  "ashby:jobber": 40,
+  "workable:jobber": 0
+ },
+ "Workiz": {},
+ "FieldPulse": {
+  "rippling:fieldpulse": 18
+ },
+ "Service Fusion": {
+  "smartrecruiters:servicefusion": 1
+ },
+ "FieldEdge": {
+  "workable:fieldedge": 0,
+  "workable:xplor": 0,
+  "smartrecruiters:xplor": 12
+ },
+ "ServiceM8": {},
+ "Kickserv": {},
+ "mHelpDesk": {
+  "smartrecruiters:mhelpdesk": 2
+ },
+ "Thryv": {}
+}
