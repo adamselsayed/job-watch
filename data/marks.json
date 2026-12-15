@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:17:13.810Z",
+  "updated_at": "2026-12-15T18:18:05.966Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3653,6 +3653,12 @@
       "status": "archived",
       "at": "2026-12-15T18:17:12.289Z",
       "title": "Senior Director, Product Management (Cisco Cloud Control)",
+      "company": "Cisco"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2033071EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-15T18:18:04.442Z",
+      "title": "Director, Product Management (Cisco Cloud Control)",
       "company": "Cisco"
     }
   },
