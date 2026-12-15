@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:23:28.520Z",
+  "updated_at": "2026-12-15T19:23:32.806Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4202,19 +4202,12 @@
       "stage": "pursuing"
     },
     "avature:jobs.siemens.com/en_US/externaljobs:532714": {
-      "at": "2026-12-15T19:23:26.987Z",
-      "added": "2026-12-15T19:23:26.987000",
-      "pos": 19,
-      "title": "Teamcenter Quality Product Architect - REMOTE",
-      "company": "Siemens",
-      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532714",
-      "location": "Livonia, Michigan, United States of America",
-      "work": "remote",
-      "min": 110900,
-      "max": 221800,
-      "bonusPct": null,
-      "equity": null,
-      "vestYears": 4
+      "removed": true,
+      "at": "2026-12-15T19:23:31.267Z"
+    },
+    "talentbrew:jobs.bd.com/en:104607067696": {
+      "removed": true,
+      "at": "2026-12-15T19:23:30.250Z"
     }
   }
 }
