@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:37:54.802Z",
+  "updated_at": "2026-12-15T22:38:01.310Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3702,6 +3702,12 @@
       "at": "2026-12-15T22:37:53.263Z",
       "title": "Senior Product Success Architect",
       "company": "ServiceNow"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2033552EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-15T22:37:59.771Z",
+      "title": "Product Manager, AI Defense – Federal Classified Cloud (Remote)",
+      "company": "Cisco"
     }
   },
   "groups": {
