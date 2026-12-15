@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:07:14.578Z",
+  "updated_at": "2026-12-15T18:16:59.413Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3636,6 +3636,12 @@
       "at": "2026-12-15T18:07:13.057Z",
       "title": "Senior Technical Product Manager, Order Management & Distribution",
       "company": "Scout Motors"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109290EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-15T18:16:57.889Z",
+      "title": "Lead Director, Product Enablement",
+      "company": "CVS Health"
     }
   },
   "groups": {
