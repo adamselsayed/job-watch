@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:23:55.647Z",
+  "updated_at": "2026-12-15T19:24:41.821Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3665,6 +3665,12 @@
       "status": "archived",
       "at": "2026-12-15T19:23:54.505Z",
       "title": "Program Manager, Product Security",
+      "company": "BD"
+    },
+    "talentbrew:jobs.bd.com/en:104623448048": {
+      "status": "archived",
+      "at": "2026-12-15T19:24:40.284Z",
+      "title": "Sr Staff R&D Product Development Lead",
       "company": "BD"
     }
   },
