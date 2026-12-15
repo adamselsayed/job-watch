@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:38:28.008Z",
+  "updated_at": "2026-12-15T22:38:42.489Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3720,6 +3720,12 @@
       "at": "2026-12-15T22:38:26.484Z",
       "title": "Distributor Account Manager - Low/Medium Voltage Products",
       "company": "Siemens"
+    },
+    "workday:mpc.wd1/MPCCareers:00025679": {
+      "status": "archived",
+      "at": "2026-12-15T22:38:40.950Z",
+      "title": "Senior Fundamental Trading Analyst (Clean Products and Renewables)",
+      "company": "Marathon Petroleum"
     }
   },
   "groups": {
