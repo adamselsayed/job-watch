@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:22:26.394Z",
+  "updated_at": "2026-12-15T19:22:30.770Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4047,7 +4047,7 @@
       "at": "2026-12-03T07:56:45.253Z"
     },
     "ashby:rivianvw.tech:05f82a54-7e35-436b-8438-afd55ad4f6f4": {
-      "at": "2026-12-11T19:43:24.000Z",
+      "at": "2026-12-15T19:22:29.268Z",
       "added": "2026-12-03T20:02:29.063000",
       "pos": 3,
       "title": "Sr. Product Manager, Mapping",
@@ -4060,7 +4060,7 @@
       "bonusPct": 0,
       "equity": 120000,
       "vestYears": 4,
-      "stage": "pursuing",
+      "stage": "interview",
       "est": {
         "bonus": true,
         "equity": true,
