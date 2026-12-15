@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:06:58.772Z",
+  "updated_at": "2026-12-15T18:07:14.578Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3624,6 +3624,18 @@
       "at": "2026-12-15T18:06:57.249Z",
       "title": "Product Manager III",
       "company": "Kaiser Permanente"
+    },
+    "eightfold:careers.deere.com:137484867850": {
+      "status": "archived",
+      "at": "2026-12-15T18:07:12.115Z",
+      "title": "Product Consultant - Large Earthmoving Products (Excavators)",
+      "company": "John Deere"
+    },
+    "greenhouse:scoutmotors:5326108007": {
+      "status": "archived",
+      "at": "2026-12-15T18:07:13.057Z",
+      "title": "Senior Technical Product Manager, Order Management & Distribution",
+      "company": "Scout Motors"
     }
   },
   "groups": {
