@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:18:05.966Z",
+  "updated_at": "2026-12-15T19:22:02.438Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4202,6 +4202,21 @@
         "note": "guess: no Levels.fyi data for Slate; private startup (paper equity), no cash bonus assumed",
         "at": "2026-12-11T19:43:24.000Z"
       }
+    },
+    "talentbrew:www.kaiserpermanentejobs.org/en:104633315408": {
+      "at": "2026-12-15T19:22:00.898Z",
+      "added": "2026-12-15T19:22:00.898000",
+      "pos": 19,
+      "title": "Nurse Call Product Manager",
+      "company": "Kaiser Permanente",
+      "url": "https://www.kaiserpermanentejobs.org/en/job/walnut-creek/nurse-call-product-manager/641/104633315408",
+      "location": "Walnut Creek, CA, US",
+      "work": "remote",
+      "min": 170000,
+      "max": 219890,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   }
 }
