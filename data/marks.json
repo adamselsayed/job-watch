@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:37:49.906Z",
+  "updated_at": "2026-12-15T22:37:54.802Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3696,6 +3696,12 @@
       "at": "2026-12-15T22:37:48.366Z",
       "title": "Lead Director Digital Product for Aetna",
       "company": "CVS Health"
+    },
+    "sitemap:careers.servicenow.com:jbr0002683": {
+      "status": "archived",
+      "at": "2026-12-15T22:37:53.263Z",
+      "title": "Senior Product Success Architect",
+      "company": "ServiceNow"
     }
   },
   "groups": {
