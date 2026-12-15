@@ -31,6 +31,11 @@
 "first_seen": "2026-12-04",
 "posted": "2026-08-21"
 },
+"ashby:aurora-operations-inc:ea8dc9fa-78aa-4db2-887a-497454419151": {
+"company": "Aurora",
+"first_seen": "2026-12-15",
+"posted": "2026-12-08"
+},
 "ashby:cognition:09006ded-b59f-4967-aec4-62b54f0ee787": {
 "company": "Cognition",
 "first_seen": "2026-12-03",
@@ -145,6 +150,11 @@
 "company": "John Deere",
 "first_seen": "2026-12-03",
 "posted": "2026-12-03"
+},
+"eightfold:careers.deere.com:137484867850": {
+"company": "John Deere",
+"first_seen": "2026-12-15",
+"posted": "2026-12-14"
 },
 "greenhouse:ayahealthcare:8055580": {
 "company": "Aya Healthcare",
@@ -580,6 +590,11 @@
 "company": "Scout Motors",
 "first_seen": "2026-11-09",
 "posted": "2026-10-30"
+},
+"greenhouse:scoutmotors:5326108007": {
+"company": "Scout Motors",
+"first_seen": "2026-12-15",
+"posted": "2026-12-14"
 },
 "greenhouse:smartsheet:7684865": {
 "company": "Smartsheet",
@@ -1556,6 +1571,16 @@
 "first_seen": "2026-12-09",
 "posted": "2026-12-09"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2033071EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-15",
+"posted": "2026-12-14"
+},
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2033072EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-15",
+"posted": "2026-12-14"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2033552EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-12-13",
@@ -1806,6 +1831,11 @@
 "first_seen": "2026-12-09",
 "posted": "2026-12-09"
 },
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109290EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-15",
+"posted": "2026-12-14"
+},
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109415EXTERNALENUS": {
 "company": "CVS Health",
 "first_seen": "2026-12-04",
@@ -1845,6 +1875,11 @@
 "company": "CVS Health",
 "first_seen": "2026-12-09",
 "posted": "2026-12-09"
+},
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1117369EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-15",
+"posted": "2026-12-14"
 },
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1118574EXTERNALENUS": {
 "company": "CVS Health",
@@ -2826,6 +2861,16 @@
 "first_seen": "2026-12-10",
 "posted": "2026-12-10"
 },
+"talentbrew:jobs.bd.com/en:104607067696": {
+"company": "BD",
+"first_seen": "2026-12-15",
+"posted": "2026-12-14"
+},
+"talentbrew:jobs.bd.com/en:104623448048": {
+"company": "BD",
+"first_seen": "2026-12-15",
+"posted": "2026-12-14"
+},
 "talentbrew:jobs.bd.com/en:97521822000": {
 "company": "BD",
 "first_seen": "2026-11-11",
@@ -3421,6 +3466,16 @@
 "first_seen": "2026-12-10",
 "posted": "2026-12-10"
 },
+"talentbrew:www.kaiserpermanentejobs.org/en:104619640864": {
+"company": "Kaiser Permanente",
+"first_seen": "2026-12-15",
+"posted": "2026-12-15"
+},
+"talentbrew:www.kaiserpermanentejobs.org/en:104633315408": {
+"company": "Kaiser Permanente",
+"first_seen": "2026-12-15",
+"posted": "2026-12-15"
+},
 "talentbrew:www.kaiserpermanentejobs.org/en:90303339072": {
 "company": "Kaiser Permanente",
 "first_seen": "2026-12-09",
@@ -3510,6 +3565,11 @@
 "company": "AMN Healthcare",
 "first_seen": "2026-11-01",
 "posted": "2026-09-29"
+},
+"workday:amn.wd1/AMN_Careers:Req24051": {
+"company": "AMN Healthcare",
+"first_seen": "2026-12-15",
+"posted": "2026-12-15"
 },
 "workday:chghealthcare.wd1/External:JR104409": {
 "company": "CHG Healthcare",
@@ -3746,10 +3806,20 @@
 "first_seen": "2026-12-10",
 "posted": "2026-09-10"
 },
+"workday:maersk.wd3/Maersk_Careers:R200804": {
+"company": "Maersk",
+"first_seen": "2026-12-10",
+"posted": "2026-11-06"
+},
 "workday:mpc.wd1/MPCCareers:00024770": {
 "company": "Marathon Petroleum",
 "first_seen": "2026-12-10",
 "posted": "2026-11-24"
+},
+"workday:mpc.wd1/MPCCareers:00025651": {
+"company": "Marathon Petroleum",
+"first_seen": "2026-12-10",
+"posted": "2026-12-10"
 },
 "workday:mpc.wd1/MPCCareers:00025679": {
 "company": "Marathon Petroleum",
@@ -4197,5 +4267,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-14T23:16:19+00:00"
+"updated_at": "2026-12-15T17:42:29+00:00"
 }
