@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:16:59.413Z",
+  "updated_at": "2026-12-15T18:17:03.456Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3642,6 +3642,12 @@
       "at": "2026-12-15T18:16:57.889Z",
       "title": "Lead Director, Product Enablement",
       "company": "CVS Health"
+    },
+    "ashby:aurora-operations-inc:ea8dc9fa-78aa-4db2-887a-497454419151": {
+      "status": "archived",
+      "at": "2026-12-15T18:17:01.935Z",
+      "title": "Senior Product Operations Manager",
+      "company": "Aurora"
     }
   },
   "groups": {
