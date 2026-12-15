@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:25:36.890Z",
+  "updated_at": "2026-12-15T19:25:49.469Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3820,8 +3820,19 @@
       "stage": "pursuing"
     },
     "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026143821EXTERNALENUS": {
-      "removed": true,
-      "at": "2026-12-15T19:22:24.893Z"
+      "at": "2026-12-15T19:25:47.929Z",
+      "added": "2026-12-15T19:25:47.929000",
+      "pos": 19,
+      "title": "Director, Product",
+      "company": "AutoNation",
+      "url": "https://careers.autonation.com/us/en/job/AUMAIHUSJR2026143821EXTERNALENUS/Director-Product",
+      "location": "Remote-FL, Florida, United States of America",
+      "work": "remote",
+      "min": 193000,
+      "max": 257888,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     },
     "phenom:www.jobs-ups.com/us/en:UPBUPSGLOBALR26034745EXTERNALENUS": {
       "removed": true,
