@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:22:30.770Z",
+  "updated_at": "2026-12-15T19:22:50.710Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4186,7 +4186,7 @@
       }
     },
     "talentbrew:www.kaiserpermanentejobs.org/en:104633315408": {
-      "at": "2026-12-15T19:22:00.898Z",
+      "at": "2026-12-15T19:22:49.209Z",
       "added": "2026-12-15T19:22:00.898000",
       "pos": 19,
       "title": "Nurse Call Product Manager",
@@ -4198,7 +4198,8 @@
       "max": 219890,
       "bonusPct": null,
       "equity": null,
-      "vestYears": 4
+      "vestYears": 4,
+      "stage": "pursuing"
     }
   }
 }
