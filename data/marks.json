@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:22:02.438Z",
+  "updated_at": "2026-12-15T19:22:26.394Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3790,26 +3790,8 @@
       "stage": "discussion"
     },
     "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026143821EXTERNALENUS": {
-      "at": "2026-12-11T19:27:38.580Z",
-      "added": "2026-11-21T02:24:49.875000",
-      "title": "Director, Product",
-      "company": "AutoNation",
-      "url": "https://careers.autonation.com/us/en/job/AUMAIHUSJR2026143821EXTERNALENUS/Director-Product",
-      "location": "Remote-CA, California, United States of America",
-      "work": "remote",
-      "min": 193000,
-      "max": 243000,
-      "bonusPct": 20,
-      "equity": 100000,
-      "vestYears": 4,
-      "pos": 2,
-      "est": {
-        "bonus": true,
-        "equity": true,
-        "note": "guess from one Levels.fyi submission",
-        "at": "2026-11-22T06:05:05.877Z"
-      },
-      "stage": "pursuing"
+      "removed": true,
+      "at": "2026-12-15T19:22:24.893Z"
     },
     "phenom:www.jobs-ups.com/us/en:UPBUPSGLOBALR26034745EXTERNALENUS": {
       "removed": true,
