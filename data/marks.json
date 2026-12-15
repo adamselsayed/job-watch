@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:22:50.710Z",
+  "updated_at": "2026-12-15T19:22:55.369Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3768,7 +3768,7 @@
       "at": "2026-12-11T07:31:58.587Z"
     },
     "talentbrew:jobs.bd.com/en:103567025056": {
-      "at": "2026-12-11T19:37:42.866Z",
+      "at": "2026-12-15T19:22:53.867Z",
       "added": "2026-11-21T02:24:27.338000",
       "title": "Associate Director, Lead Product Manager",
       "company": "BD",
@@ -3780,7 +3780,7 @@
       "bonusPct": 15,
       "equity": 80000,
       "vestYears": 4,
-      "pos": 4,
+      "pos": 3,
       "est": {
         "bonus": true,
         "equity": true,
@@ -4047,9 +4047,9 @@
       "at": "2026-12-03T07:56:45.253Z"
     },
     "ashby:rivianvw.tech:05f82a54-7e35-436b-8438-afd55ad4f6f4": {
-      "at": "2026-12-15T19:22:29.268Z",
+      "at": "2026-12-15T19:22:53.867Z",
       "added": "2026-12-03T20:02:29.063000",
-      "pos": 3,
+      "pos": 2,
       "title": "Sr. Product Manager, Mapping",
       "company": "Rivian & VW Group Technologies",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/05f82a54-7e35-436b-8438-afd55ad4f6f4",
@@ -4186,9 +4186,9 @@
       }
     },
     "talentbrew:www.kaiserpermanentejobs.org/en:104633315408": {
-      "at": "2026-12-15T19:22:49.209Z",
+      "at": "2026-12-15T19:22:53.867Z",
       "added": "2026-12-15T19:22:00.898000",
-      "pos": 19,
+      "pos": 4,
       "title": "Nurse Call Product Manager",
       "company": "Kaiser Permanente",
       "url": "https://www.kaiserpermanentejobs.org/en/job/walnut-creek/nurse-call-product-manager/641/104633315408",
