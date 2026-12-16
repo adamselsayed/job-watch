@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:14:27.904Z",
+  "updated_at": "2026-12-16T19:11:25.884Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3762,6 +3762,12 @@
       "at": "2026-12-15T22:40:20.730Z",
       "title": "Executive Director, Product Leader - Grievance & Appeals",
       "company": "CVS Health"
+    },
+    "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2031485": {
+      "status": "archived",
+      "at": "2026-12-16T19:11:24.345Z",
+      "title": "CUDA Python Technical Product Manager",
+      "company": "NVIDIA"
     }
   },
   "groups": {
