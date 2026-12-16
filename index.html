@@ -1969,6 +1969,9 @@
       await wait(4000);
       if (stopped()) { for (const c of server) markStopped(rows.get(c.name), 'Stopped (not sent)'); return; }
       const t0 = Date.now() - 5000;           // small allowance for clock differences
+      // A board delivered by a pull that started up to 5 minutes before this press counts as answered: pull.yml
+      // skips re-fetching those (same window, FRESH_MIN there), so a repeated press doesn't redo a long run.
+      const FRESH_MS = 5 * 60000;
       try { await requestServerPull(names); }
       catch (err) { for (const c of server) finish(rows.get(c.name), { status: 'err', msg: err.message }); return; }
       for (const c of server) setRow(rows.get(c.name), 'gh run', 'Running on GitHub…', null);
@@ -1993,7 +1996,7 @@
         let fresh; try { fresh = await readServerData(); } catch (_) { continue; }
         for (const name of [...pending]) {
           const sc = fresh.companies.find(x => x.name === name);
-          if (!sc || !sc.fetched_at || new Date(sc.fetched_at) < t0) continue;
+          if (!sc || !sc.fetched_at || new Date(sc.fetched_at) < t0 - FRESH_MS) continue;
           pending.delete(name);
           // swap this company's snapshot rows for the fresh ones
           const idx = data.companies.findIndex(x => x.name === name);

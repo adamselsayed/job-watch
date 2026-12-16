@@ -19,6 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Branch tip, not the commit that queued this run: a pull that waited behind another one must start
+          # from that one's results, or both rewrite data/jobs.json and the push below ends in a rebase conflict.
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
@@ -28,7 +32,30 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, subprocess, sys
-          names = json.load(open("data/pull-request.json")).get("companies") or []
+          from datetime import datetime, timedelta
+          req = json.load(open("data/pull-request.json"))
+          names = req.get("companies") or []
+
+          # A board that a pull started within FRESH_MIN minutes before this request (or after it) has already
+          # delivered is not fetched again: pressing "Pull now" twice must not redo a 40-minute run.
+          # index.html (viaGitHub) accepts the same window; keep the two in step.
+          FRESH_MIN = 5
+          def when(s):
+              try:
+                  return datetime.fromisoformat((s or "").replace("Z", "+00:00"))
+              except ValueError:
+                  return None
+          asked = when(req.get("requested_at"))
+          try:
+              have = {c["name"]: when(c.get("fetched_at")) for c in json.load(open("data/jobs.json")).get("companies", [])}
+          except (OSError, ValueError):
+              have = {}
+          def fresh(n):
+              return bool(asked and have.get(n) and have[n] >= asked - timedelta(minutes=FRESH_MIN))
+          skip = [n for n in names if fresh(n)]
+          names = [n for n in names if not fresh(n)]
+          if skip:
+              print(f"Already pulled for this request ({len(skip)}):", ", ".join(skip))
           print("Pulling:", ", ".join(names) or "(none)")
           if names:
               sys.exit(subprocess.call([sys.executable, "scripts/fetch_jobs.py", *names]))
