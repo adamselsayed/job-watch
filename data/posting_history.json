@@ -371,6 +371,11 @@
 "first_seen": "2026-12-13",
 "posted": "2026-12-11"
 },
+"greenhouse:housecall:6293492004": {
+"company": "Housecall Pro",
+"first_seen": "2026-12-16",
+"posted": "2026-12-15"
+},
 "greenhouse:komodohealth:8599153002": {
 "company": "Komodo Health",
 "first_seen": "2026-10-30",
@@ -400,6 +405,16 @@
 "company": "Life360",
 "first_seen": "2026-11-11",
 "posted": "2026-11-10"
+},
+"greenhouse:life360:8987537002": {
+"company": "Life360",
+"first_seen": "2026-12-16",
+"posted": "2026-12-15"
+},
+"greenhouse:life360:8989216002": {
+"company": "Life360",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
 },
 "greenhouse:nextdoor:8142001": {
 "company": "Nextdoor",
@@ -596,6 +611,11 @@
 "first_seen": "2026-12-15",
 "posted": "2026-12-14"
 },
+"greenhouse:scoutmotors:5327285007": {
+"company": "Scout Motors",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
+},
 "greenhouse:smartsheet:7684865": {
 "company": "Smartsheet",
 "first_seen": "2026-10-30",
@@ -705,6 +725,11 @@
 "company": "Toast",
 "first_seen": "2026-12-04",
 "posted": "2026-12-04"
+},
+"greenhouse:toast:8494814": {
+"company": "Toast",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
 },
 "jibe:careers.garmin.com:17233": {
 "company": "Garmin",
@@ -1586,6 +1611,11 @@
 "first_seen": "2026-12-13",
 "posted": "2026-12-11"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2034782EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
+},
 "phenom:careers.dhl.com/global/en:DPDHGLOBAL11171665ENGLOBALEXTERNALTALENTREEF": {
 "company": "DHL",
 "first_seen": "2026-12-10",
@@ -1705,6 +1735,16 @@
 "company": "Siemens Healthineers",
 "first_seen": "2026-12-09",
 "posted": "2026-12-08"
+},
+"phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR32560EXTERNALENGLOBAL": {
+"company": "Siemens Healthineers",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
+},
+"phenom:careers.siemens-healthineers.com/global/en:SHDSHWUSR32581EXTERNALENGLOBAL": {
+"company": "Siemens Healthineers",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
 },
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR0851827EXTERNALENUS": {
 "company": "CVS Health",
@@ -2175,6 +2215,11 @@
 "company": "ServiceNow",
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
+},
+"sitemap:careers.servicenow.com:jbr0005534": {
+"company": "ServiceNow",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
 },
 "smartrecruiters:Carecom1:3743990015782736": {
 "company": "Care.com",
@@ -3466,6 +3511,11 @@
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
 },
+"talentbrew:www.careers.ford.com/en:104689263856": {
+"company": "Ford",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
+},
 "talentbrew:www.careers.ford.com/en:98847422048": {
 "company": "Ford",
 "first_seen": "2026-11-05",
@@ -3556,6 +3606,11 @@
 "first_seen": "2026-12-03",
 "posted": "2026-12-02"
 },
+"workable:lawnstarter:2324B1AA3B": {
+"company": "LawnStarter",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
+},
 "workable:lawnstarter:2C5975F13F": {
 "company": "LawnStarter",
 "first_seen": "2026-11-17",
@@ -3565,6 +3620,11 @@
 "company": "LawnStarter",
 "first_seen": "2026-11-09",
 "posted": "2026-10-30"
+},
+"workable:lawnstarter:495DAF04AD": {
+"company": "LawnStarter",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
 },
 "workable:lawnstarter:53FE014BF5": {
 "company": "LawnStarter",
@@ -3601,6 +3661,11 @@
 "first_seen": "2026-11-09",
 "posted": "2026-10-28"
 },
+"workable:lawnstarter:9AEF99D11C": {
+"company": "LawnStarter",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
+},
 "workable:lawnstarter:B4A7D23738": {
 "company": "LawnStarter",
 "first_seen": "2026-11-17",
@@ -3615,6 +3680,11 @@
 "company": "LawnStarter",
 "first_seen": "2026-11-12",
 "posted": "2026-11-11"
+},
+"workable:lawnstarter:E5306D30C0": {
+"company": "LawnStarter",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
 },
 "workday:amn.wd1/AMN_Careers:Req23778": {
 "company": "AMN Healthcare",
@@ -3791,6 +3861,11 @@
 "first_seen": "2026-10-30",
 "posted": "2026-10-20"
 },
+"workday:hitachi.wd1/hitachi:R0142331": {
+"company": "Hitachi",
+"first_seen": "2026-12-16",
+"posted": "2026-12-15"
+},
 "workday:hitachi.wd1/hitachi:R0143453": {
 "company": "Hitachi",
 "first_seen": "2026-11-08",
@@ -3860,6 +3935,11 @@
 "company": "Maersk",
 "first_seen": "2026-12-10",
 "posted": "2026-09-10"
+},
+"workday:maersk.wd3/Maersk_Careers:R196907": {
+"company": "Maersk",
+"first_seen": "2026-12-10",
+"posted": "2026-11-20"
 },
 "workday:maersk.wd3/Maersk_Careers:R200804": {
 "company": "Maersk",
@@ -4322,5 +4402,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-16T18:56:37+00:00"
+"updated_at": "2026-12-16T23:19:45+00:00"
 }
