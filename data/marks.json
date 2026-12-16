@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:11:58.714Z",
+  "updated_at": "2026-12-16T19:12:54.230Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3780,6 +3780,12 @@
       "at": "2026-12-16T19:11:57.179Z",
       "title": "Healthcare Technology Software Product Manager",
       "company": "Kaiser Permanente"
+    },
+    "workday:hitachi.wd1/hitachi:R0142331": {
+      "status": "archived",
+      "at": "2026-12-16T19:12:52.691Z",
+      "title": "Regional Product Manager",
+      "company": "Hitachi"
     }
   },
   "groups": {
