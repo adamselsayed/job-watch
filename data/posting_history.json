@@ -2141,6 +2141,11 @@
 "first_seen": "2026-12-07",
 "posted": "2026-12-07"
 },
+"sitemap:careers.servicenow.com:jbr0005002": {
+"company": "ServiceNow",
+"first_seen": "2026-12-16",
+"posted": "2026-12-15"
+},
 "smartrecruiters:Carecom1:3743990015782736": {
 "company": "Care.com",
 "first_seen": "2026-11-01",
@@ -2871,6 +2876,11 @@
 "first_seen": "2026-12-15",
 "posted": "2026-12-14"
 },
+"talentbrew:jobs.bd.com/en:104645546528": {
+"company": "BD",
+"first_seen": "2026-12-16",
+"posted": "2026-12-15"
+},
 "talentbrew:jobs.bd.com/en:97521822000": {
 "company": "BD",
 "first_seen": "2026-11-11",
@@ -3421,6 +3431,11 @@
 "first_seen": "2026-12-03",
 "posted": "2026-12-03"
 },
+"talentbrew:www.careers.ford.com/en:104651786528": {
+"company": "Ford",
+"first_seen": "2026-12-16",
+"posted": "2026-12-15"
+},
 "talentbrew:www.careers.ford.com/en:98847422048": {
 "company": "Ford",
 "first_seen": "2026-11-05",
@@ -3474,6 +3489,11 @@
 "talentbrew:www.kaiserpermanentejobs.org/en:104633315408": {
 "company": "Kaiser Permanente",
 "first_seen": "2026-12-15",
+"posted": "2026-12-15"
+},
+"talentbrew:www.kaiserpermanentejobs.org/en:104655340768": {
+"company": "Kaiser Permanente",
+"first_seen": "2026-12-16",
 "posted": "2026-12-15"
 },
 "talentbrew:www.kaiserpermanentejobs.org/en:90303339072": {
@@ -4267,5 +4287,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-15T17:42:29+00:00"
+"updated_at": "2026-12-16T00:49:36+00:00"
 }
