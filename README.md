@@ -60,6 +60,9 @@ progress window: board requests in flight are aborted and nothing half-read is a
 GitHub pulls are sent after a 4-second grace, so a stop inside that window sends nothing; after that,
 Stop also tries to cancel the Actions run (the Sync token needs Actions read/write for that).
 
+Pressing it again while GitHub is still working is safe: the second run waits its turn, starts from the first
+one's results, and skips any board that a pull started in the 5 minutes before the press has already delivered.
+
 ## Privacy mode
 
 The eye button in the header opens a small menu with three choices: **Show everything**, **Hide pay only**
