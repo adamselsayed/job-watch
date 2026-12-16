@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:11:25.884Z",
+  "updated_at": "2026-12-16T19:11:41.858Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3768,6 +3768,12 @@
       "at": "2026-12-16T19:11:24.345Z",
       "title": "CUDA Python Technical Product Manager",
       "company": "NVIDIA"
+    },
+    "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1089187EXTERNALENUS": {
+      "status": "archived",
+      "at": "2026-12-16T19:11:40.320Z",
+      "title": "Senior Analyst, Product Development",
+      "company": "CVS Health"
     }
   },
   "groups": {
