@@ -402,7 +402,40 @@
   #cmpOpen b { position: absolute; top: -6px; right: -7px; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 999px; display: grid; place-items: center;
     font: 700 11px/1 "Instrument Sans", sans-serif; font-variant-numeric: tabular-nums; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
   #cmpOpen.has b { background: var(--new); color: var(--bg); border-color: var(--bg); }
-  #compareView[hidden] { display: none; }
+  #compareView[hidden], #appsView[hidden] { display: none; }
+  header nav.hist button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  #appsView .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 16px; }
+  #appsView .top h2 { font: 500 30px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; }
+  #appsView .top .sub, #appsView .foot { font-size: 13.5px; color: var(--muted); }
+  #appsView .foot { margin: 12px 4px 0; }
+  #appsView .card { background: var(--surface); border-radius: 16px; overflow-x: auto; }
+  #appsView table { table-layout: auto; width: 100%; }
+  #appsView th, #appsView td { padding: 12px 16px; text-align: left; vertical-align: top; }
+  #appsView th:first-child, #appsView td:first-child { padding-left: 22px; }
+  #appsView td.co { font-weight: 600; font-size: 15px; width: 24%; }
+  #appsView td.role { font-size: 15px; } #appsView td.role .sub { display: block; font-size: 12.5px; color: var(--muted); }
+  #appsView td.when { white-space: nowrap; width: 1%; font-variant-numeric: tabular-nums; }
+  #appsView tr.cont td { border-top-color: transparent; padding-top: 0; }
+  #appsSearch { font: inherit; font-size: 14.5px; width: 280px; padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--text); align-self: center; }
+  #appsSearch:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
+  #appsView .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+  #appsView .stat { background: var(--surface); border-radius: 16px; padding: 14px 22px 16px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+  #appsView .stat .lab { flex-basis: 100%; font-size: 13px; color: var(--muted); }
+  #appsView .stat b { font: 500 34px/1.15 var(--serif); font-variant-numeric: tabular-nums; }
+  #appsView .stat .sub { font-size: 13px; color: var(--muted); }
+  #appsView th button.sort { all: unset; cursor: pointer; font: inherit; color: inherit; display: inline-flex; align-items: center; gap: 6px; }
+  #appsView th button.sort:hover, #appsView th[aria-sort]:not([aria-sort="none"]) button.sort { color: var(--accent); }
+  #appsView th button.sort:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  #appsView th .arr { font-size: 9px; width: 9px; }
+  #appsView th.int, #appsView td.int { text-align: center; white-space: nowrap; width: 1%; padding-right: 22px; }
+  #appsView .int-btn { min-width: 58px; padding: 4px 12px; border-radius: 999px; font-weight: 600; font-size: 13px; letter-spacing: .04em; color: var(--muted); }
+  #appsView .int-btn.yes { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  #appsView tbody tr:hover td:first-child { box-shadow: none; }
+  #appsView .empty { padding: 28px 24px; }
+  @media (max-width: 760px) {
+    #appsView table { display: table; } #appsView thead { display: table-header-group; } #appsView tbody { display: table-row-group; }
+    #appsView tr { display: table-row; padding: 0; } #appsView td { display: table-cell; border-top: 1px solid var(--border); }
+  }
   .wrap.comparing :is(.brief-wrap, .layout, .note) { display: none; }
   .wrap.comparing { padding-bottom: 20px; }
   #compareView .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 16px; }
@@ -548,6 +581,7 @@
     <h1>Job Watch</h1>
     <span class="sub" id="generated">Loading…</span>
     <span class="spacer"></span>
+    <nav class="hist" aria-label="Applications History"><button id="appsOpen" aria-pressed="false" title="Resumes and applications, from your Career Claude Files folder">Applications History</button></nav>
     <button id="cmpOpen" class="icon cmp" aria-pressed="false" aria-label="Compare roles" title="Compare roles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="9.3" r="3.1" fill="currentColor" stroke="none"/><circle cx="18" cy="6.7" r="3.1" fill="currentColor" stroke="none"/><path d="M2.8 14.6 21.2 10.6"/><path d="M12 13.4 8.4 21h7.2z" fill="currentColor"/></svg><b>0</b></button>
     <span class="pv-wrap">
       <button id="privacyBtn" class="icon" aria-pressed="false" aria-haspopup="menu" aria-expanded="false" aria-label="Privacy mode" title="Privacy mode"></button>
@@ -601,6 +635,23 @@
     <div class="card" id="cmpBody"></div>
     <details class="foot"><summary>How these numbers work · dashed boxes are Levels.fyi estimates</summary>
       <p>Salary and remote status are filled in from the posting when it states them; everything is editable. Click a company name for a one-screen company summary (researched by Claude when you ask it to “fill briefs”). Dashed boxes are bonus and equity estimates from Levels.fyi, filled in by Claude when you ask it to “fill estimates”; type over them any time. Drag the dots at the left of a row to reorder. The green line is a divider: drag it where you want it, and drag roles above or below it to split the list in two. Bonus amount = bonus % × salary, shown from the salary midpoint to the high end. Equity per year = grant ÷ vesting years. 50% of range = the midpoint between starting and high-end salary. Total = salary + bonus + equity per year, shown from the salary midpoint (the expected floor for an offer) to the high end.</p></details>
+  </section>
+
+  <section id="appsView" hidden>
+    <div class="top">
+      <button id="appsBack">← Dashboard</button>
+      <h2>Applications History</h2>
+      <span class="spacer" style="flex:1"></span>
+      <span class="sub" id="appsCount"></span>
+      <input type="search" id="appsSearch" placeholder="Search company or role" aria-label="Search company or role">
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="lab">Total Resumes Created</span><b id="stTotal">—</b></div>
+      <div class="stat"><span class="lab">Interviews Landed</span><b id="stInt">—</b></div>
+      <div class="stat"><span class="lab">Interview to Resume Ratio</span><b id="stRatio">—</b><span class="sub" id="stRatioSub"></span></div>
+    </div>
+    <div class="card" id="appsBody"></div>
+    <p class="foot" id="appsFoot"></p>
   </section>
 
   <section class="brief-wrap">
@@ -733,6 +784,20 @@
     if (changed) saveCompare();
     return changed;
   }
+  // ---- "Landed Interview?" answers on the Applications History page: { "<company>|<role>": { yes, at } }, synced like the marks.
+  const INT_KEY = 'jobwatch.interviews';
+  let interviews = {};
+  try { interviews = JSON.parse(localStorage.getItem(INT_KEY) || '{}') || {}; } catch (e) { interviews = {}; }
+  const saveInterviews = () => { try { localStorage.setItem(INT_KEY, JSON.stringify(interviews)); } catch (e) {} };
+  function mergeInterviews(remote) {
+    let changed = false;
+    for (const [k, v] of Object.entries(remote || {})) {
+      const mine = interviews[k];
+      if (!mine || (v.at || '') > (mine.at || '')) { interviews[k] = v; changed = true; }
+    }
+    if (changed) { saveInterviews(); try { renderApps(); } catch (e) {} }
+    return changed;
+  }
   function addToCompare(list) {
     const now = new Date().toISOString();
     const cur = cmpRows(); cur.forEach(([, v], n) => { v.pos = n; });
@@ -798,8 +863,9 @@
     const remote = parsed.marks || {};
     const localNewer = Object.entries(marks).some(([k, v]) => !remote[k] || (v.at || '') > (remote[k].at || ''))
                     || ((groups.at || '') > (((parsed.groups || parsed.primary) || {}).at || ''))
-                    || Object.entries(compare).some(([k, v]) => !(parsed.compare || {})[k] || (v.at || '') > ((parsed.compare || {})[k].at || ''));
-    const changed = mergeMarks(remote) | mergeGroups(parsed.groups || parsed.primary) | mergeCompare(parsed.compare);
+                    || Object.entries(compare).some(([k, v]) => !(parsed.compare || {})[k] || (v.at || '') > ((parsed.compare || {})[k].at || ''))
+                    || Object.entries(interviews).some(([k, v]) => !(parsed.interviews || {})[k] || (v.at || '') > ((parsed.interviews || {})[k].at || ''));
+    const changed = mergeMarks(remote) | mergeGroups(parsed.groups || parsed.primary) | mergeCompare(parsed.compare) | mergeInterviews(parsed.interviews);
     if (changed) { saveMarks(); render(); }
     syncStatus('on', 'Synced ✓');
     if (localNewer) scheduleSync(0);
@@ -809,7 +875,7 @@
     if (syncing) { syncPending = true; return; }   // a save is in flight: send again as soon as it finishes
     syncing = true; syncPending = false; syncStatus('', 'Syncing…');
     try {
-      const body = { message: `Update applied/archive marks (${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC)`, content: b64(JSON.stringify({ updated_at: new Date().toISOString(), marks, groups, compare }, null, 2) + '\n'), branch: 'main' };
+      const body = { message: `Update applied/archive marks (${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC)`, content: b64(JSON.stringify({ updated_at: new Date().toISOString(), marks, groups, compare, interviews }, null, 2) + '\n'), branch: 'main' };
       if (marksSha) body.sha = marksSha;
       const r = await api(`contents/${MARKS_PATH}`, { method: 'PUT', body: JSON.stringify(body) });
       if (r.status === 409 || r.status === 422) {            // someone else wrote first: re-pull, merge, retry once
@@ -1638,10 +1704,63 @@
   }
   addEventListener('resize', cmpFit);
   function showCompare() {
-    const on = location.hash === '#compare';
-    $('#compareView').hidden = !on; document.querySelector('.wrap').classList.toggle('comparing', on);
-    renderCompare(); if (on) scrollTo(0, 0);
+    const on = location.hash === '#compare', apps = location.hash === '#applications';
+    $('#compareView').hidden = !on; $('#appsView').hidden = !apps; document.querySelector('.wrap').classList.toggle('comparing', on || apps);
+    $('#appsOpen').setAttribute('aria-pressed', String(apps));
+    renderCompare(); if (apps) renderApps(); if (on || apps) scrollTo(0, 0);
   }
+  // ---- Applications History: a table of the resumes saved in the Career Claude Files folder (data/applications.json,
+  // refreshed by Claude on request). One line per role, grouped under its company, newest company first.
+  let applications = null;
+  const appsSort = { col: null, dir: 1 };   // col null = grouped by company, newest first
+  const intKey = a => a.company + '|' + a.role, landed = a => !!(interviews[intKey(a)] || {}).yes;
+  function appsStats() {
+    const list = (applications && applications.applications) || [], n = list.filter(landed).length;
+    $('#stTotal').textContent = list.length; $('#stInt').textContent = n;
+    $('#stRatio').textContent = list.length ? (n / list.length * 100).toFixed(1).replace(/\.0$/, '') + '%' : '—';
+    $('#stRatioSub').textContent = list.length ? `${n} of ${list.length}` : '';
+  }
+  function renderApps() {
+    const body = $('#appsBody'); if ($('#appsView').hidden) return;
+    if (!applications) { body.innerHTML = '<div class="empty">Loading…</div>'; return; }
+    const all = applications.applications || [];
+    appsStats();
+    $('#appsFoot').textContent = `Source: ${applications.source || 'Career Claude Files'}. Each row is a resume tailored for that role; the timestamp is when its first version was last saved, which may not be the day you applied. Click a column heading to sort. Ask Claude to “update applications” to refresh${applications.updated_at ? ` (last refreshed ${fmtDate(applications.updated_at)})` : ''}.`;
+    if (!all.length) { body.innerHTML = '<div class="empty">No applications recorded yet.</div>'; $('#appsCount').textContent = ''; return; }
+    const q = $('#appsSearch').value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean);
+    const list = all.filter(a => { const hay = (a.company + ' ' + a.role).toLowerCase(); return words.every(w => hay.includes(w)); });
+    $('#appsCount').textContent = q ? `${list.length} of ${all.length} shown` : '';
+    const byAt = (a, b) => (b.at || '').localeCompare(a.at || ''), { col, dir } = appsSort;
+    let rows;   // [application, show the company name?, continuation row of the same company?]
+    if (!col || col === 'company') {
+      const by = {}; for (const a of list) (by[a.company] = by[a.company] || []).push(a);
+      const groups = Object.entries(by).map(([co, rs]) => [co, rs.sort(byAt)]);
+      groups.sort(col ? (a, b) => dir * a[0].localeCompare(b[0], 'en', { sensitivity: 'base' }) : (a, b) => byAt(a[1][0], b[1][0]));
+      rows = groups.flatMap(([, rs]) => rs.map((a, n) => [a, !n, !!n]));
+    } else {
+      const cmp = col === 'role' ? (a, b) => a.role.localeCompare(b.role, 'en', { sensitivity: 'base' }) : col === 'at' ? (a, b) => (a.at || '').localeCompare(b.at || '') : (a, b) => landed(a) - landed(b);
+      rows = [...list].sort((a, b) => dir * cmp(a, b) || byAt(a, b)).map(a => [a, true, false]);
+    }
+    const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + ' · ' + fmtTime(iso); };
+    const th = (c, label, cls) => `<th class="${cls || ''}" aria-sort="${col === c ? (dir > 0 ? 'ascending' : 'descending') : 'none'}"><button class="sort" data-col="${c}" title="Sort by ${label}">${label}<span class="arr">${col === c ? (dir > 0 ? '▲' : '▼') : ''}</span></button></th>`;
+    body.innerHTML = `<table><thead><tr>${th('company', 'Company')}${th('role', 'Role(s)')}${th('at', 'Timestamp')}${th('int', 'Landed Interview?', 'int')}</tr></thead><tbody>${rows.length ? rows.map(([a, showCo, cont]) =>
+      `<tr class="${cont ? 'cont' : ''}"><td class="co">${showCo ? escapeHtml(a.company) : ''}</td><td class="role">${escapeHtml(a.role || '')}${a.docs && a.docs.length ? `<span class="sub">${escapeHtml(a.docs.join(' · '))}</span>` : ''}</td><td class="when">${escapeHtml(when(a.at))}</td><td class="int"><button class="int-btn" data-k="${escapeHtml(intKey(a))}"></button></td></tr>`).join('')
+      : `<tr><td colspan="4" class="empty">No company or role matches “${escapeHtml(q)}”.</td></tr>`}</tbody></table>`;
+    body.querySelectorAll('button.sort').forEach(btn => btn.addEventListener('click', () => {
+      const c = btn.dataset.col;
+      if (appsSort.col === c) appsSort.dir = -appsSort.dir; else { appsSort.col = c; appsSort.dir = c === 'at' || c === 'int' ? -1 : 1; }   // newest / YES first on the first click
+      renderApps();
+    }));
+    body.querySelectorAll('.int-btn').forEach(btn => {
+      const k = btn.dataset.k, paint = () => { const yes = !!(interviews[k] && interviews[k].yes); btn.textContent = yes ? 'YES' : 'NO'; btn.classList.toggle('yes', yes); btn.setAttribute('aria-pressed', String(yes)); btn.title = `Landed an interview: ${yes ? 'yes' : 'no'}. Click to change`; };
+      paint();
+      btn.addEventListener('click', () => { interviews[k] = { yes: !(interviews[k] && interviews[k].yes), at: new Date().toISOString() }; saveInterviews(); scheduleSync(); paint(); appsStats(); });
+    });
+  }
+  $('#appsSearch').addEventListener('input', renderApps);
+  fetch('data/applications.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(d => { applications = d || { applications: [] }; renderApps(); }).catch(() => { applications = { applications: [] }; renderApps(); });
+  $('#appsOpen').addEventListener('click', () => { if (location.hash === '#applications') closeCompare(); else location.hash = 'applications'; });
+  $('#appsBack').addEventListener('click', () => closeCompare());
   const closeCompare = () => { window.history.replaceState(null, '', location.pathname + location.search); showCompare(); };
   $('#cmpOpen').addEventListener('click', () => { if (location.hash === '#compare') closeCompare(); else location.hash = 'compare'; });
   $('#cmpBack').addEventListener('click', closeCompare);
@@ -2063,7 +2182,7 @@
 
   fetch(DATA_URL + '?t=' + Date.now()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(d => { data = d; render(); loadHistory(); })
-    .then(() => token ? pullMarks().catch(e => { syncStatus('err', 'Sync error'); toast(`Sync failed: ${e.message}`); }) : fetch('data/marks.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(d => { if (d && (mergeMarks(d.marks) | mergeGroups(d.groups || d.primary) | mergeCompare(d.compare))) { saveMarks(); render(); } }).catch(() => {}))
+    .then(() => token ? pullMarks().catch(e => { syncStatus('err', 'Sync error'); toast(`Sync failed: ${e.message}`); }) : fetch('data/marks.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(d => { if (d && (mergeMarks(d.marks) | mergeGroups(d.groups || d.primary) | mergeCompare(d.compare) | mergeInterviews(d.interviews))) { saveMarks(); render(); } }).catch(() => {}))
     .catch(() => { $('#generated').textContent = 'No sweep data yet — run the GitHub Action (or scripts/fetch_jobs.py) to create data/jobs.json.'; render(); });
 })();
 </script>
