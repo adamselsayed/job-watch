@@ -424,6 +424,8 @@
   #compareView tr.moving td { background: var(--accent-soft); }
   #compareView tr.moving .grip-h { cursor: grabbing; color: var(--accent); }
   #compareView tbody tr:hover td:first-child { box-shadow: none; }
+  #compareView tr.div td { height: auto; padding: 0 !important; border-top: 0; }
+  #compareView tr.div hr { margin: 0; border: 0; height: 5px; background: var(--accent); }
   #compareView td.co { max-width: 150px; color: var(--text); }
   #compareView td.title { max-width: 0; width: 34%; }   /* takes the slack; long titles ellipsize instead of widening the table */
   #compareView td.title .sub { display: block; overflow: hidden; text-overflow: ellipsis; }
@@ -594,7 +596,7 @@
     </div>
     <div class="card" id="cmpBody"></div>
     <details class="foot"><summary>How these numbers work · dashed boxes are Levels.fyi estimates</summary>
-      <p>Salary and remote status are filled in from the posting when it states them; everything is editable. Click a company name for a one-screen company summary (researched by Claude when you ask it to “fill briefs”). Dashed boxes are bonus and equity estimates from Levels.fyi, filled in by Claude when you ask it to “fill estimates”; type over them any time. Drag the dots at the left of a row to reorder. Bonus amount = bonus % × salary, shown from the salary midpoint to the high end. Equity per year = grant ÷ vesting years. 50% of range = the midpoint between starting and high-end salary. Total = salary + bonus + equity per year, shown from the salary midpoint (the expected floor for an offer) to the high end.</p></details>
+      <p>Salary and remote status are filled in from the posting when it states them; everything is editable. Click a company name for a one-screen company summary (researched by Claude when you ask it to “fill briefs”). Dashed boxes are bonus and equity estimates from Levels.fyi, filled in by Claude when you ask it to “fill estimates”; type over them any time. Drag the dots at the left of a row to reorder. The green line is a divider: drag roles above or below it to split the list in two. Bonus amount = bonus % × salary, shown from the salary midpoint to the high end. Equity per year = grant ÷ vesting years. 50% of range = the midpoint between starting and high-end salary. Total = salary + bonus + equity per year, shown from the salary midpoint (the expected floor for an offer) to the high end.</p></details>
   </section>
 
   <section class="brief-wrap">
@@ -714,7 +716,10 @@
   let compare = {};
   try { compare = JSON.parse(localStorage.getItem(CMP_KEY) || '{}') || {}; } catch (e) { compare = {}; }
   const saveCompare = () => { try { localStorage.setItem(CMP_KEY, JSON.stringify(compare)); } catch (e) {} };
-  const cmpList = () => Object.entries(compare).filter(([, v]) => !v.removed).sort((a, b) => (a[1].pos ?? 1e9) - (b[1].pos ?? 1e9) || (a[1].added || '').localeCompare(b[1].added || ''));   // pos = the order set by dragging
+  // One divider line sits in the same list (key CMP_DIV, divider: true), so it orders and syncs with the roles dragged around it.
+  const CMP_DIV = 'div:main';
+  const cmpList = () => cmpRows().filter(([, v]) => !v.divider);   // roles only: what the count, the limit and "highest" look at
+  const cmpRows = () => Object.entries(compare).filter(([, v]) => !v.removed).sort((a, b) => (a[1].pos ?? 1e9) - (b[1].pos ?? 1e9) || (a[1].added || '').localeCompare(b[1].added || ''));   // pos = the order set by dragging
   function mergeCompare(remote) {
     let changed = false;
     for (const [k, v] of Object.entries(remote || {})) {
@@ -726,8 +731,8 @@
   }
   function addToCompare(list) {
     const now = new Date().toISOString();
-    const cur = cmpList(); cur.forEach(([, v], n) => { v.pos = n; });
-    let room = CMP_MAX - cur.length, added = 0, dup = 0, i = 0, pos = cur.length;
+    const cur = cmpRows(); cur.forEach(([, v], n) => { v.pos = n; });
+    let room = CMP_MAX - cmpList().length, added = 0, dup = 0, i = 0, pos = cur.length;
     for (const j of list) {
       if (compare[j.key] && !compare[j.key].removed) { dup++; continue; }
       if (room <= 0) break;
@@ -1517,7 +1522,9 @@
     const list = cmpList(); let best = null, bestV = 0;
     for (const [k, it] of list) { const c = cmpCalc(it); if (c.totHi != null && c.totHi > bestV) { bestV = c.totHi; best = k; } }
     for (const tr of document.querySelectorAll('#cmpBody tbody tr')) {
-      const it = compare[tr.dataset.key]; if (!it) continue; const c = cmpCalc(it);
+      const it = compare[tr.dataset.key]; if (!it) continue;
+      if (it.divider) continue;
+      const c = cmpCalc(it);
       tr.querySelector('.c-bonus').textContent = c.bonusLo == null ? '' : rangeTxt(c.bonusLo, c.bonusHi);
       tr.querySelector('.c-eq').textContent = c.eq == null ? '' : `${fmtMoney(c.eq)} / yr`;
       tr.querySelector('.mid > span').textContent = c.mid == null ? '—' : fmtMoney(c.mid);
@@ -1526,7 +1533,8 @@
     }
   }
   function renderCompare() {
-    const list = cmpList(), jobs = allJobs();
+    if (!compare[CMP_DIV] || compare[CMP_DIV].removed || !compare[CMP_DIV].divider) compare[CMP_DIV] = { divider: true, pos: 1e8, at: '' };   // starts below every role; gets a real place (and syncs) on the first drag
+    const list = cmpList(), rows = cmpRows(), jobs = allJobs();
     const cb = $('#cmpOpen');
     cb.querySelector('b').textContent = list.length;
     cb.classList.toggle('has', list.length > 0);
@@ -1539,7 +1547,9 @@
     const body = $('#cmpBody');
     if (!list.length) { body.innerHTML = `<div class="empty">Nothing to compare yet. On the dashboard, use the balance-scale button at the right of a role, next to Applied / Archive. You can add up to ${CMP_MAX}.</div>`; return; }
     body.innerHTML = `<table><thead><tr><th class="grip"></th><th class="stg" title="Click a dot to cycle: none, Pursuing, Discussion, Interview">Stage</th><th>Company</th><th class="grd" title="Claude's grade of how stable and successful the company is">Grade</th><th>Role</th><th>Remote</th><th class="num">Starting salary</th><th class="num">50% of range<br>(midpoint)</th><th class="num">High-end salary</th><th class="num">Bonus %<br>and amount</th><th class="num">Equity grant<br>and vesting years</th><th class="num" title="From the salary midpoint to the high end">Total comp, annual<br>(midpoint to high)</th><th></th></tr></thead><tbody>${
-      list.map(([k, it]) => {
+      rows.map(([k, it]) => {
+        const gripSvg = '<svg viewBox="0 0 12 18" width="10" height="15" fill="currentColor" aria-hidden="true"><circle cx="3" cy="3" r="1.5"/><circle cx="9" cy="3" r="1.5"/><circle cx="3" cy="9" r="1.5"/><circle cx="9" cy="9" r="1.5"/><circle cx="3" cy="15" r="1.5"/><circle cx="9" cy="15" r="1.5"/></svg>';
+        if (it.divider) return `<tr data-key="${escapeHtml(k)}" class="div" aria-label="Divider"><td colspan="13"><hr></td></tr>`;
         const j = jobs.find(x => x.key === k), gone = !j || j.status === 'closed';
         // est: set by Claude's on-request Levels.fyi lookup for the fields it filled in; a flag clears once that field is edited by hand
         const est = it.est || {}, estTip = ` title="Estimate: ${escapeHtml(est.note || 'based on Levels.fyi data')}. Type over it any time."`;
@@ -1564,6 +1574,7 @@
         </tr>`; }).join('')}</tbody></table>`;
     for (const tr of body.querySelectorAll('tbody tr')) {
       const k = tr.dataset.key, it = compare[k];
+      if (!it.divider) {
       tr.querySelectorAll('.co-btn, .gr-btn').forEach(cb => cb.addEventListener('click', () => openBrief(cb.dataset.brief, cb)));
       tr.querySelector('select').value = it.work || '';
       const touch = () => { it.at = new Date().toISOString(); saveCompare(); scheduleSync(); cmpPaint(); };
@@ -1585,6 +1596,7 @@
         inp.addEventListener('change', () => { if (f !== 'bonusPct' && f !== 'vestYears') inp.value = val(it[f]); });
         inp.addEventListener('keydown', e => { if (e.key === 'Enter') inp.blur(); });
       });
+      } else continue;   // the divider has no controls: roles are dragged past it
       // reorder: pointer events (mouse and touch alike) move the row live; the new order is saved on release
       const grip = tr.querySelector('.grip-h'), tbody = tr.parentElement;
       const saveOrder = () => { const at = new Date().toISOString(); [...tbody.children].forEach((r, n) => { const x = compare[r.dataset.key]; if (x && x.pos !== n) { x.pos = n; x.at = at; } }); saveCompare(); scheduleSync(); };
@@ -1615,8 +1627,10 @@
     card.style.removeProperty('--cmp-row');
     const foot = $('#compareView .foot'), wrapPad = parseFloat(getComputedStyle(document.querySelector('.wrap')).paddingBottom) || 0;
     const free = innerHeight - (card.getBoundingClientRect().top + scrollY) - card.querySelector('thead').offsetHeight - foot.offsetHeight - 12 - Math.min(wrapPad, 24);
-    const h = Math.min(120, Math.floor(free / tb.children.length));
-    if (h > tb.children[0].offsetHeight) card.style.setProperty('--cmp-row', h + 'px');
+    const roles = [...tb.children].filter(r => !r.classList.contains('div')), divs = [...tb.children].filter(r => r.classList.contains('div'));
+    if (!roles.length) return;
+    const h = Math.min(120, Math.floor((free - divs.reduce((n, r) => n + r.offsetHeight, 0)) / roles.length));
+    if (h > roles[0].offsetHeight) card.style.setProperty('--cmp-row', h + 'px');
   }
   addEventListener('resize', cmpFit);
   function showCompare() {
