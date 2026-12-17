@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:53:50.871Z",
+  "updated_at": "2026-12-17T23:53:53.938Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4410,6 +4410,10 @@
     "ChargePoint|Staff PM, Fleet Software": {
       "yes": true,
       "at": "2026-12-17T23:53:49.369Z"
+    },
+    "Lime|Lead PM, Rider Experience": {
+      "yes": true,
+      "at": "2026-12-17T23:53:52.436Z"
     }
   }
 }
