@@ -1683,7 +1683,7 @@
     for (const a of list) (by[a.company] = by[a.company] || []).push(a);
     const groups = Object.entries(by).map(([co, rs]) => [co, rs.sort((a, b) => (b.at || '').localeCompare(a.at || ''))]).sort((a, b) => (b[1][0].at || '').localeCompare(a[1][0].at || ''));
     $('#appsCount').textContent = `${list.length} role${list.length === 1 ? '' : 's'} at ${groups.length} compan${groups.length === 1 ? 'y' : 'ies'}`;
-    $('#appsFoot').textContent = `Source: ${applications.source || 'Career Claude Files'}. The timestamp is when the first file for that role was saved there. Ask Claude to “update applications” to refresh${applications.updated_at ? ` (last refreshed ${fmtDate(applications.updated_at)})` : ''}.`;
+    $('#appsFoot').textContent = `Source: ${applications.source || 'Career Claude Files'}. Each row is a resume tailored for that role; the timestamp is when its first version was last saved, which may not be the day you applied. Ask Claude to “update applications” to refresh${applications.updated_at ? ` (last refreshed ${fmtDate(applications.updated_at)})` : ''}.`;
     if (!list.length) { body.innerHTML = '<div class="empty">No applications recorded yet.</div>'; return; }
     const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + ' · ' + fmtTime(iso); };
     body.innerHTML = `<table><thead><tr><th>Company</th><th>Role(s)</th><th>Timestamp</th></tr></thead><tbody>${groups.map(([co, rs]) => rs.map((a, n) =>
