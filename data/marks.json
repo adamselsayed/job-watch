@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:44:29.342Z",
+  "updated_at": "2026-12-17T05:44:33.217Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4172,26 +4172,8 @@
       "at": "2026-12-03T07:56:45.253Z"
     },
     "ashby:rivianvw.tech:05f82a54-7e35-436b-8438-afd55ad4f6f4": {
-      "at": "2026-12-16T00:14:26.403Z",
-      "added": "2026-12-03T20:02:29.063000",
-      "pos": 2,
-      "title": "Sr. Product Manager, Mapping",
-      "company": "Rivian & VW Group Technologies",
-      "url": "https://jobs.ashbyhq.com/rivianvw.tech/05f82a54-7e35-436b-8438-afd55ad4f6f4",
-      "location": "Palo Alto, California",
-      "work": "hybrid",
-      "min": 132100,
-      "max": 181600,
-      "bonusPct": 10,
-      "equity": 120000,
-      "vestYears": 4,
-      "stage": "interview",
-      "est": {
-        "bonus": false,
-        "equity": true,
-        "note": "guess: no Levels.fyi PM data for the joint venture or Rivian; assumes Rivian-style stock and no cash bonus",
-        "at": "2026-12-11T19:43:24.000Z"
-      }
+      "removed": true,
+      "at": "2026-12-17T05:44:31.715Z"
     },
     "greenhouse:toast:8259263": {
       "removed": true,
