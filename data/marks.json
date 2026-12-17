@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:04:11.431Z",
+  "updated_at": "2026-12-17T07:04:20.543Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3997,9 +3997,9 @@
       }
     },
     "workable:busright:1B13C5DAD8": {
-      "at": "2026-12-17T06:58:09.692Z",
+      "at": "2026-12-17T07:04:15.154Z",
       "added": "2026-11-23T20:30:17.545000",
-      "pos": 9,
+      "pos": 10,
       "title": "Head of Product",
       "company": "BusRight",
       "url": "https://apply.workable.com/busright/j/1B13C5DAD8/",
@@ -4052,9 +4052,9 @@
       "at": "2026-12-11T08:45:35.984Z"
     },
     "greenhouse:onxmaps:4725528006": {
-      "at": "2026-12-17T06:58:09.692Z",
+      "at": "2026-12-17T07:04:13.738Z",
       "added": "2026-11-27T06:25:12.572000",
-      "pos": 10,
+      "pos": 11,
       "title": "Head of Product, Angling",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4725528006",
@@ -4074,9 +4074,9 @@
       }
     },
     "greenhouse:onxmaps:4722280006": {
-      "at": "2026-12-17T06:58:09.692Z",
+      "at": "2026-12-17T07:04:12.429Z",
       "added": "2026-11-27T06:27:09.380000",
-      "pos": 11,
+      "pos": 12,
       "title": "Product Launch Manager",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4722280006",
@@ -4228,9 +4228,9 @@
       }
     },
     "greenhouse:scoutmotors:5279028007": {
-      "at": "2026-12-17T06:58:09.692Z",
+      "at": "2026-12-17T07:04:16.462Z",
       "added": "2026-12-11T19:36:25.416000",
-      "pos": 8,
+      "pos": 9,
       "title": "Senior Manager,  Digital Product Management-Vehicle Transaction Platform",
       "company": "Scout Motors",
       "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5279028007",
@@ -4250,9 +4250,9 @@
       }
     },
     "talentbrew:www.careers.ford.com/en:102261520192": {
-      "at": "2026-12-17T06:58:09.692Z",
+      "at": "2026-12-17T07:04:19.042Z",
       "added": "2026-12-11T19:36:56.439000",
-      "pos": 6,
+      "pos": 7,
       "title": "Senior Manager, Product Management - UEV Services & Upgrades",
       "company": "Ford",
       "url": "https://www.careers.ford.com/en/job/long-beach/senior-manager-product-management-uev-services-and-upgrades/48560/102261520192",
@@ -4272,9 +4272,9 @@
       }
     },
     "workday:recar.wd108/SLATEcareers:JR100958": {
-      "at": "2026-12-17T06:58:09.692Z",
+      "at": "2026-12-17T07:04:17.862Z",
       "added": "2026-12-11T19:37:07.385000",
-      "pos": 7,
+      "pos": 8,
       "title": "Sr. Product Manager, Customer Success",
       "company": "Slate Auto",
       "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-WA/Sr-Product-Manager--Sales---Services_JR100958",
@@ -4319,8 +4319,8 @@
     },
     "div:main": {
       "divider": true,
-      "pos": 12,
-      "at": "2026-12-17T07:04:09.929Z"
+      "pos": 6,
+      "at": "2026-12-17T07:04:19.042Z"
     }
   }
 }
