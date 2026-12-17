@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:54:05.347Z",
+  "updated_at": "2026-12-17T23:54:16.222Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4418,6 +4418,10 @@
     "Toast|Product Lead, New Ventures": {
       "yes": true,
       "at": "2026-12-17T23:54:00.286Z"
+    },
+    "ServiceNow|Product Strategy, Sr Manager": {
+      "yes": true,
+      "at": "2026-12-17T23:54:14.719Z"
     }
   }
 }
