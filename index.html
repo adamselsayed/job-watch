@@ -416,6 +416,17 @@
   #appsView td.role { font-size: 15px; } #appsView td.role .sub { display: block; font-size: 12.5px; color: var(--muted); }
   #appsView td.when { white-space: nowrap; width: 1%; font-variant-numeric: tabular-nums; }
   #appsView tr.cont td { border-top-color: transparent; padding-top: 0; }
+  #appsSearch { font: inherit; font-size: 14.5px; width: 280px; padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--text); align-self: center; }
+  #appsSearch:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
+  #appsView .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+  #appsView .stat { background: var(--surface); border-radius: 16px; padding: 14px 22px 16px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+  #appsView .stat .lab { flex-basis: 100%; font-size: 13px; color: var(--muted); }
+  #appsView .stat b { font: 500 34px/1.15 var(--serif); font-variant-numeric: tabular-nums; }
+  #appsView .stat .sub { font-size: 13px; color: var(--muted); }
+  #appsView th button.sort { all: unset; cursor: pointer; font: inherit; color: inherit; display: inline-flex; align-items: center; gap: 6px; }
+  #appsView th button.sort:hover, #appsView th[aria-sort]:not([aria-sort="none"]) button.sort { color: var(--accent); }
+  #appsView th button.sort:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  #appsView th .arr { font-size: 9px; width: 9px; }
   #appsView th.int, #appsView td.int { text-align: center; white-space: nowrap; width: 1%; padding-right: 22px; }
   #appsView .int-btn { min-width: 58px; padding: 4px 12px; border-radius: 999px; font-weight: 600; font-size: 13px; letter-spacing: .04em; color: var(--muted); }
   #appsView .int-btn.yes { background: var(--accent); border-color: var(--accent); color: var(--bg); }
@@ -630,7 +641,14 @@
     <div class="top">
       <button id="appsBack">← Dashboard</button>
       <h2>Applications History</h2>
+      <span class="spacer" style="flex:1"></span>
       <span class="sub" id="appsCount"></span>
+      <input type="search" id="appsSearch" placeholder="Search company or role" aria-label="Search company or role">
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="lab">Total Resumes Created</span><b id="stTotal">—</b></div>
+      <div class="stat"><span class="lab">Interviews Landed</span><b id="stInt">—</b></div>
+      <div class="stat"><span class="lab">Interview to Resume Ratio</span><b id="stRatio">—</b><span class="sub" id="stRatioSub"></span></div>
     </div>
     <div class="card" id="appsBody"></div>
     <p class="foot" id="appsFoot"></p>
@@ -1694,26 +1712,52 @@
   // ---- Applications History: a table of the resumes saved in the Career Claude Files folder (data/applications.json,
   // refreshed by Claude on request). One line per role, grouped under its company, newest company first.
   let applications = null;
+  const appsSort = { col: null, dir: 1 };   // col null = grouped by company, newest first
+  const intKey = a => a.company + '|' + a.role, landed = a => !!(interviews[intKey(a)] || {}).yes;
+  function appsStats() {
+    const list = (applications && applications.applications) || [], n = list.filter(landed).length;
+    $('#stTotal').textContent = list.length; $('#stInt').textContent = n;
+    $('#stRatio').textContent = list.length ? (n / list.length * 100).toFixed(1).replace(/\.0$/, '') + '%' : '—';
+    $('#stRatioSub').textContent = list.length ? `${n} of ${list.length}` : '';
+  }
   function renderApps() {
     const body = $('#appsBody'); if ($('#appsView').hidden) return;
     if (!applications) { body.innerHTML = '<div class="empty">Loading…</div>'; return; }
-    const list = applications.applications || [], by = {};
-    for (const a of list) (by[a.company] = by[a.company] || []).push(a);
-    const groups = Object.entries(by).map(([co, rs]) => [co, rs.sort((a, b) => (b.at || '').localeCompare(a.at || ''))]).sort((a, b) => (b[1][0].at || '').localeCompare(a[1][0].at || ''));
-    const countInts = () => { const n = list.filter(a => (interviews[a.company + '|' + a.role] || {}).yes).length; $('#appsCount').textContent = `${list.length} role${list.length === 1 ? '' : 's'} at ${groups.length} compan${groups.length === 1 ? 'y' : 'ies'} · ${n} landed an interview`; };
-    countInts();
-    $('#appsFoot').textContent = `Source: ${applications.source || 'Career Claude Files'}. Each row is a resume tailored for that role; the timestamp is when its first version was last saved, which may not be the day you applied. Ask Claude to “update applications” to refresh${applications.updated_at ? ` (last refreshed ${fmtDate(applications.updated_at)})` : ''}.`;
-    if (!list.length) { body.innerHTML = '<div class="empty">No applications recorded yet.</div>'; return; }
+    const all = applications.applications || [];
+    appsStats();
+    $('#appsFoot').textContent = `Source: ${applications.source || 'Career Claude Files'}. Each row is a resume tailored for that role; the timestamp is when its first version was last saved, which may not be the day you applied. Click a column heading to sort. Ask Claude to “update applications” to refresh${applications.updated_at ? ` (last refreshed ${fmtDate(applications.updated_at)})` : ''}.`;
+    if (!all.length) { body.innerHTML = '<div class="empty">No applications recorded yet.</div>'; $('#appsCount').textContent = ''; return; }
+    const q = $('#appsSearch').value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean);
+    const list = all.filter(a => { const hay = (a.company + ' ' + a.role).toLowerCase(); return words.every(w => hay.includes(w)); });
+    $('#appsCount').textContent = q ? `${list.length} of ${all.length} shown` : '';
+    const byAt = (a, b) => (b.at || '').localeCompare(a.at || ''), { col, dir } = appsSort;
+    let rows;   // [application, show the company name?, continuation row of the same company?]
+    if (!col || col === 'company') {
+      const by = {}; for (const a of list) (by[a.company] = by[a.company] || []).push(a);
+      const groups = Object.entries(by).map(([co, rs]) => [co, rs.sort(byAt)]);
+      groups.sort(col ? (a, b) => dir * a[0].localeCompare(b[0], 'en', { sensitivity: 'base' }) : (a, b) => byAt(a[1][0], b[1][0]));
+      rows = groups.flatMap(([, rs]) => rs.map((a, n) => [a, !n, !!n]));
+    } else {
+      const cmp = col === 'role' ? (a, b) => a.role.localeCompare(b.role, 'en', { sensitivity: 'base' }) : col === 'at' ? (a, b) => (a.at || '').localeCompare(b.at || '') : (a, b) => landed(a) - landed(b);
+      rows = [...list].sort((a, b) => dir * cmp(a, b) || byAt(a, b)).map(a => [a, true, false]);
+    }
     const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + ' · ' + fmtTime(iso); };
-    body.innerHTML = `<table><thead><tr><th>Company</th><th>Role(s)</th><th>Timestamp</th><th class="int">Landed Interview?</th></tr></thead><tbody>${groups.map(([co, rs]) => rs.map((a, n) =>
-      `<tr class="${n ? 'cont' : ''}"><td class="co">${n ? '' : escapeHtml(co)}</td><td class="role">${escapeHtml(a.role || '')}${a.docs && a.docs.length ? `<span class="sub">${escapeHtml(a.docs.join(' · '))}</span>` : ''}</td><td class="when">${escapeHtml(when(a.at))}</td><td class="int"><button class="int-btn" data-k="${escapeHtml(a.company + '|' + a.role)}"></button></td></tr>`).join('')).join('')}</tbody></table>`;
+    const th = (c, label, cls) => `<th class="${cls || ''}" aria-sort="${col === c ? (dir > 0 ? 'ascending' : 'descending') : 'none'}"><button class="sort" data-col="${c}" title="Sort by ${label}">${label}<span class="arr">${col === c ? (dir > 0 ? '▲' : '▼') : ''}</span></button></th>`;
+    body.innerHTML = `<table><thead><tr>${th('company', 'Company')}${th('role', 'Role(s)')}${th('at', 'Timestamp')}${th('int', 'Landed Interview?', 'int')}</tr></thead><tbody>${rows.length ? rows.map(([a, showCo, cont]) =>
+      `<tr class="${cont ? 'cont' : ''}"><td class="co">${showCo ? escapeHtml(a.company) : ''}</td><td class="role">${escapeHtml(a.role || '')}${a.docs && a.docs.length ? `<span class="sub">${escapeHtml(a.docs.join(' · '))}</span>` : ''}</td><td class="when">${escapeHtml(when(a.at))}</td><td class="int"><button class="int-btn" data-k="${escapeHtml(intKey(a))}"></button></td></tr>`).join('')
+      : `<tr><td colspan="4" class="empty">No company or role matches “${escapeHtml(q)}”.</td></tr>`}</tbody></table>`;
+    body.querySelectorAll('button.sort').forEach(btn => btn.addEventListener('click', () => {
+      const c = btn.dataset.col;
+      if (appsSort.col === c) appsSort.dir = -appsSort.dir; else { appsSort.col = c; appsSort.dir = c === 'at' || c === 'int' ? -1 : 1; }   // newest / YES first on the first click
+      renderApps();
+    }));
     body.querySelectorAll('.int-btn').forEach(btn => {
       const k = btn.dataset.k, paint = () => { const yes = !!(interviews[k] && interviews[k].yes); btn.textContent = yes ? 'YES' : 'NO'; btn.classList.toggle('yes', yes); btn.setAttribute('aria-pressed', String(yes)); btn.title = `Landed an interview: ${yes ? 'yes' : 'no'}. Click to change`; };
       paint();
-      btn.addEventListener('click', () => { interviews[k] = { yes: !(interviews[k] && interviews[k].yes), at: new Date().toISOString() }; saveInterviews(); scheduleSync(); paint(); countInts(); });
+      btn.addEventListener('click', () => { interviews[k] = { yes: !(interviews[k] && interviews[k].yes), at: new Date().toISOString() }; saveInterviews(); scheduleSync(); paint(); appsStats(); });
     });
-    countInts();
   }
+  $('#appsSearch').addEventListener('input', renderApps);
   fetch('data/applications.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(d => { applications = d || { applications: [] }; renderApps(); }).catch(() => { applications = { applications: [] }; renderApps(); });
   $('#appsOpen').addEventListener('click', () => { if (location.hash === '#applications') closeCompare(); else location.hash = 'applications'; });
   $('#appsBack').addEventListener('click', () => closeCompare());
