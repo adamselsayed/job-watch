@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:55:01.833Z",
+  "updated_at": "2026-12-17T23:50:09.119Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3792,6 +3792,12 @@
       "at": "2026-12-16T19:12:54.461Z",
       "title": "Senior Manager, Product Development (MAD-AD-OR)",
       "company": "Hitachi"
+    },
+    "ashby:ServiceTitan:c7048778-b0e6-435a-bde6-fa9c7c5da1de": {
+      "status": "archived",
+      "at": "2026-12-17T23:50:07.603Z",
+      "title": "Senior Counsel, AI & Product",
+      "company": "ServiceTitan"
     }
   },
   "groups": {
