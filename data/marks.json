@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:04:06.205Z",
+  "updated_at": "2026-12-17T07:04:11.431Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3976,9 +3976,9 @@
       "stage": "discussion"
     },
     "ashby:propel:8583576c-0768-414f-960d-b85408ff316a": {
-      "at": "2026-12-17T05:45:15.990Z",
+      "at": "2026-12-17T07:04:07.554Z",
       "added": "2026-11-22T07:14:10.090000",
-      "pos": 14,
+      "pos": 15,
       "title": "Forward Deployed Product Manager",
       "company": "Propel",
       "url": "https://jobs.ashbyhq.com/propel/8583576c-0768-414f-960d-b85408ff316a",
@@ -4019,9 +4019,9 @@
       "stage": "pursuing"
     },
     "greenhouse:housecall:6270748004": {
-      "at": "2026-12-17T05:45:15.990Z",
+      "at": "2026-12-17T07:04:06.237Z",
       "added": "2026-11-27T05:07:32.650000",
-      "pos": 15,
+      "pos": 16,
       "title": "Senior Product Manager",
       "company": "Housecall Pro",
       "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6270748004",
@@ -4104,9 +4104,9 @@
       "at": "2026-12-02T22:11:44.195Z"
     },
     "greenhouse:bluerivertech:8241510": {
-      "at": "2026-12-17T06:58:09.692Z",
+      "at": "2026-12-17T07:04:09.929Z",
       "added": "2026-12-02T03:52:00.495000",
-      "pos": 12,
+      "pos": 13,
       "title": "Sr Product Manager, Autonomous Construction",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
@@ -4126,9 +4126,9 @@
       }
     },
     "greenhouse:bluerivertech:8335581": {
-      "at": "2026-12-17T06:58:09.692Z",
+      "at": "2026-12-17T07:04:08.721Z",
       "added": "2026-12-02T03:52:01.415000",
-      "pos": 13,
+      "pos": 14,
       "title": "Sr Product Manager, Large Ag Autonomy",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
@@ -4319,8 +4319,8 @@
     },
     "div:main": {
       "divider": true,
-      "pos": 16,
-      "at": "2026-12-17T07:04:04.704Z"
+      "pos": 12,
+      "at": "2026-12-17T07:04:09.929Z"
     }
   }
 }
