@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:52:48.233Z",
+  "updated_at": "2026-12-17T23:53:31.849Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4386,5 +4386,10 @@
       "vestYears": 4
     }
   },
-  "interviews": {}
+  "interviews": {
+    "Samsara|Product Manager": {
+      "yes": true,
+      "at": "2026-12-17T23:53:30.348Z"
+    }
+  }
 }
