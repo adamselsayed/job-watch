@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:51:45.471Z",
+  "updated_at": "2026-12-17T23:52:29.150Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4369,6 +4369,22 @@
       "divider": true,
       "pos": 6,
       "at": "2026-12-17T07:04:19.042Z"
+    },
+    "ashby:ServiceTitan:229a389b-d48f-44e2-87ee-06eb15eb1727": {
+      "at": "2026-12-17T23:52:27.633Z",
+      "added": "2026-12-17T23:52:27.633000",
+      "pos": 19,
+      "title": "Group Product Manager, Onboarding & Agentic Success",
+      "company": "ServiceTitan",
+      "url": "https://jobs.ashbyhq.com/ServiceTitan/229a389b-d48f-44e2-87ee-06eb15eb1727",
+      "location": "United States Remote",
+      "work": "remote",
+      "min": 198200,
+      "max": 297400,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
-  }
+  },
+  "interviews": {}
 }
