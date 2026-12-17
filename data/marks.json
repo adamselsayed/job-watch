@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:54:01.787Z",
+  "updated_at": "2026-12-17T23:54:05.347Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4400,8 +4400,8 @@
       "at": "2026-12-17T23:53:42.949Z"
     },
     "Toast|Senior PM, Toast Now": {
-      "yes": true,
-      "at": "2026-12-17T23:53:44.986Z"
+      "yes": false,
+      "at": "2026-12-17T23:54:03.846Z"
     },
     "Auction.com|Senior Product Manager": {
       "yes": true,
