@@ -694,3 +694,9 @@
   ats: manual   # own careers page; hires in Australia
   board: servicem8
   url: https://servicem8.com/careers
+
+- name: ServiceTitan
+  industry: Home Services & Local Marketplaces
+  ats: ashby
+  board: ServiceTitan
+  url: https://jobs.ashbyhq.com/ServiceTitan
