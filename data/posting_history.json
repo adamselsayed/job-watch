@@ -1,6 +1,36 @@
 {
 "note": "Every product role the sweep has seen, with the date the company posted it. Never pruned.",
 "postings": {
+"ashby:ServiceTitan:229a389b-d48f-44e2-87ee-06eb15eb1727": {
+"company": "ServiceTitan",
+"first_seen": "2026-12-17",
+"posted": "2026-12-14"
+},
+"ashby:ServiceTitan:5b319901-0ef2-4403-bc8d-b4f2ceb95371": {
+"company": "ServiceTitan",
+"first_seen": "2026-12-17",
+"posted": "2026-12-14"
+},
+"ashby:ServiceTitan:5c07a837-0a53-4722-a42d-dadb441441e0": {
+"company": "ServiceTitan",
+"first_seen": "2026-12-17",
+"posted": "2026-12-11"
+},
+"ashby:ServiceTitan:98774934-9701-440f-9851-cd427a9c812e": {
+"company": "ServiceTitan",
+"first_seen": "2026-12-17",
+"posted": "2026-12-14"
+},
+"ashby:ServiceTitan:c7048778-b0e6-435a-bde6-fa9c7c5da1de": {
+"company": "ServiceTitan",
+"first_seen": "2026-12-17",
+"posted": "2026-12-14"
+},
+"ashby:ServiceTitan:d9e055fc-85ad-41cb-8043-2796182f23f0": {
+"company": "ServiceTitan",
+"first_seen": "2026-12-17",
+"posted": "2026-12-14"
+},
 "ashby:angi:59a468ef-aef4-41a1-8bf2-5c920524e5d0": {
 "company": "Angi",
 "first_seen": "2026-11-01",
@@ -15,6 +45,11 @@
 "company": "Angi",
 "first_seen": "2026-11-01",
 "posted": "2026-05-29"
+},
+"ashby:aurora-operations-inc:3edc3bdc-396f-455e-b2e4-4e9a2cfffd52": {
+"company": "Aurora",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
 },
 "ashby:aurora-operations-inc:4e0e2edf-fdbd-4d4d-b589-c863d9de6150": {
 "company": "Aurora",
@@ -321,6 +356,16 @@
 "first_seen": "2026-12-08",
 "posted": "2026-11-17"
 },
+"greenhouse:gomotive:8953002002": {
+"company": "Motive",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
+},
+"greenhouse:gomotive:8978910002": {
+"company": "Motive",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
+},
 "greenhouse:honor:8935840002": {
 "company": "Honor",
 "first_seen": "2026-11-11",
@@ -375,6 +420,11 @@
 "company": "Housecall Pro",
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
+},
+"greenhouse:housecall:6298294004": {
+"company": "Housecall Pro",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
 },
 "greenhouse:komodohealth:8599153002": {
 "company": "Komodo Health",
@@ -561,6 +611,11 @@
 "first_seen": "2026-12-03",
 "posted": "2026-11-25"
 },
+"greenhouse:samsara:8439071": {
+"company": "Samsara",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
+},
 "greenhouse:scoutmotors:5046782007": {
 "company": "Scout Motors",
 "first_seen": "2026-11-09",
@@ -645,6 +700,11 @@
 "company": "Smartsheet",
 "first_seen": "2026-10-30",
 "posted": "2026-10-22"
+},
+"greenhouse:smartsheet:8498350": {
+"company": "Smartsheet",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
 },
 "greenhouse:taskrabbit:8301199": {
 "company": "Taskrabbit",
@@ -2225,6 +2285,11 @@
 "company": "ServiceNow",
 "first_seen": "2026-12-16",
 "posted": "2026-12-16"
+},
+"sitemap:careers.servicenow.com:jbr0005615": {
+"company": "ServiceNow",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
 },
 "smartrecruiters:Carecom1:3743990015782736": {
 "company": "Care.com",
@@ -4432,5 +4497,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-17T19:38:56+00:00"
+"updated_at": "2026-12-17T20:46:28+00:00"
 }
