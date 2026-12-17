@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:44:33.217Z",
+  "updated_at": "2026-12-17T05:45:07.454Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3904,7 +3904,7 @@
       "stage": "pursuing"
     },
     "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026143821EXTERNALENUS": {
-      "at": "2026-12-15T19:25:47.929Z",
+      "at": "2026-12-17T05:45:05.953Z",
       "added": "2026-12-15T19:25:47.929000",
       "pos": 19,
       "title": "Director, Product",
@@ -3916,7 +3916,8 @@
       "max": 257888,
       "bonusPct": null,
       "equity": null,
-      "vestYears": 4
+      "vestYears": 4,
+      "stage": "pursuing"
     },
     "phenom:www.jobs-ups.com/us/en:UPBUPSGLOBALR26034745EXTERNALENUS": {
       "removed": true,
