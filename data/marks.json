@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:54:29.520Z",
+  "updated_at": "2026-12-17T23:57:59.119Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3840,6 +3840,12 @@
       "at": "2026-12-17T23:51:43.947Z",
       "title": "Applied Product Manager, AI Agents",
       "company": "Samsara"
+    },
+    "ashby:ServiceTitan:5b319901-0ef2-4403-bc8d-b4f2ceb95371": {
+      "status": "archived",
+      "at": "2026-12-17T23:57:57.598Z",
+      "title": "Principal Product Manager, Consumer Marketplace (Homh)",
+      "company": "ServiceTitan"
     }
   },
   "groups": {
