@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:12:55.995Z",
+  "updated_at": "2026-12-17T05:44:29.342Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3874,26 +3874,8 @@
   },
   "compare": {
     "smartrecruiters:ServiceNow:744000161905202": {
-      "at": "2026-11-27T05:02:44.600Z",
-      "added": "2026-11-21T02:23:22.678000",
-      "title": "Product Strategy Sr Manager ",
-      "company": "ServiceNow",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161905202-product-strategy-sr-manager-",
-      "location": "San Diego, California, United States",
-      "work": "remote",
-      "min": 148900,
-      "max": 260600,
-      "bonusPct": 20,
-      "equity": 203000,
-      "vestYears": 4,
-      "pos": 0,
-      "est": {
-        "bonus": false,
-        "equity": true,
-        "note": "Levels.fyi average stock at IC4 Principal PM, US",
-        "at": "2026-11-22T06:05:05.877Z"
-      },
-      "stage": "interview"
+      "removed": true,
+      "at": "2026-12-17T05:44:27.840Z"
     },
     "greenhouse:chargepoint:8807454002": {
       "removed": true,
