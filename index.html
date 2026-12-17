@@ -425,7 +425,11 @@
   #compareView tr.moving .grip-h { cursor: grabbing; color: var(--accent); }
   #compareView tbody tr:hover td:first-child { box-shadow: none; }
   #compareView tr.div td { height: auto; padding: 0 !important; border-top: 0; }
-  #compareView tr.div hr { margin: 0; border: 0; height: 5px; background: var(--accent); }
+  #compareView tr.div td { position: relative; }
+  #compareView tr.div .div-bar { height: 10px; background: var(--accent); cursor: grab; touch-action: none; }
+  #compareView tr.div .div-bar::before { content: ""; position: absolute; inset: -7px 0; }   /* a taller grab area than the line itself */
+  #compareView tr.div .div-bar:hover, #compareView tr.div .div-bar:focus-visible { filter: brightness(1.25); outline: none; }
+  #compareView tr.div.moving .div-bar { cursor: grabbing; filter: brightness(1.4); }
   #compareView td.co { max-width: 150px; color: var(--text); }
   #compareView td.title { max-width: 0; width: 34%; }   /* takes the slack; long titles ellipsize instead of widening the table */
   #compareView td.title .sub { display: block; overflow: hidden; text-overflow: ellipsis; }
@@ -596,7 +600,7 @@
     </div>
     <div class="card" id="cmpBody"></div>
     <details class="foot"><summary>How these numbers work · dashed boxes are Levels.fyi estimates</summary>
-      <p>Salary and remote status are filled in from the posting when it states them; everything is editable. Click a company name for a one-screen company summary (researched by Claude when you ask it to “fill briefs”). Dashed boxes are bonus and equity estimates from Levels.fyi, filled in by Claude when you ask it to “fill estimates”; type over them any time. Drag the dots at the left of a row to reorder. The green line is a divider: drag roles above or below it to split the list in two. Bonus amount = bonus % × salary, shown from the salary midpoint to the high end. Equity per year = grant ÷ vesting years. 50% of range = the midpoint between starting and high-end salary. Total = salary + bonus + equity per year, shown from the salary midpoint (the expected floor for an offer) to the high end.</p></details>
+      <p>Salary and remote status are filled in from the posting when it states them; everything is editable. Click a company name for a one-screen company summary (researched by Claude when you ask it to “fill briefs”). Dashed boxes are bonus and equity estimates from Levels.fyi, filled in by Claude when you ask it to “fill estimates”; type over them any time. Drag the dots at the left of a row to reorder. The green line is a divider: drag it where you want it, and drag roles above or below it to split the list in two. Bonus amount = bonus % × salary, shown from the salary midpoint to the high end. Equity per year = grant ÷ vesting years. 50% of range = the midpoint between starting and high-end salary. Total = salary + bonus + equity per year, shown from the salary midpoint (the expected floor for an offer) to the high end.</p></details>
   </section>
 
   <section class="brief-wrap">
@@ -1549,7 +1553,7 @@
     body.innerHTML = `<table><thead><tr><th class="grip"></th><th class="stg" title="Click a dot to cycle: none, Pursuing, Discussion, Interview">Stage</th><th>Company</th><th class="grd" title="Claude's grade of how stable and successful the company is">Grade</th><th>Role</th><th>Remote</th><th class="num">Starting salary</th><th class="num">50% of range<br>(midpoint)</th><th class="num">High-end salary</th><th class="num">Bonus %<br>and amount</th><th class="num">Equity grant<br>and vesting years</th><th class="num" title="From the salary midpoint to the high end">Total comp, annual<br>(midpoint to high)</th><th></th></tr></thead><tbody>${
       rows.map(([k, it]) => {
         const gripSvg = '<svg viewBox="0 0 12 18" width="10" height="15" fill="currentColor" aria-hidden="true"><circle cx="3" cy="3" r="1.5"/><circle cx="9" cy="3" r="1.5"/><circle cx="3" cy="9" r="1.5"/><circle cx="9" cy="9" r="1.5"/><circle cx="3" cy="15" r="1.5"/><circle cx="9" cy="15" r="1.5"/></svg>';
-        if (it.divider) return `<tr data-key="${escapeHtml(k)}" class="div" aria-label="Divider"><td colspan="13"><hr></td></tr>`;
+        if (it.divider) return `<tr data-key="${escapeHtml(k)}" class="div"><td colspan="13"><div class="div-bar" tabindex="0" role="separator" title="Drag to move the divider (or press ↑ / ↓)" aria-label="Divider: drag, or press up or down arrow to move"></div></td></tr>`;
         const j = jobs.find(x => x.key === k), gone = !j || j.status === 'closed';
         // est: set by Claude's on-request Levels.fyi lookup for the fields it filled in; a flag clears once that field is edited by hand
         const est = it.est || {}, estTip = ` title="Estimate: ${escapeHtml(est.note || 'based on Levels.fyi data')}. Type over it any time."`;
@@ -1596,9 +1600,9 @@
         inp.addEventListener('change', () => { if (f !== 'bonusPct' && f !== 'vestYears') inp.value = val(it[f]); });
         inp.addEventListener('keydown', e => { if (e.key === 'Enter') inp.blur(); });
       });
-      } else continue;   // the divider has no controls: roles are dragged past it
+      }
       // reorder: pointer events (mouse and touch alike) move the row live; the new order is saved on release
-      const grip = tr.querySelector('.grip-h'), tbody = tr.parentElement;
+      const grip = tr.querySelector('.grip-h, .div-bar'), tbody = tr.parentElement;   // the divider's whole bar is its handle
       const saveOrder = () => { const at = new Date().toISOString(); [...tbody.children].forEach((r, n) => { const x = compare[r.dataset.key]; if (x && x.pos !== n) { x.pos = n; x.at = at; } }); saveCompare(); scheduleSync(); };
       grip.addEventListener('pointerdown', e => {
         if (e.button) return; e.preventDefault(); grip.setPointerCapture(e.pointerId); tr.classList.add('moving'); let moved = false;
@@ -1616,7 +1620,7 @@
         const sib = e.key === 'ArrowUp' ? tr.previousElementSibling : tr.nextElementSibling; if (!sib) return;
         tbody.insertBefore(tr, e.key === 'ArrowUp' ? sib : sib.nextSibling); grip.focus(); saveOrder();
       });
-      tr.querySelector('.x').addEventListener('click', () => { compare[k] = { removed: true, at: new Date().toISOString() }; saveCompare(); scheduleSync(); renderCompare(); });
+      if (!it.divider) tr.querySelector('.x').addEventListener('click', () => { compare[k] = { removed: true, at: new Date().toISOString() }; saveCompare(); scheduleSync(); renderCompare(); });
     }
     cmpPaint(); cmpFit();
   }
