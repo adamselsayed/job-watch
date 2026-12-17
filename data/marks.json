@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:50:11.125Z",
+  "updated_at": "2026-12-17T23:50:12.753Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3803,6 +3803,12 @@
       "status": "archived",
       "at": "2026-12-17T23:50:09.612Z",
       "title": "Head of Product, Fintech",
+      "company": "ServiceTitan"
+    },
+    "ashby:ServiceTitan:229a389b-d48f-44e2-87ee-06eb15eb1727": {
+      "status": "applied",
+      "at": "2026-12-17T23:50:11.236Z",
+      "title": "Group Product Manager, Onboarding & Agentic Success",
       "company": "ServiceTitan"
     }
   },
