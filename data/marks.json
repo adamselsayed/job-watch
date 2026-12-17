@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:51:23.702Z",
+  "updated_at": "2026-12-17T23:51:45.471Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3834,6 +3834,12 @@
       "at": "2026-12-17T23:51:22.181Z",
       "title": "Customer Products Lead",
       "company": "Aurora"
+    },
+    "greenhouse:samsara:8439071": {
+      "status": "archived",
+      "at": "2026-12-17T23:51:43.947Z",
+      "title": "Applied Product Manager, AI Agents",
+      "company": "Samsara"
     }
   },
   "groups": {
