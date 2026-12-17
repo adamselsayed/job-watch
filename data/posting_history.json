@@ -2961,6 +2961,11 @@
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
 },
+"talentbrew:jobs.bd.com/en:104729367536": {
+"company": "BD",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
+},
 "talentbrew:jobs.bd.com/en:97521822000": {
 "company": "BD",
 "first_seen": "2026-11-11",
@@ -3520,6 +3525,16 @@
 "company": "Ford",
 "first_seen": "2026-12-16",
 "posted": "2026-12-16"
+},
+"talentbrew:www.careers.ford.com/en:104726675872": {
+"company": "Ford",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
+},
+"talentbrew:www.careers.ford.com/en:104726676848": {
+"company": "Ford",
+"first_seen": "2026-12-17",
+"posted": "2026-12-17"
 },
 "talentbrew:www.careers.ford.com/en:98847422048": {
 "company": "Ford",
@@ -4386,6 +4401,16 @@
 "first_seen": "2026-12-07",
 "posted": "2026-12-06"
 },
+"workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2031485": {
+"company": "NVIDIA",
+"first_seen": "2026-12-16",
+"posted": "2026-12-16"
+},
+"workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2031880": {
+"company": "NVIDIA",
+"first_seen": "2026-12-16",
+"posted": "2026-12-15"
+},
 "workday:recar.wd108/SLATEcareers:JR100958": {
 "company": "Slate Auto",
 "first_seen": "2026-12-10",
@@ -4407,5 +4432,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-17T16:34:04+00:00"
+"updated_at": "2026-12-17T19:38:56+00:00"
 }
