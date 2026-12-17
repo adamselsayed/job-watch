@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:53:44.450Z",
+  "updated_at": "2026-12-17T23:53:47.066Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4398,6 +4398,14 @@
     "Ting Labs|Senior PM, Consumer Products": {
       "yes": true,
       "at": "2026-12-17T23:53:42.949Z"
+    },
+    "Toast|Senior PM, Toast Now": {
+      "yes": true,
+      "at": "2026-12-17T23:53:44.986Z"
+    },
+    "Auction.com|Senior Product Manager": {
+      "yes": true,
+      "at": "2026-12-17T23:53:45.565Z"
     }
   }
 }
