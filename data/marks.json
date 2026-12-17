@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:54:16.222Z",
+  "updated_at": "2026-12-17T23:54:29.520Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4422,6 +4422,10 @@
     "ServiceNow|Product Strategy, Sr Manager": {
       "yes": true,
       "at": "2026-12-17T23:54:14.719Z"
+    },
+    "Rivian & VW Group Technologies|Sr PM, Mapping": {
+      "yes": true,
+      "at": "2026-12-17T23:54:28.020Z"
     }
   }
 }
