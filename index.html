@@ -402,7 +402,26 @@
   #cmpOpen b { position: absolute; top: -6px; right: -7px; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 999px; display: grid; place-items: center;
     font: 700 11px/1 "Instrument Sans", sans-serif; font-variant-numeric: tabular-nums; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
   #cmpOpen.has b { background: var(--new); color: var(--bg); border-color: var(--bg); }
-  #compareView[hidden] { display: none; }
+  #compareView[hidden], #appsView[hidden] { display: none; }
+  header nav.hist button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  #appsView .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 16px; }
+  #appsView .top h2 { font: 500 30px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; }
+  #appsView .top .sub, #appsView .foot { font-size: 13.5px; color: var(--muted); }
+  #appsView .foot { margin: 12px 4px 0; }
+  #appsView .card { background: var(--surface); border-radius: 16px; overflow-x: auto; }
+  #appsView table { table-layout: auto; width: 100%; }
+  #appsView th, #appsView td { padding: 12px 16px; text-align: left; vertical-align: top; }
+  #appsView th:first-child, #appsView td:first-child { padding-left: 22px; }
+  #appsView td.co { font-weight: 600; font-size: 15px; width: 24%; }
+  #appsView td.role { font-size: 15px; } #appsView td.role .sub { display: block; font-size: 12.5px; color: var(--muted); }
+  #appsView td.when { white-space: nowrap; width: 1%; font-variant-numeric: tabular-nums; }
+  #appsView tr.cont td { border-top-color: transparent; padding-top: 0; }
+  #appsView tbody tr:hover td:first-child { box-shadow: none; }
+  #appsView .empty { padding: 28px 24px; }
+  @media (max-width: 760px) {
+    #appsView table { display: table; } #appsView thead { display: table-header-group; } #appsView tbody { display: table-row-group; }
+    #appsView tr { display: table-row; padding: 0; } #appsView td { display: table-cell; border-top: 1px solid var(--border); }
+  }
   .wrap.comparing :is(.brief-wrap, .layout, .note) { display: none; }
   .wrap.comparing { padding-bottom: 20px; }
   #compareView .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 16px; }
@@ -548,6 +567,7 @@
     <h1>Job Watch</h1>
     <span class="sub" id="generated">Loading…</span>
     <span class="spacer"></span>
+    <nav class="hist" aria-label="Applications History"><button id="appsOpen" aria-pressed="false" title="Resumes and applications, from your Career Claude Files folder">Applications History</button></nav>
     <button id="cmpOpen" class="icon cmp" aria-pressed="false" aria-label="Compare roles" title="Compare roles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="9.3" r="3.1" fill="currentColor" stroke="none"/><circle cx="18" cy="6.7" r="3.1" fill="currentColor" stroke="none"/><path d="M2.8 14.6 21.2 10.6"/><path d="M12 13.4 8.4 21h7.2z" fill="currentColor"/></svg><b>0</b></button>
     <span class="pv-wrap">
       <button id="privacyBtn" class="icon" aria-pressed="false" aria-haspopup="menu" aria-expanded="false" aria-label="Privacy mode" title="Privacy mode"></button>
@@ -601,6 +621,16 @@
     <div class="card" id="cmpBody"></div>
     <details class="foot"><summary>How these numbers work · dashed boxes are Levels.fyi estimates</summary>
       <p>Salary and remote status are filled in from the posting when it states them; everything is editable. Click a company name for a one-screen company summary (researched by Claude when you ask it to “fill briefs”). Dashed boxes are bonus and equity estimates from Levels.fyi, filled in by Claude when you ask it to “fill estimates”; type over them any time. Drag the dots at the left of a row to reorder. The green line is a divider: drag it where you want it, and drag roles above or below it to split the list in two. Bonus amount = bonus % × salary, shown from the salary midpoint to the high end. Equity per year = grant ÷ vesting years. 50% of range = the midpoint between starting and high-end salary. Total = salary + bonus + equity per year, shown from the salary midpoint (the expected floor for an offer) to the high end.</p></details>
+  </section>
+
+  <section id="appsView" hidden>
+    <div class="top">
+      <button id="appsBack">← Dashboard</button>
+      <h2>Applications History</h2>
+      <span class="sub" id="appsCount"></span>
+    </div>
+    <div class="card" id="appsBody"></div>
+    <p class="foot" id="appsFoot"></p>
   </section>
 
   <section class="brief-wrap">
@@ -1638,10 +1668,30 @@
   }
   addEventListener('resize', cmpFit);
   function showCompare() {
-    const on = location.hash === '#compare';
-    $('#compareView').hidden = !on; document.querySelector('.wrap').classList.toggle('comparing', on);
-    renderCompare(); if (on) scrollTo(0, 0);
+    const on = location.hash === '#compare', apps = location.hash === '#applications';
+    $('#compareView').hidden = !on; $('#appsView').hidden = !apps; document.querySelector('.wrap').classList.toggle('comparing', on || apps);
+    $('#appsOpen').setAttribute('aria-pressed', String(apps));
+    renderCompare(); if (apps) renderApps(); if (on || apps) scrollTo(0, 0);
   }
+  // ---- Applications History: a table of the resumes saved in the Career Claude Files folder (data/applications.json,
+  // refreshed by Claude on request). One line per role, grouped under its company, newest company first.
+  let applications = null;
+  function renderApps() {
+    const body = $('#appsBody'); if ($('#appsView').hidden) return;
+    if (!applications) { body.innerHTML = '<div class="empty">Loading…</div>'; return; }
+    const list = applications.applications || [], by = {};
+    for (const a of list) (by[a.company] = by[a.company] || []).push(a);
+    const groups = Object.entries(by).map(([co, rs]) => [co, rs.sort((a, b) => (b.at || '').localeCompare(a.at || ''))]).sort((a, b) => (b[1][0].at || '').localeCompare(a[1][0].at || ''));
+    $('#appsCount').textContent = `${list.length} role${list.length === 1 ? '' : 's'} at ${groups.length} compan${groups.length === 1 ? 'y' : 'ies'}`;
+    $('#appsFoot').textContent = `Source: ${applications.source || 'Career Claude Files'}. The timestamp is when the first file for that role was saved there. Ask Claude to “update applications” to refresh${applications.updated_at ? ` (last refreshed ${fmtDate(applications.updated_at)})` : ''}.`;
+    if (!list.length) { body.innerHTML = '<div class="empty">No applications recorded yet.</div>'; return; }
+    const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + ' · ' + fmtTime(iso); };
+    body.innerHTML = `<table><thead><tr><th>Company</th><th>Role(s)</th><th>Timestamp</th></tr></thead><tbody>${groups.map(([co, rs]) => rs.map((a, n) =>
+      `<tr class="${n ? 'cont' : ''}"><td class="co">${n ? '' : escapeHtml(co)}</td><td class="role">${escapeHtml(a.role || '')}${a.docs && a.docs.length ? `<span class="sub">${escapeHtml(a.docs.join(' · '))}</span>` : ''}</td><td class="when">${escapeHtml(when(a.at))}</td></tr>`).join('')).join('')}</tbody></table>`;
+  }
+  fetch('data/applications.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(d => { applications = d || { applications: [] }; renderApps(); }).catch(() => { applications = { applications: [] }; renderApps(); });
+  $('#appsOpen').addEventListener('click', () => { if (location.hash === '#applications') closeCompare(); else location.hash = 'applications'; });
+  $('#appsBack').addEventListener('click', () => closeCompare());
   const closeCompare = () => { window.history.replaceState(null, '', location.pathname + location.search); showCompare(); };
   $('#cmpOpen').addEventListener('click', () => { if (location.hash === '#compare') closeCompare(); else location.hash = 'compare'; });
   $('#cmpBack').addEventListener('click', closeCompare);
