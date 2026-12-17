@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:04:00.319Z",
+  "updated_at": "2026-12-17T07:04:06.205Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4148,9 +4148,9 @@
       }
     },
     "talentbrew:jobs.bd.com/en:101619708224": {
-      "at": "2026-12-17T05:45:15.990Z",
+      "at": "2026-12-17T07:04:04.704Z",
       "added": "2026-12-02T21:59:37.786000",
-      "pos": 16,
+      "pos": 17,
       "title": "Sr Global Product Manager",
       "company": "BD",
       "url": "https://jobs.bd.com/en/job/san-diego/sr-global-product-manager/159/101619708224",
@@ -4181,9 +4181,9 @@
       "at": "2026-12-11T08:45:37.558Z"
     },
     "avature:jobs.siemens.com/en_US/externaljobs:531273": {
-      "at": "2026-12-17T05:45:15.990Z",
+      "at": "2026-12-17T07:04:03.275Z",
       "added": "2026-12-04T22:30:05.522000",
-      "pos": 17,
+      "pos": 18,
       "title": "Senior Teamcenter Platform Product Manager (Remote Position, US Based)",
       "company": "Siemens",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531273",
@@ -4319,8 +4319,8 @@
     },
     "div:main": {
       "divider": true,
-      "pos": 100000000,
-      "at": ""
+      "pos": 16,
+      "at": "2026-12-17T07:04:04.704Z"
     }
   }
 }
