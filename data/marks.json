@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:08:55.492Z",
+  "updated_at": "2026-12-18T18:08:59.751Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3858,6 +3858,12 @@
       "at": "2026-12-18T18:08:53.970Z",
       "title": "Technical Product Analyst",
       "company": "NVIDIA"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2032023EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-18T18:08:58.228Z",
+      "title": "Product Lifecycle New Product Program Manager (Hybrid)",
+      "company": "Cisco"
     }
   },
   "groups": {
