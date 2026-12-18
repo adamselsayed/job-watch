@@ -1636,6 +1636,11 @@
 "first_seen": "2026-12-07",
 "posted": "2026-12-07"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2032023EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2032259EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-12-03",
@@ -2240,6 +2245,11 @@
 "company": "ServiceNow",
 "first_seen": "2026-12-07",
 "posted": "2026-11-25"
+},
+"sitemap:careers.servicenow.com:jbr0002821": {
+"company": "ServiceNow",
+"first_seen": "2026-12-18",
+"posted": "2026-12-09"
 },
 "sitemap:careers.servicenow.com:jbr0002987": {
 "company": "ServiceNow",
@@ -3601,6 +3611,11 @@
 "first_seen": "2026-12-17",
 "posted": "2026-12-17"
 },
+"talentbrew:www.careers.ford.com/en:104739691968": {
+"company": "Ford",
+"first_seen": "2026-12-18",
+"posted": "2026-12-17"
+},
 "talentbrew:www.careers.ford.com/en:98847422048": {
 "company": "Ford",
 "first_seen": "2026-11-05",
@@ -4497,5 +4512,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-17T20:46:28+00:00"
+"updated_at": "2026-12-18T04:27:15+00:00"
 }
