@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:15:58.026Z",
+  "updated_at": "2026-12-18T18:17:08.487Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3918,6 +3918,12 @@
       "at": "2026-12-18T18:15:56.504Z",
       "title": "Principal Product Manager",
       "company": "Siemens"
+    },
+    "workday:mpc.wd1/MPCCareers:00024451": {
+      "status": "archived",
+      "at": "2026-12-18T18:17:06.966Z",
+      "title": "Lead Product Owner, Middle Office",
+      "company": "Marathon Petroleum"
     }
   },
   "groups": {
