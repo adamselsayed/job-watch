@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:08:59.751Z",
+  "updated_at": "2026-12-18T18:09:06.572Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3863,6 +3863,12 @@
       "status": "archived",
       "at": "2026-12-18T18:08:58.228Z",
       "title": "Product Lifecycle New Product Program Manager (Hybrid)",
+      "company": "Cisco"
+    },
+    "phenom:careers.cisco.com/global/en:CISCISGLOBAL2034534EXTERNALENGLOBAL": {
+      "status": "archived",
+      "at": "2026-12-18T18:09:05.050Z",
+      "title": "Product and Programme , Global Value Strategy - Splunk (Remote)",
       "company": "Cisco"
     }
   },
