@@ -1676,6 +1676,11 @@
 "first_seen": "2026-12-13",
 "posted": "2026-12-11"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2034534EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2034782EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-12-16",
@@ -3681,6 +3686,16 @@
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
 },
+"talentbrew:www.kaiserpermanentejobs.org/en:104751183568": {
+"company": "Kaiser Permanente",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
+"talentbrew:www.kaiserpermanentejobs.org/en:104751183632": {
+"company": "Kaiser Permanente",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
 "talentbrew:www.kaiserpermanentejobs.org/en:90303339072": {
 "company": "Kaiser Permanente",
 "first_seen": "2026-12-09",
@@ -4512,5 +4527,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-18T04:27:15+00:00"
+"updated_at": "2026-12-18T16:12:32+00:00"
 }
