@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:02:32.193Z",
+  "updated_at": "2026-12-18T01:02:42.793Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4378,7 +4378,7 @@
       "at": "2026-12-17T23:52:46.732Z"
     },
     "ashby:ServiceTitan:229a389b-d48f-44e2-87ee-06eb15eb1727": {
-      "at": "2026-12-17T23:52:35.949Z",
+      "at": "2026-12-18T01:02:41.291Z",
       "added": "2026-12-17T23:52:27.633000",
       "pos": 5,
       "title": "Group Product Manager, Onboarding & Agentic Success",
@@ -4390,7 +4390,8 @@
       "max": 297400,
       "bonusPct": null,
       "equity": null,
-      "vestYears": 4
+      "vestYears": 4,
+      "stage": "pursuing"
     },
     "greenhouse:housecall:6298294004": {
       "at": "2026-12-18T01:02:30.142Z",
