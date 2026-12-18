@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:02:23.469Z",
+  "updated_at": "2026-12-18T01:02:32.193Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4030,9 +4030,9 @@
       "stage": "discussion"
     },
     "ashby:propel:8583576c-0768-414f-960d-b85408ff316a": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-11-22T07:14:10.090000",
-      "pos": 17,
+      "pos": 18,
       "title": "Forward Deployed Product Manager",
       "company": "Propel",
       "url": "https://jobs.ashbyhq.com/propel/8583576c-0768-414f-960d-b85408ff316a",
@@ -4051,9 +4051,9 @@
       }
     },
     "workable:busright:1B13C5DAD8": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-11-23T20:30:17.545000",
-      "pos": 12,
+      "pos": 13,
       "title": "Head of Product",
       "company": "BusRight",
       "url": "https://apply.workable.com/busright/j/1B13C5DAD8/",
@@ -4073,9 +4073,9 @@
       "stage": "pursuing"
     },
     "greenhouse:housecall:6270748004": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:30.691Z",
       "added": "2026-11-27T05:07:32.650000",
-      "pos": 9,
+      "pos": 10,
       "title": "Senior Product Manager",
       "company": "Housecall Pro",
       "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6270748004",
@@ -4091,7 +4091,8 @@
         "equity": true,
         "note": "guess: Levels.fyi PM and Senior PM submissions show base pay only; private company (paper equity)",
         "at": "2026-11-28T00:09:32.000Z"
-      }
+      },
+      "stage": "pursuing"
     },
     "greenhouse:housecall:6196648004": {
       "removed": true,
@@ -4106,9 +4107,9 @@
       "at": "2026-12-11T08:45:35.984Z"
     },
     "greenhouse:onxmaps:4725528006": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-11-27T06:25:12.572000",
-      "pos": 13,
+      "pos": 14,
       "title": "Head of Product, Angling",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4725528006",
@@ -4128,9 +4129,9 @@
       }
     },
     "greenhouse:onxmaps:4722280006": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-11-27T06:27:09.380000",
-      "pos": 14,
+      "pos": 15,
       "title": "Product Launch Manager",
       "company": "onX",
       "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4722280006",
@@ -4158,9 +4159,9 @@
       "at": "2026-12-02T22:11:44.195Z"
     },
     "greenhouse:bluerivertech:8241510": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-02T03:52:00.495000",
-      "pos": 15,
+      "pos": 16,
       "title": "Sr Product Manager, Autonomous Construction",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
@@ -4180,9 +4181,9 @@
       }
     },
     "greenhouse:bluerivertech:8335581": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-02T03:52:01.415000",
-      "pos": 16,
+      "pos": 17,
       "title": "Sr Product Manager, Large Ag Autonomy",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
@@ -4202,9 +4203,9 @@
       }
     },
     "talentbrew:jobs.bd.com/en:101619708224": {
-      "at": "2026-12-17T23:52:35.949Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-02T21:59:37.786000",
-      "pos": 18,
+      "pos": 19,
       "title": "Sr Global Product Manager",
       "company": "BD",
       "url": "https://jobs.bd.com/en/job/san-diego/sr-global-product-manager/159/101619708224",
@@ -4235,9 +4236,9 @@
       "at": "2026-12-11T08:45:37.558Z"
     },
     "avature:jobs.siemens.com/en_US/externaljobs:531273": {
-      "at": "2026-12-17T23:52:35.949Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-04T22:30:05.522000",
-      "pos": 19,
+      "pos": 20,
       "title": "Senior Teamcenter Platform Product Manager (Remote Position, US Based)",
       "company": "Siemens",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531273",
@@ -4282,9 +4283,9 @@
       }
     },
     "greenhouse:scoutmotors:5279028007": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-11T19:36:25.416000",
-      "pos": 11,
+      "pos": 12,
       "title": "Senior Manager,  Digital Product Management-Vehicle Transaction Platform",
       "company": "Scout Motors",
       "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5279028007",
@@ -4326,9 +4327,9 @@
       }
     },
     "workday:recar.wd108/SLATEcareers:JR100958": {
-      "at": "2026-12-18T01:01:40.496Z",
+      "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-11T19:37:07.385000",
-      "pos": 10,
+      "pos": 11,
       "title": "Sr. Product Manager, Customer Success",
       "company": "Slate Auto",
       "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-WA/Sr-Product-Manager--Sales---Services_JR100958",
@@ -4392,9 +4393,9 @@
       "vestYears": 4
     },
     "greenhouse:housecall:6298294004": {
-      "at": "2026-12-18T01:02:21.950Z",
+      "at": "2026-12-18T01:02:30.142Z",
       "added": "2026-12-18T01:02:21.950000",
-      "pos": 20,
+      "pos": 9,
       "title": "Senior Product Manager (Scheduling)",
       "company": "Housecall Pro",
       "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6298294004",
@@ -4404,7 +4405,8 @@
       "max": 207000,
       "bonusPct": null,
       "equity": null,
-      "vestYears": 4
+      "vestYears": 4,
+      "stage": "pursuing"
     }
   },
   "interviews": {
