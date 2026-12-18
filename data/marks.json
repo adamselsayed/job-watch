@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:01:41.998Z",
+  "updated_at": "2026-12-18T01:02:23.469Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4387,6 +4387,21 @@
       "work": "remote",
       "min": 198200,
       "max": 297400,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
+    },
+    "greenhouse:housecall:6298294004": {
+      "at": "2026-12-18T01:02:21.950Z",
+      "added": "2026-12-18T01:02:21.950000",
+      "pos": 20,
+      "title": "Senior Product Manager (Scheduling)",
+      "company": "Housecall Pro",
+      "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6298294004",
+      "location": "United States",
+      "work": "remote",
+      "min": 141000,
+      "max": 207000,
       "bonusPct": null,
       "equity": null,
       "vestYears": 4
