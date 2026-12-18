@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:20:44.374Z",
+  "updated_at": "2026-12-18T21:20:46.023Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4189,26 +4189,8 @@
       "at": "2026-12-18T21:20:42.872Z"
     },
     "greenhouse:onxmaps:4722280006": {
-      "at": "2026-12-18T01:02:29.417Z",
-      "added": "2026-11-27T06:27:09.380000",
-      "pos": 15,
-      "title": "Product Launch Manager",
-      "company": "onX",
-      "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4722280006",
-      "location": "Bozeman, Montana, United States; Missoula, Montana, United States; Open to Remote",
-      "work": "remote",
-      "min": null,
-      "max": null,
-      "bonusPct": 10,
-      "equity": 40000,
-      "vestYears": 4,
-      "stage": "pursuing",
-      "est": {
-        "bonus": true,
-        "equity": true,
-        "note": "guess: one Levels.fyi submission, base pay only; private company (paper equity)",
-        "at": "2026-11-28T00:09:32.000Z"
-      }
+      "removed": true,
+      "at": "2026-12-18T21:20:44.522Z"
     },
     "workday:generalmotors.wd5/Careers_GM:JR-202624816": {
       "removed": true,
