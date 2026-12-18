@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:02:42.793Z",
+  "updated_at": "2026-12-18T18:08:52.994Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3846,6 +3846,12 @@
       "at": "2026-12-17T23:57:57.598Z",
       "title": "Principal Product Manager, Consumer Marketplace (Homh)",
       "company": "ServiceTitan"
+    },
+    "rippling:fieldpulse:f69960ac-08a7-4cd8-88cf-2131aeb9e45f": {
+      "status": "archived",
+      "at": "2026-12-18T18:08:51.470Z",
+      "title": "Product Manager",
+      "company": "FieldPulse"
     }
   },
   "groups": {
