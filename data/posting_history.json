@@ -2076,6 +2076,11 @@
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
 },
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1129287EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
 "phenom:vgcareers.virgingalactic.com/global/en:VGNVGEUS2213EXTERNALENGLOBAL": {
 "company": "Virgin Galactic",
 "first_seen": "2026-10-30",
@@ -4101,6 +4106,11 @@
 "first_seen": "2026-12-10",
 "posted": "2026-11-06"
 },
+"workday:mpc.wd1/MPCCareers:00024451": {
+"company": "Marathon Petroleum",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
 "workday:mpc.wd1/MPCCareers:00024770": {
 "company": "Marathon Petroleum",
 "first_seen": "2026-12-10",
@@ -4567,5 +4577,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-18T21:24:06+00:00"
+"updated_at": "2026-12-18T22:11:12+00:00"
 }
