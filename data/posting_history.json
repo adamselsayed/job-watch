@@ -166,6 +166,11 @@
 "first_seen": "2026-10-30",
 "posted": "2026-08-07"
 },
+"breezy:the-dyrt:925df365732a": {
+"company": "The Dyrt",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
 "eightfold:careers.deere.com:137483652298": {
 "company": "John Deere",
 "first_seen": "2026-12-01",
@@ -616,6 +621,16 @@
 "first_seen": "2026-12-17",
 "posted": "2026-12-17"
 },
+"greenhouse:samsara:8498772": {
+"company": "Samsara",
+"first_seen": "2026-12-18",
+"posted": "2026-12-17"
+},
+"greenhouse:samsara:8498830": {
+"company": "Samsara",
+"first_seen": "2026-12-18",
+"posted": "2026-12-17"
+},
 "greenhouse:scoutmotors:5046782007": {
 "company": "Scout Motors",
 "first_seen": "2026-11-09",
@@ -726,6 +741,11 @@
 "first_seen": "2026-11-05",
 "posted": "2026-09-30"
 },
+"greenhouse:toast:8164100": {
+"company": "Toast",
+"first_seen": "2026-12-18",
+"posted": "2026-08-28"
+},
 "greenhouse:toast:8180264": {
 "company": "Toast",
 "first_seen": "2026-10-29",
@@ -790,6 +810,21 @@
 "company": "Toast",
 "first_seen": "2026-12-16",
 "posted": "2026-12-16"
+},
+"greenhouse:toast:8494905": {
+"company": "Toast",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
+"greenhouse:toast:8498587": {
+"company": "Toast",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
+"greenhouse:toast:8498938": {
+"company": "Toast",
+"first_seen": "2026-12-18",
+"posted": "2026-12-17"
 },
 "jibe:careers.garmin.com:17233": {
 "company": "Garmin",
@@ -2906,6 +2941,11 @@
 "first_seen": "2026-12-10",
 "posted": "2026-11-23"
 },
+"successfactors:jobs.exxonmobil.com:1459971800": {
+"company": "ExxonMobil",
+"first_seen": "2026-12-18",
+"posted": "2026-12-18"
+},
 "talentbrew:careers.chevron.com/en:104181920064": {
 "company": "Chevron",
 "first_seen": "2026-12-10",
@@ -4527,5 +4567,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-18T16:12:32+00:00"
+"updated_at": "2026-12-18T21:24:06+00:00"
 }
