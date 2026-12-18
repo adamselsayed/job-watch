@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:17:08.487Z",
+  "updated_at": "2026-12-18T21:20:44.374Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -4185,26 +4185,8 @@
       "at": "2026-12-11T08:45:35.984Z"
     },
     "greenhouse:onxmaps:4725528006": {
-      "at": "2026-12-18T01:02:29.417Z",
-      "added": "2026-11-27T06:25:12.572000",
-      "pos": 14,
-      "title": "Head of Product, Angling",
-      "company": "onX",
-      "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4725528006",
-      "location": "Bozeman, Montana, United States; Missoula, Montana, United States; Open to Remote",
-      "work": "remote",
-      "min": null,
-      "max": null,
-      "bonusPct": 15,
-      "equity": 200000,
-      "vestYears": 4,
-      "stage": "pursuing",
-      "est": {
-        "bonus": true,
-        "equity": true,
-        "note": "guess: one Levels.fyi submission, base pay only; private company (paper equity)",
-        "at": "2026-11-28T00:09:32.000Z"
-      }
+      "removed": true,
+      "at": "2026-12-18T21:20:42.872Z"
     },
     "greenhouse:onxmaps:4722280006": {
       "at": "2026-12-18T01:02:29.417Z",
