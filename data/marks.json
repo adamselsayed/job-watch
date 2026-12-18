@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:09:30.827Z",
+  "updated_at": "2026-12-18T18:09:36.787Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3893,6 +3893,12 @@
       "status": "archived",
       "at": "2026-12-18T18:09:29.315Z",
       "title": "Regional Sales Director, Asset Tags, Product Specialists",
+      "company": "Samsara"
+    },
+    "greenhouse:samsara:8498772": {
+      "status": "archived",
+      "at": "2026-12-18T18:09:35.274Z",
+      "title": "Regional Sales Director, Connected Asset Maintenance, Product Specialists",
       "company": "Samsara"
     }
   },
