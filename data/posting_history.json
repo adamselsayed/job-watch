@@ -2331,10 +2331,20 @@
 "first_seen": "2026-12-07",
 "posted": "2026-12-07"
 },
+"sitemap:careers.servicenow.com:jbr0004992": {
+"company": "ServiceNow",
+"first_seen": "2026-12-19",
+"posted": "2026-12-18"
+},
 "sitemap:careers.servicenow.com:jbr0005002": {
 "company": "ServiceNow",
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
+},
+"sitemap:careers.servicenow.com:jbr0005090": {
+"company": "ServiceNow",
+"first_seen": "2026-12-19",
+"posted": "2026-12-18"
 },
 "sitemap:careers.servicenow.com:jbr0005534": {
 "company": "ServiceNow",
@@ -3666,6 +3676,11 @@
 "first_seen": "2026-12-18",
 "posted": "2026-12-17"
 },
+"talentbrew:www.careers.ford.com/en:104782098272": {
+"company": "Ford",
+"first_seen": "2026-12-19",
+"posted": "2026-12-18"
+},
 "talentbrew:www.careers.ford.com/en:98847422048": {
 "company": "Ford",
 "first_seen": "2026-11-05",
@@ -4075,6 +4090,11 @@
 "company": "Hitachi",
 "first_seen": "2026-11-23",
 "posted": "2026-11-23"
+},
+"workday:hitachi.wd1/hitachi:R0155435": {
+"company": "Hitachi",
+"first_seen": "2026-12-16",
+"posted": "2026-12-15"
 },
 "workday:jacksonhealthcare.wd1/careers-jacksonhealthcare:JR109106": {
 "company": "Jackson Healthcare",
@@ -4577,5 +4597,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-18T22:11:12+00:00"
+"updated_at": "2026-12-19T01:03:29+00:00"
 }
