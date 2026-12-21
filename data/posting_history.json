@@ -1706,10 +1706,20 @@
 "first_seen": "2026-12-15",
 "posted": "2026-12-14"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2033168EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2033552EXTERNALENGLOBAL": {
 "company": "Cisco",
 "first_seen": "2026-12-13",
 "posted": "2026-12-11"
+},
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2034149EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
 },
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2034534EXTERNALENGLOBAL": {
 "company": "Cisco",
@@ -2081,6 +2091,11 @@
 "first_seen": "2026-12-18",
 "posted": "2026-12-18"
 },
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1131170EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
 "phenom:vgcareers.virgingalactic.com/global/en:VGNVGEUS2213EXTERNALENGLOBAL": {
 "company": "Virgin Galactic",
 "first_seen": "2026-10-30",
@@ -2345,6 +2360,11 @@
 "company": "ServiceNow",
 "first_seen": "2026-12-19",
 "posted": "2026-12-18"
+},
+"sitemap:careers.servicenow.com:jbr0005119": {
+"company": "ServiceNow",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
 },
 "sitemap:careers.servicenow.com:jbr0005534": {
 "company": "ServiceNow",
@@ -4571,6 +4591,11 @@
 "first_seen": "2026-12-16",
 "posted": "2026-12-16"
 },
+"workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2031571": {
+"company": "NVIDIA",
+"first_seen": "2026-12-18",
+"posted": "2026-12-17"
+},
 "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2031880": {
 "company": "NVIDIA",
 "first_seen": "2026-12-16",
@@ -4597,5 +4622,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-20T20:43:45+00:00"
+"updated_at": "2026-12-21T18:21:06+00:00"
 }
