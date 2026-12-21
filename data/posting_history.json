@@ -131,6 +131,11 @@
 "first_seen": "2026-11-09",
 "posted": "2026-10-19"
 },
+"ashby:rivianvw.tech:dfc71615-89bc-48b0-bacd-fc17e294d3b7": {
+"company": "Rivian & VW Group Technologies",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
 "ashby:serverobotics:2cc4efc4-d08f-4019-a474-71d06c62e72e": {
 "company": "Serve Robotics",
 "first_seen": "2026-11-01",
@@ -440,6 +445,26 @@
 "company": "Komodo Health",
 "first_seen": "2026-10-30",
 "posted": "2026-10-05"
+},
+"greenhouse:komodohealth:8920230002": {
+"company": "Komodo Health",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
+"greenhouse:komodohealth:8981248002": {
+"company": "Komodo Health",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
+"greenhouse:komodohealth:8982133002": {
+"company": "Komodo Health",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
+"greenhouse:komodohealth:8987199002": {
+"company": "Komodo Health",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
 },
 "greenhouse:life360:8750960002": {
 "company": "Life360",
@@ -1366,6 +1391,16 @@
 "first_seen": "2026-12-03",
 "posted": "2026-12-03"
 },
+"oracle:fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1:44937": {
+"company": "Hertz",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
+"oracle:fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1:44938": {
+"company": "Hertz",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
 "phenom:careers.autonation.com/us/en:AUMAIHUSJR2026143646EXTERNALENUS": {
 "company": "AutoNation",
 "first_seen": "2026-11-02",
@@ -1690,6 +1725,11 @@
 "company": "Cisco",
 "first_seen": "2026-12-13",
 "posted": "2026-12-11"
+},
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2032856EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
 },
 "phenom:careers.cisco.com/global/en:CISCISGLOBAL2032972EXTERNALENGLOBAL": {
 "company": "Cisco",
@@ -2086,6 +2126,16 @@
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
 },
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1128680EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1128690EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
 "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1129287EXTERNALENUS": {
 "company": "CVS Health",
 "first_seen": "2026-12-18",
@@ -2362,6 +2412,11 @@
 "posted": "2026-12-18"
 },
 "sitemap:careers.servicenow.com:jbr0005119": {
+"company": "ServiceNow",
+"first_seen": "2026-12-21",
+"posted": "2026-12-21"
+},
+"sitemap:careers.servicenow.com:jbr0005165": {
 "company": "ServiceNow",
 "first_seen": "2026-12-21",
 "posted": "2026-12-21"
@@ -4126,6 +4181,11 @@
 "first_seen": "2026-11-19",
 "posted": "2026-11-19"
 },
+"workday:jd.wd103/Careers_at_JD:JR103384": {
+"company": "JD Logistics",
+"first_seen": "2026-12-10",
+"posted": "2026-07-28"
+},
 "workday:lego.wd103/LEGO_External:0000038229": {
 "company": "LEGO",
 "first_seen": "2026-11-25",
@@ -4622,5 +4682,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-21T18:55:54+00:00"
+"updated_at": "2026-12-21T23:30:40+00:00"
 }
