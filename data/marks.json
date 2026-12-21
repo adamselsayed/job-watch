@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:42:39.519Z",
+  "updated_at": "2026-12-21T17:43:19.775Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3924,6 +3924,12 @@
       "at": "2026-12-18T18:17:06.966Z",
       "title": "Lead Product Owner, Middle Office",
       "company": "Marathon Petroleum"
+    },
+    "talentbrew:www.kaiserpermanentejobs.org/en:104655340768": {
+      "status": "applied",
+      "at": "2026-12-21T17:43:18.257Z",
+      "title": "Product Manager V",
+      "company": "Kaiser Permanente"
     }
   },
   "groups": {
@@ -4110,7 +4116,7 @@
     "ashby:propel:8583576c-0768-414f-960d-b85408ff316a": {
       "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-11-22T07:14:10.090000",
-      "pos": 18,
+      "pos": 15,
       "title": "Forward Deployed Product Manager",
       "company": "Propel",
       "url": "https://jobs.ashbyhq.com/propel/8583576c-0768-414f-960d-b85408ff316a",
@@ -4131,7 +4137,7 @@
     "workable:busright:1B13C5DAD8": {
       "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-11-23T20:30:17.545000",
-      "pos": 13,
+      "pos": 12,
       "title": "Head of Product",
       "company": "BusRight",
       "url": "https://apply.workable.com/busright/j/1B13C5DAD8/",
@@ -4185,7 +4191,7 @@
     "greenhouse:bluerivertech:8241510": {
       "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-02T03:52:00.495000",
-      "pos": 16,
+      "pos": 13,
       "title": "Sr Product Manager, Autonomous Construction",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8241510",
@@ -4207,7 +4213,7 @@
     "greenhouse:bluerivertech:8335581": {
       "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-02T03:52:01.415000",
-      "pos": 17,
+      "pos": 14,
       "title": "Sr Product Manager, Large Ag Autonomy",
       "company": "Blue River Technology",
       "url": "https://www.bluerivertechnology.com/job/?gh_jid=8335581",
@@ -4229,7 +4235,7 @@
     "talentbrew:jobs.bd.com/en:101619708224": {
       "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-02T21:59:37.786000",
-      "pos": 19,
+      "pos": 16,
       "title": "Sr Global Product Manager",
       "company": "BD",
       "url": "https://jobs.bd.com/en/job/san-diego/sr-global-product-manager/159/101619708224",
@@ -4262,7 +4268,7 @@
     "avature:jobs.siemens.com/en_US/externaljobs:531273": {
       "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-04T22:30:05.522000",
-      "pos": 20,
+      "pos": 17,
       "title": "Senior Teamcenter Platform Product Manager (Remote Position, US Based)",
       "company": "Siemens",
       "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531273",
@@ -4309,7 +4315,7 @@
     "greenhouse:scoutmotors:5279028007": {
       "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-11T19:36:25.416000",
-      "pos": 12,
+      "pos": 11,
       "title": "Senior Manager,  Digital Product Management-Vehicle Transaction Platform",
       "company": "Scout Motors",
       "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5279028007",
@@ -4353,7 +4359,7 @@
     "workday:recar.wd108/SLATEcareers:JR100958": {
       "at": "2026-12-18T01:02:29.417Z",
       "added": "2026-12-11T19:37:07.385000",
-      "pos": 11,
+      "pos": 10,
       "title": "Sr. Product Manager, Customer Success",
       "company": "Slate Auto",
       "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-WA/Sr-Product-Manager--Sales---Services_JR100958",
@@ -4432,6 +4438,21 @@
       "equity": null,
       "vestYears": 4,
       "stage": "pursuing"
+    },
+    "talentbrew:www.kaiserpermanentejobs.org/en:104655340768": {
+      "at": "2026-12-21T17:43:17.564Z",
+      "added": "2026-12-21T17:43:17.564000",
+      "pos": 18,
+      "title": "Product Manager V",
+      "company": "Kaiser Permanente",
+      "url": "https://www.kaiserpermanentejobs.org/en/job/pasadena/product-manager-v/641/104655340768",
+      "location": "Pasadena, CA, US",
+      "work": "remote",
+      "min": 159000,
+      "max": 205700,
+      "bonusPct": null,
+      "equity": null,
+      "vestYears": 4
     }
   },
   "interviews": {
