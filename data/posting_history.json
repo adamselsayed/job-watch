@@ -1,6 +1,11 @@
 {
 "note": "Every product role the sweep has seen, with the date the company posted it. Never pruned.",
 "postings": {
+"ashby:ServiceTitan:02dcf6b5-1bc9-412f-96ea-55ca5a3b0f0b": {
+"company": "ServiceTitan",
+"first_seen": "2026-12-22",
+"posted": "2026-12-14"
+},
 "ashby:ServiceTitan:229a389b-d48f-44e2-87ee-06eb15eb1727": {
 "company": "ServiceTitan",
 "first_seen": "2026-12-17",
@@ -830,6 +835,11 @@
 "company": "Toast",
 "first_seen": "2026-12-04",
 "posted": "2026-12-04"
+},
+"greenhouse:toast:8447674": {
+"company": "Toast",
+"first_seen": "2026-12-22",
+"posted": "2026-12-21"
 },
 "greenhouse:toast:8494814": {
 "company": "Toast",
@@ -4692,5 +4702,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-22T19:45:24+00:00"
+"updated_at": "2026-12-22T22:16:27+00:00"
 }
