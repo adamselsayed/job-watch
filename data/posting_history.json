@@ -1771,6 +1771,11 @@
 "first_seen": "2026-12-16",
 "posted": "2026-12-16"
 },
+"phenom:careers.cisco.com/global/en:CISCISGLOBAL2035070EXTERNALENGLOBAL": {
+"company": "Cisco",
+"first_seen": "2026-12-22",
+"posted": "2026-12-21"
+},
 "phenom:careers.dhl.com/global/en:DPDHGLOBAL11171665ENGLOBALEXTERNALTALENTREEF": {
 "company": "DHL",
 "first_seen": "2026-12-10",
@@ -2145,6 +2150,11 @@
 "company": "CVS Health",
 "first_seen": "2026-12-21",
 "posted": "2026-12-21"
+},
+"phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1134966EXTERNALENUS": {
+"company": "CVS Health",
+"first_seen": "2026-12-22",
+"posted": "2026-12-22"
 },
 "phenom:vgcareers.virgingalactic.com/global/en:VGNVGEUS2213EXTERNALENGLOBAL": {
 "company": "Virgin Galactic",
@@ -4682,5 +4692,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-21T23:30:40+00:00"
+"updated_at": "2026-12-22T19:45:24+00:00"
 }
