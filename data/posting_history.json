@@ -3496,6 +3496,11 @@
 "first_seen": "2026-11-08",
 "posted": "2026-08-31"
 },
+"talentbrew:jobs.saia.com:104607311984": {
+"company": "Saia",
+"first_seen": "2026-12-22",
+"posted": "2026-12-14"
+},
 "talentbrew:www.careers.ford.com/en:100453516384": {
 "company": "Ford",
 "first_seen": "2026-11-05",
@@ -4201,6 +4206,11 @@
 "first_seen": "2026-11-19",
 "posted": "2026-11-19"
 },
+"workday:jbhunt.wd501/Careers:00656951": {
+"company": "J.B. Hunt",
+"first_seen": "2026-12-22",
+"posted": "2026-12-22"
+},
 "workday:jd.wd103/Careers_at_JD:JR103384": {
 "company": "JD Logistics",
 "first_seen": "2026-12-10",
@@ -4702,5 +4712,5 @@
 "posted": "2026-10-29"
 }
 },
-"updated_at": "2026-12-22T22:16:27+00:00"
+"updated_at": "2026-12-22T22:35:52+00:00"
 }

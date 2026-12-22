@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:27:01+00:00",
+  "generated_at": "2026-12-22T22:17:03+00:00",
   "criteria": {
     "title_keywords": [
       "product"
@@ -1393,9 +1393,319 @@
       "error": null,
       "total_jobs": 78,
       "matched": 6
+    },
+    {
+      "name": "J.B. Hunt",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "workday",
+      "board": "jbhunt.wd501/Careers",
+      "url": "https://careers.jbhunt.com/jobs",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "last_total": 166,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 166,
+      "matched": 1
+    },
+    {
+      "name": "Ryder",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "workday",
+      "board": "ryder.wd5/RyderCareers",
+      "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "last_total": 624,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 624,
+      "matched": 2
+    },
+    {
+      "name": "PS Logistics",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "smartrecruiters",
+      "board": "PSLogistics",
+      "url": "https://careers.smartrecruiters.com/PSLogistics",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "last_total": 53,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 53,
+      "matched": 0
+    },
+    {
+      "name": "Werner",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "workday",
+      "board": "werner.wd501/Werner",
+      "url": "https://careers.werner.com/jobs",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "last_total": 16,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 16,
+      "matched": 0
+    },
+    {
+      "name": "Southeastern Freight Lines",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "workday",
+      "board": "sefl.wd1/sefl",
+      "url": "https://sefl.wd1.myworkdayjobs.com/sefl",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "last_total": 67,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 67,
+      "matched": 0
+    },
+    {
+      "name": "Universal Logistics",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "workday",
+      "board": "hrone.wd1/Universal_Logistics_Holdings",
+      "url": "https://hrone.wd1.myworkdayjobs.com/Universal_Logistics_Holdings",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "last_total": 630,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 630,
+      "matched": 0
+    },
+    {
+      "name": "XPO",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "successfactors",
+      "board": "jobs.xpo.com",
+      "url": "https://jobs.xpo.com/search/?q=product",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "last_total": 95,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 95,
+      "matched": 0
+    },
+    {
+      "name": "NFI",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "jibe",
+      "board": "careers.nfiindustries.com",
+      "url": "https://careers.nfiindustries.com/careers-home/jobs",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "status": "error",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "name": "Saia",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "talentbrew",
+      "board": "jobs.saia.com",
+      "url": "https://jobs.saia.com/search-jobs",
+      "fetched_at": "2026-12-22T22:17:03+00:00",
+      "last_total": 5,
+      "status": "ok",
+      "error": null,
+      "total_jobs": 5,
+      "matched": 1
+    },
+    {
+      "name": "FedEx Freight",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "fedexfreight",
+      "url": "https://careers.fedexfreight.com/",
+      "status": "never fetched"
+    },
+    {
+      "name": "Knight-Swift",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "knight-swift",
+      "url": "https://knighttrans.com/Careers/",
+      "status": "never fetched"
+    },
+    {
+      "name": "Estes Express Lines",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "estes",
+      "url": "https://work4estes.com",
+      "status": "never fetched"
+    },
+    {
+      "name": "Schneider",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "schneider",
+      "url": "https://schneiderjobs.com/search-office-jobs",
+      "status": "never fetched"
+    },
+    {
+      "name": "Old Dominion",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "odfl",
+      "url": "https://www.odfl.com/careers",
+      "status": "never fetched"
+    },
+    {
+      "name": "Landstar",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "landstar",
+      "url": "https://www.landstar.com/corporate-information/careers/",
+      "status": "never fetched"
+    },
+    {
+      "name": "Penske Logistics",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "penske",
+      "url": "https://penske.jobs/",
+      "status": "never fetched"
+    },
+    {
+      "name": "ArcBest",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "arcbest",
+      "url": "https://careers.arcb.com/careersmarketplace",
+      "status": "never fetched"
+    },
+    {
+      "name": "Hub Group",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "hubgroup",
+      "url": "https://www.hubgroup.com/careers",
+      "status": "never fetched"
+    },
+    {
+      "name": "R+L Carriers",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "rlcarriers",
+      "url": "https://careers.rlc.com/",
+      "status": "never fetched"
+    },
+    {
+      "name": "Prime Inc.",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "primeinc",
+      "url": "https://careers-primeinc.icims.com/jobs/search",
+      "status": "never fetched"
+    },
+    {
+      "name": "Kenan Advantage Group",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "kag",
+      "url": "https://thekag.com/?p=972",
+      "status": "never fetched"
+    },
+    {
+      "name": "Evans Network",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "evans",
+      "url": "https://builtin.com/company/the-evans-network-of-companies/jobs",
+      "status": "never fetched"
+    },
+    {
+      "name": "Central Transport",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "centraltransport",
+      "url": "https://www.centraltransport.com/company/career-opportunities",
+      "status": "never fetched"
+    },
+    {
+      "name": "Averitt Express",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "averitt",
+      "url": "https://averittcareers.com/administrative-jobs-corporate-office-service-centers-averitt",
+      "status": "never fetched"
+    },
+    {
+      "name": "Ruan",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "ruan",
+      "url": "https://ruan.com/careers",
+      "status": "never fetched"
+    },
+    {
+      "name": "Anderson Trucking Service (ATS)",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "ats",
+      "url": "https://atsinc.com/corporate-careers",
+      "status": "never fetched"
+    },
+    {
+      "name": "Crete Carrier",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "crete",
+      "url": "https://cretecarrier.com/office-and-shop-jobs/",
+      "status": "never fetched"
+    },
+    {
+      "name": "STG Logistics",
+      "industry": "Fleet, Logistics & Mobility",
+      "ats": "manual",
+      "board": "stg",
+      "url": "https://www.stgusa.com/careers/",
+      "status": "never fetched"
     }
   ],
   "jobs": [
+    {
+      "job_id": "R187732",
+      "req_id": "R187732",
+      "title": "Senior Product Manager",
+      "location": "USA Fort Worth TX 76177",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Fort-Worth-TX-76177/Senior-Product-Manager_R187732",
+      "salary": null,
+      "partial": true,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Ryder",
+      "key": "workday:ryder.wd5/RyderCareers:R187732",
+      "first_seen": "2026-12-22T22:17:03+00:00",
+      "last_seen": "2026-12-22T22:17:03+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "R189773",
+      "req_id": "R189773",
+      "title": "Director Product Management",
+      "location": "USA Fort Worth TX 76177",
+      "location_detail": "",
+      "department": "",
+      "published_at": null,
+      "updated_at": null,
+      "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Fort-Worth-TX-76177/Director-Product-Management_R189773",
+      "salary": null,
+      "partial": true,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Ryder",
+      "key": "workday:ryder.wd5/RyderCareers:R189773",
+      "first_seen": "2026-12-22T22:17:03+00:00",
+      "last_seen": "2026-12-22T22:17:03+00:00",
+      "status": "open",
+      "closed_at": null
+    },
     {
       "job_id": "533607",
       "req_id": "533607",
@@ -1561,6 +1871,27 @@
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1134966EXTERNALENUS",
       "first_seen": "2026-12-22T19:19:14+00:00",
       "last_seen": "2026-12-22T21:27:01+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "00656951",
+      "req_id": "00656951",
+      "title": "Product Installation Manager",
+      "location": "Stone Mountain, GA - 1424 Kelton Dr, United States of America",
+      "location_detail": "",
+      "department": "J.B. Hunt Transport, Inc.",
+      "published_at": "2026-12-22",
+      "updated_at": null,
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/Careers/job/Stone-Mountain-GA---1424-Kelton-Dr/Product-Installation-Manager_00656951",
+      "salary": null,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "J.B. Hunt",
+      "key": "workday:jbhunt.wd501/Careers:00656951",
+      "first_seen": "2026-12-22T22:17:03+00:00",
+      "last_seen": "2026-12-22T22:17:03+00:00",
       "status": "open",
       "closed_at": null
     },
@@ -3905,6 +4236,27 @@
       "key": "phenom:jobs.cvshealth.com/us/en:CVSCHLUSR1109290EXTERNALENUS",
       "first_seen": "2026-12-15T17:05:36+00:00",
       "last_seen": "2026-12-22T21:27:01+00:00",
+      "status": "open",
+      "closed_at": null
+    },
+    {
+      "job_id": "104607311984",
+      "req_id": null,
+      "title": "Strategic Product Manager, Canada",
+      "location": "Johns Creek, Georgia, United States; Richfield, Ohio, United States; West Chester, Ohio, United States; North Tonawanda, New York, United States",
+      "location_detail": "Johns Creek, GA",
+      "department": "",
+      "published_at": "2026-12-14",
+      "updated_at": null,
+      "url": "https://jobs.saia.com/job/johns-creek/strategic-product-manager-canada/43688/104607311984",
+      "salary": null,
+      "us": true,
+      "remote": "unknown",
+      "remote_confidence": "none",
+      "company": "Saia",
+      "key": "talentbrew:jobs.saia.com:104607311984",
+      "first_seen": "2026-12-22T22:17:03+00:00",
+      "last_seen": "2026-12-22T22:17:03+00:00",
       "status": "open",
       "closed_at": null
     },
