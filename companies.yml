@@ -700,3 +700,174 @@
   ats: ashby
   board: ServiceTitan
   url: https://jobs.ashbyhq.com/ServiceTitan
+
+# --- Top 30 US trucking companies by revenue (2026 Transport Topics for-hire list, added Dec 2026) ---
+# FedEx and UPS were already on the list above.
+
+- name: J.B. Hunt
+  industry: Fleet, Logistics & Mobility
+  ats: workday   # read OK in a test pull
+  board: jbhunt.wd501/Careers
+  url: https://careers.jbhunt.com/jobs
+
+- name: Ryder
+  industry: Fleet, Logistics & Mobility
+  ats: workday   # read OK in a test pull
+  board: ryder.wd5/RyderCareers
+  url: https://ryder.wd5.myworkdayjobs.com/RyderCareers
+
+- name: PS Logistics
+  industry: Fleet, Logistics & Mobility
+  ats: smartrecruiters   # read OK in a test pull
+  board: PSLogistics
+  url: https://careers.smartrecruiters.com/PSLogistics
+
+- name: Werner
+  industry: Fleet, Logistics & Mobility
+  ats: workday   # answered a test pull; no product roles then
+  board: werner.wd501/Werner
+  url: https://careers.werner.com/jobs
+
+- name: Southeastern Freight Lines
+  industry: Fleet, Logistics & Mobility
+  ats: workday   # answered a test pull; no product roles then
+  board: sefl.wd1/sefl
+  url: https://sefl.wd1.myworkdayjobs.com/sefl
+
+- name: Universal Logistics
+  industry: Fleet, Logistics & Mobility
+  ats: workday   # answered a test pull; no product roles then
+  board: hrone.wd1/Universal_Logistics_Holdings
+  url: https://hrone.wd1.myworkdayjobs.com/Universal_Logistics_Holdings
+
+- name: XPO
+  industry: Fleet, Logistics & Mobility
+  ats: successfactors   # answered a test pull; no product roles then
+  board: jobs.xpo.com
+  url: https://jobs.xpo.com/search/?q=product
+
+- name: NFI
+  industry: Fleet, Logistics & Mobility
+  ats: jibe   # not yet confirmed by a live pull
+  board: careers.nfiindustries.com
+  url: https://careers.nfiindustries.com/careers-home/jobs
+
+- name: Saia
+  industry: Fleet, Logistics & Mobility
+  ats: talentbrew   # not yet confirmed by a live pull
+  board: jobs.saia.com
+  url: https://jobs.saia.com/search-jobs
+
+- name: FedEx Freight
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # separate company from FedEx since June 2026; its site timed out for automated reads
+  board: fedexfreight
+  url: https://careers.fedexfreight.com/
+
+- name: Knight-Swift
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # Knight's Jobvite board (jobs.jobvite.com/knight) returned no rows to the reader
+  board: knight-swift
+  url: https://knighttrans.com/Careers/
+
+- name: Estes Express Lines
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: estes
+  url: https://work4estes.com
+
+- name: Schneider
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # its own careers site: no adapter for it
+  board: schneider
+  url: https://schneiderjobs.com/search-office-jobs
+
+- name: Old Dominion
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: odfl
+  url: https://www.odfl.com/careers
+
+- name: Landstar
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # Dayforce: its job search blocks automated access
+  board: landstar
+  url: https://www.landstar.com/corporate-information/careers/
+
+- name: Penske Logistics
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # no adapter for it; Penske Truck Leasing jobs are on the same site
+  board: penske
+  url: https://penske.jobs/
+
+- name: ArcBest
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # Avature, but its search page differs from the one the reader knows (404)
+  board: arcbest
+  url: https://careers.arcb.com/careersmarketplace
+
+- name: Hub Group
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: hubgroup
+  url: https://www.hubgroup.com/careers
+
+- name: R+L Carriers
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: rlcarriers
+  url: https://careers.rlc.com/
+
+- name: Prime Inc.
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # classic iCIMS: no adapter for it
+  board: primeinc
+  url: https://careers-primeinc.icims.com/jobs/search
+
+- name: Kenan Advantage Group
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: kag
+  url: https://thekag.com/?p=972
+
+- name: Evans Network
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # posts on Paylocity; no public link to its full list found, so this is its Built In page
+  board: evans
+  url: https://builtin.com/company/the-evans-network-of-companies/jobs
+
+- name: Central Transport
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: centraltransport
+  url: https://www.centraltransport.com/company/career-opportunities
+
+- name: Averitt Express
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: averitt
+  url: https://averittcareers.com/administrative-jobs-corporate-office-service-centers-averitt
+
+- name: Ruan
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: ruan
+  url: https://ruan.com/careers
+
+- name: Anderson Trucking Service (ATS)
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: ats
+  url: https://atsinc.com/corporate-careers
+
+- name: Crete Carrier
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: crete
+  url: https://cretecarrier.com/office-and-shop-jobs/
+
+- name: STG Logistics
+  industry: Fleet, Logistics & Mobility
+  ats: manual   # board system not identified yet
+  board: stg
+  url: https://www.stgusa.com/careers/
