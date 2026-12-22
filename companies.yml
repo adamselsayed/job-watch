@@ -700,3 +700,210 @@
   ats: ashby
   board: ServiceTitan
   url: https://jobs.ashbyhq.com/ServiceTitan
+
+
+- name: J.B. Hunt
+  industry: Fleet, Logistics & Mobility
+  ats: workday
+  board: jbhunt.wd501/Careers
+  url: https://example.com
+
+- name: Ryder
+  industry: Fleet, Logistics & Mobility
+  ats: workday
+  board: ryder.wd5/RyderCareers
+  url: https://example.com
+
+- name: Werner
+  industry: Fleet, Logistics & Mobility
+  ats: workday
+  board: werner.wd501/Werner
+  url: https://example.com
+
+- name: Southeastern Freight Lines
+  industry: Fleet, Logistics & Mobility
+  ats: workday
+  board: sefl.wd1/sefl
+  url: https://example.com
+
+- name: Universal Logistics
+  industry: Fleet, Logistics & Mobility
+  ats: workday
+  board: hrone.wd1/Universal_Logistics_Holdings
+  url: https://example.com
+
+- name: XPO
+  industry: Fleet, Logistics & Mobility
+  ats: successfactors
+  board: jobs.xpo.com
+  url: https://example.com
+
+- name: ArcBest
+  industry: Fleet, Logistics & Mobility
+  ats: avature
+  board: careers.arcb.com/careersmarketplace
+  url: https://example.com
+
+- name: Knight-Swift
+  industry: Fleet, Logistics & Mobility
+  ats: jobvite
+  board: knight
+  url: https://example.com
+
+- name: Swift jv
+  industry: Fleet, Logistics & Mobility
+  ats: jobvite
+  board: swifttrans
+  url: https://example.com
+
+- name: PS Logistics
+  industry: Fleet, Logistics & Mobility
+  ats: smartrecruiters
+  board: PSLogistics
+  url: https://example.com
+
+- name: FedEx Freight
+  industry: Fleet, Logistics & Mobility
+  ats: paradox
+  board: careers.fedexfreight.com
+  url: https://example.com
+
+- name: ZZ FXF site
+  ats: unknown
+  board: zz
+  url: https://careers.fedexfreight.com/
+
+- name: ZZ FXF jobs
+  ats: unknown
+  board: zz
+  url: https://careers.fedexfreight.com/jobs
+
+- name: ZZ Estes
+  ats: unknown
+  board: zz
+  url: https://www.estes-express.com/careers
+
+- name: ZZ Estes b
+  ats: unknown
+  board: zz
+  url: https://careers.estes-express.com/
+
+- name: ZZ Schneider
+  ats: unknown
+  board: zz
+  url: https://schneiderjobs.com/search-office-jobs
+
+- name: ZZ ODFL
+  ats: unknown
+  board: zz
+  url: https://www.odfl.com/us/en/careers.html
+
+- name: ZZ ODFL b
+  ats: unknown
+  board: zz
+  url: https://www.odfl.com/careers
+
+- name: ZZ Landstar
+  ats: unknown
+  board: zz
+  url: https://www.landstar.com/careers
+
+- name: ZZ Penske
+  ats: unknown
+  board: zz
+  url: https://penske.jobs/
+
+- name: ZZ Hub Group
+  ats: unknown
+  board: zz
+  url: https://www.hubgroup.com/careers
+
+- name: ZZ RL
+  ats: unknown
+  board: zz
+  url: https://www.rlcarriers.com/careers
+
+- name: ZZ RL b
+  ats: unknown
+  board: zz
+  url: https://www2.rlcarriers.com/careers
+
+- name: ZZ NFI
+  ats: unknown
+  board: zz
+  url: https://www.nfiindustries.com/careers/
+
+- name: ZZ Saia
+  ats: unknown
+  board: zz
+  url: https://www.saia.com/careers
+
+- name: ZZ Prime
+  ats: unknown
+  board: zz
+  url: https://careers-primeinc.icims.com/jobs/search?ss=1
+
+- name: ZZ KAG
+  ats: unknown
+  board: zz
+  url: https://www.thekag.com/careers
+
+- name: ZZ KAG b
+  ats: unknown
+  board: zz
+  url: https://thekag.com/careers/
+
+- name: ZZ Evans
+  ats: unknown
+  board: zz
+  url: https://www.evansdelivery.com/careers/
+
+- name: ZZ Evans b
+  ats: unknown
+  board: zz
+  url: https://recruiting.paylocity.com/Recruiting/Jobs/Details/4395008
+
+- name: ZZ Central
+  ats: unknown
+  board: zz
+  url: https://www.centraltransport.com/careers
+
+- name: ZZ Central b
+  ats: unknown
+  board: zz
+  url: https://centraltransport.com/careers/
+
+- name: ZZ Averitt
+  ats: unknown
+  board: zz
+  url: https://averittcareers.com/administrative-jobs-corporate-office-service-centers-averitt
+
+- name: ZZ Ruan
+  ats: unknown
+  board: zz
+  url: https://ruan.com/careers
+
+- name: ZZ Ruan b
+  ats: unknown
+  board: zz
+  url: https://www.ruan.com/careers/corporate/career-areas-at-ruan
+
+- name: ZZ ATS
+  ats: unknown
+  board: zz
+  url: https://atsinc.com/corporate-careers
+
+- name: ZZ Crete
+  ats: unknown
+  board: zz
+  url: https://cretecarrier.com/office-and-shop-jobs/
+
+- name: ZZ STG
+  ats: unknown
+  board: zz
+  url: https://www.stgusa.com/careers
+
+- name: ZZ STG b
+  ats: unknown
+  board: zz
+  url: https://stgusa.com/careers/
