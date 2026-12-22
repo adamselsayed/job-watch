@@ -748,13 +748,13 @@
 
 - name: NFI
   industry: Fleet, Logistics & Mobility
-  ats: jibe   # not yet confirmed by a live pull
-  board: careers.nfiindustries.com
+  ats: manual   # iCIMS/Jibe site that times out for automated reads (added ~12 min to a sweep)
+  board: nfi
   url: https://careers.nfiindustries.com/careers-home/jobs
 
 - name: Saia
   industry: Fleet, Logistics & Mobility
-  ats: talentbrew   # not yet confirmed by a live pull
+  ats: talentbrew   # read OK in a live pull
   board: jobs.saia.com
   url: https://jobs.saia.com/search-jobs
 
