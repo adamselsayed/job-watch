@@ -879,5 +879,6 @@
   industry: Startup Job Boards
   ats: speedrun   # a16z speedrun + portfolio startups; each title starts with the actual employer
   board: speedrun-talent-network.com
+  exclude: anduril   # employer names work here too, since each title starts with the employer
   levels: mid, senior, staff_principal, lead_manager, director, vp, c_level, _   # "_" = no level stated; leaves out intern, new grad, junior
   url: https://speedrun-talent-network.com/jobs/product
