@@ -879,5 +879,5 @@
   industry: Startup Job Boards
   ats: speedrun   # a16z speedrun + portfolio startups; each title starts with the actual employer
   board: speedrun-talent-network.com
-  levels: director, vp, c_level
+  levels: senior, staff_principal, director, vp, c_level
   url: https://speedrun-talent-network.com/jobs/product
