@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:41:59.667Z",
+  "updated_at": "2026-12-23T23:03:03.089Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3942,6 +3942,42 @@
       "at": "2026-12-23T06:41:58.156Z",
       "title": "Principal Product Manager (CSR AI)",
       "company": "Housecall Pro"
+    },
+    "speedrun:speedrun-talent-network.com:b7534183-776f-40c6-a396-96e4b4432dec": {
+      "status": "archived",
+      "at": "2026-12-23T23:03:01.544Z",
+      "title": "Abridge: Member of Product Staff, Growth",
+      "company": "Speedrun"
+    },
+    "speedrun:speedrun-talent-network.com:91807960-1837-448b-96b9-4bdf753e4b3d": {
+      "status": "archived",
+      "at": "2026-12-23T23:03:01.544Z",
+      "title": "Abridge: Member of Product Staff, Core Product",
+      "company": "Speedrun"
+    },
+    "speedrun:speedrun-talent-network.com:5b66aac3-cb7a-4bbc-a28c-9fb38cf16656": {
+      "status": "archived",
+      "at": "2026-12-23T23:03:01.544Z",
+      "title": "Abridge: Member of Product Staff, Foundation Models & Post-Training",
+      "company": "Speedrun"
+    },
+    "speedrun:speedrun-talent-network.com:76b8fccd-a683-4583-bdbd-b64b8b407579": {
+      "status": "archived",
+      "at": "2026-12-23T23:03:01.544Z",
+      "title": "Abridge: Member of Product Staff, Life Sciences",
+      "company": "Speedrun"
+    },
+    "speedrun:speedrun-talent-network.com:9c7ba6c3-7744-48b8-a5b3-dab55c22e4b3": {
+      "status": "archived",
+      "at": "2026-12-23T23:03:01.544Z",
+      "title": "Abridge: Member of Product Staff, AI/ML (Evals)",
+      "company": "Speedrun"
+    },
+    "speedrun:speedrun-talent-network.com:bdbe64c1-cb3e-4ba6-a0fe-0bf76372a673": {
+      "status": "archived",
+      "at": "2026-12-23T23:03:01.544Z",
+      "title": "Abridge: Member of Product Operations & Strategy Staff",
+      "company": "Speedrun"
     }
   },
   "groups": {
