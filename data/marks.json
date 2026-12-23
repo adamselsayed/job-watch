@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:41:55.911Z",
+  "updated_at": "2026-12-23T06:41:59.667Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3935,6 +3935,12 @@
       "status": "applied",
       "at": "2026-12-23T06:41:54.403Z",
       "title": "Senior Product Manager (Scheduling)",
+      "company": "Housecall Pro"
+    },
+    "greenhouse:housecall:6293492004": {
+      "status": "archived",
+      "at": "2026-12-23T06:41:58.156Z",
+      "title": "Principal Product Manager (CSR AI)",
       "company": "Housecall Pro"
     }
   },
