@@ -1944,6 +1944,7 @@ def main(only=None):
             if not j.get("salary") and (pin.get("job") or {}).get("salary"):
                 j["salary"] = pin["job"]["salary"]
 
+    excludes = {c["name"]: company_excludes(c) for c in companies}
     # Mark jobs that vanished from a successfully fetched board as closed.
     for key, j in list(prev_jobs.items()):
         cname = j.get("company")
@@ -1961,7 +1962,7 @@ def main(only=None):
                 del prev_jobs[key]
         if cname not in {c["name"] for c in companies}:
             prev_jobs.pop(key, None)
-        elif not title_matches(j.get("title", "")):      # criteria changed since this was recorded
+        elif not title_matches(j.get("title", ""), excludes.get(cname, ())):      # criteria changed since this was recorded
             prev_jobs.pop(key, None)
 
     def _ts(s):
