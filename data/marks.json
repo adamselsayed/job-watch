@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:04:19.627Z",
+  "updated_at": "2026-12-23T23:04:26.979Z",
   "marks": {
     "greenhouse:samsara:8148044": {
       "status": "archived",
@@ -3995,6 +3995,12 @@
       "status": "archived",
       "at": "2026-12-23T23:04:18.080Z",
       "title": "Cresta: Forward Deployed Product Manager, AI Agent",
+      "company": "Speedrun"
+    },
+    "speedrun:speedrun-talent-network.com:b8cd3725-6850-bc63-5f32-b17b05508c03": {
+      "status": "archived",
+      "at": "2026-12-23T23:04:25.430Z",
+      "title": "Earnin: Senior Product Manager (Payroll)",
       "company": "Speedrun"
     }
   },
