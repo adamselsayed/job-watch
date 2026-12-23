@@ -6536,6 +6536,11 @@
 "first_seen": "2026-12-16",
 "posted": "2026-12-15"
 },
+"workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2032036": {
+"company": "NVIDIA",
+"first_seen": "2026-12-22",
+"posted": "2026-12-21"
+},
 "workday:recar.wd108/SLATEcareers:JR100958": {
 "company": "Slate Auto",
 "first_seen": "2026-12-10",
@@ -6562,5 +6567,5 @@
 "posted": "2026-11-17"
 }
 },
-"updated_at": "2026-12-23T22:42:33+00:00"
+"updated_at": "2026-12-23T23:33:46+00:00"
 }
