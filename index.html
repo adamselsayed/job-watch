@@ -1331,14 +1331,18 @@
   let selected = '*', sortKey = 'posted-desc';     // '*' = all companies
   let flat = true;                                   // the combined table shows a Company column
   const postedTs = j => new Date(j.published_at || j.first_seen).getTime() || 0;
+  // Speedrun titles are "Employer: Role". Its own page always keeps each employer's roles together, A-Z;
+  // the chosen sort then orders the roles inside each employer.
+  const employerOf = j => (j.key || '').startsWith('speedrun:') ? j.title.split(': ')[0].trim() : '';
+  const byEmployer = (a, b) => employerOf(a).localeCompare(employerOf(b), 'en', { sensitivity: 'base' });
   const SORTS = {
     'posted-desc': (a, b) => postedTs(b) - postedTs(a),
     'posted-asc':  (a, b) => postedTs(a) - postedTs(b),
     'salary-desc': (a, b) => ((b.salary && b.salary.max) || 0) - ((a.salary && a.salary.max) || 0) || postedTs(b) - postedTs(a),
-    'company':     (a, b) => a.company.localeCompare(b.company) || postedTs(b) - postedTs(a),
+    'company':     (a, b) => a.company.localeCompare(b.company) || byEmployer(a, b) || postedTs(b) - postedTs(a),
     'title':       (a, b) => a.title.localeCompare(b.title),
   };
-  const sortRows = rows => rows.slice().sort((a, b) => (a.status === 'closed') - (b.status === 'closed') || SORTS[sortKey](a, b));
+  const sortRows = rows => rows.slice().sort((a, b) => (flat ? 0 : byEmployer(a, b)) || (a.status === 'closed') - (b.status === 'closed') || SORTS[sortKey](a, b));
   const THEAD = (sec) => `<thead><tr><th class="w-sel"><input type="checkbox" class="selall" title="Select all shown"></th>${flat ? '<th class="w-co">Company</th>' : ''}<th class="w-role"${roleW ? ` style="width:${roleW}px"` : ''}>Role<span class="rz" title="Drag to widen the Role column · double-click to fit the longest title"></span></th><th class="w-loc">Location</th><th class="w-work">Work</th><th class="w-posted">Posted</th><th class="w-sal">Salary</th><th class="w-ids">IDs</th><th class="w-acts${sec === 'open' ? ' open' : ''}"></th></tr></thead>`;
 
   function row(j) {
