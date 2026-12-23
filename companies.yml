@@ -1,7 +1,7 @@
 # Companies to watch. One block per company.
 #
 #   name:  how the company appears on the dashboard
-#   ats:   greenhouse | lever | ashby | smartrecruiters | workday | phenom | jobvite | rippling | bamboohr | workable | breezy | avature | eightfold | manual | jibe | oracle | talentbrew | sitemap | successfactors   (the job-board system the company uses)
+#   ats:   greenhouse | lever | ashby | smartrecruiters | workday | phenom | jobvite | rippling | bamboohr | workable | breezy | avature | eightfold | manual | jibe | oracle | talentbrew | sitemap | successfactors | speedrun   (the job-board system the company uses)
 #   board: the company's board token (the slug in its job-board URL)
 #   url:   the public careers page (for reference / linking)
 #   industry: the sidebar industry group the company is listed under (e.g. Healthcare); companies without one go under "Other"
@@ -27,6 +27,9 @@
 #   Avature:    <host>/<locale>/<portal>/SearchJobs  ->  board: <host>/<locale>/<portal>   (e.g. jobs.siemens.com/en_US/externaljobs)
 #   Sitemap:    sites listing jobs in /sitemap.xml as /jobs/<id>/<title>/ with JobPosting data on each page  ->  board: <host>   (e.g. careers.servicenow.com)
 #   SuccessFactors (SAP): sites with <host>/search/?q=... and job pages at /job/<slug>/<id>/  ->  board: <host>   (e.g. jobs.exxonmobil.com)
+#   Speedrun:   a16z's talent network, many startups on one board  ->  board: speedrun-talent-network.com
+#               optional  levels: director, vp, c_level   seniority levels to keep (also: lead_manager, staff_principal, senior, mid, junior; _ = no level stated);
+#               employers that have their own entry in this file are skipped
 #   manual:     boards that block automated reads (Dayforce, FedEx's Paradox site). Not fetched; listed under
 #               "Manual Pulls Only" in the sidebar with a link to the careers page.
 #   Jibe/iCIMS: <host>/careers-home/jobs  ->  board: <host>   (e.g. careers.rivian.com)
@@ -871,3 +874,10 @@
   ats: manual   # board system not identified yet
   board: stg
   url: https://www.stgusa.com/careers/
+
+- name: Speedrun
+  industry: Startup Job Boards
+  ats: speedrun   # a16z speedrun + portfolio startups; each title starts with the actual employer
+  board: speedrun-talent-network.com
+  levels: mid, senior, staff_principal, lead_manager, director, vp, c_level, _   # "_" = no level stated; leaves out intern, new grad, junior
+  url: https://speedrun-talent-network.com/jobs/product

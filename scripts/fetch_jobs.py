@@ -33,7 +33,7 @@ CHANGES_FILE = os.path.join(ROOT, "data", "changes.log")
 # ---------------------------------------------------------------- criteria --
 
 TITLE_KEYWORDS = ["product"]          # title must contain one of these (case-insensitive)
-TITLE_EXCLUDE_WORDS = ["design", "designer", "marketing", "engineer", "engineers", "engineering", "intern", "interns", "internship", "internships"]      # ...and must not contain any of these as a standalone word
+TITLE_EXCLUDE_WORDS = ["design", "designer", "marketing", "engineer", "engineers", "engineering", "intern", "interns", "internship", "internships", "counsel", "marketer", "marketers"]      # ...and must not contain any of these as a standalone word
 KEEP_CLOSED_DAYS = 30                 # how long closed roles stay visible on the dashboard
 
 # ------------------------------------------------------------- helpers -----
@@ -1725,7 +1725,56 @@ def fetch_sitemap(company):
     return out
 
 
-ADAPTERS = {"sitemap": fetch_sitemap, "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
+def _employer_key(name):
+    """'Cognition Technologies' and 'Cognition, Inc.' -> 'cognition'."""
+    words = re.sub(r"\([^)]*\)|[^a-z0-9& ]", " ", (name or "").lower()).split()
+    while len(words) > 1 and words[-1] in ("inc", "llc", "corp", "co", "ltd", "technologies", "technology", "industries"):
+        words.pop()
+    return " ".join(words)
+
+
+def fetch_speedrun(company):
+    """a16z speedrun Talent Network: one board for hundreds of startups, read through its public API
+    (https://speedrun-talent-network.com/developers). "levels" limits it to those seniority levels.
+    The employer leads each title ("Mixpanel: Director of Product Management") because the dashboard's company is
+    "Speedrun". Employers with their own (non-manual) entry in companies.yml are skipped: they are read directly.
+    index.html (liveSpeedrun) does the same for Pull now; keep the two in step."""
+    levels = ",".join(x.strip() for x in company.get("levels", "").split(",") if x.strip())
+    params = {"q": "product", "sort": "new", "source": "job-watch"}
+    if levels:
+        params["lvl"] = levels
+    tracked = {_employer_key(c["name"]) for c in read_companies() if c["ats"] != "manual"}
+    rows, cursor = {}, None
+    for _ in range(40):
+        url = f"https://{company['board']}/api/v1/jobs?" + urllib.parse.urlencode({**params, **({"cursor": cursor} if cursor else {})})
+        data = _retry(lambda: fetch_json(url))
+        if levels and "lvl" not in (data.get("facets") or {}):       # the API ignores lvl when its level data is off
+            raise ValueError("the board's level filter is unavailable; not loading every level")
+        rows.update({j["id"]: j for j in data["jobs"]})
+        cursor = data.get("next_cursor")
+        if not cursor:
+            break
+    company["_board_total"] = len(rows)
+    out = []
+    for j in rows.values():
+        if not title_matches(j["title"]) or _employer_key(j["company"]) in tracked:
+            continue
+        lo, hi = j.get("comp_min"), j.get("comp_max")
+        annual = lo and hi and (j.get("comp_period") or "year") == "year"
+        wp = j.get("workplace_type") or ("Remote" if j.get("remote") else "")
+        out.append({
+            "job_id": j["id"], "req_id": None, "title": f"{j['company']}: {j['title']}",
+            "location": j.get("location") or ("Remote" if j.get("remote") else ""), "location_detail": "",
+            "department": "", "published_at": j.get("published_at"), "updated_at": None, "url": j["url"],
+            "salary": {"min": int(lo), "max": int(hi), "currency": j.get("comp_currency") or "USD",
+                       "source": "posting" if j.get("comp_source") == "posted" else "text"} if annual else None,
+            "_meta_text": {"onsite": "on-site"}.get(wp.lower(), wp), "_content": "",
+        })
+    debug_dump(company, {"count": len(rows), "kept": len(out), "sample": list(rows.values())[:3]})
+    return out
+
+
+ADAPTERS = {"speedrun": fetch_speedrun, "sitemap": fetch_sitemap, "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
             "smartrecruiters": fetch_smartrecruiters, "workday": fetch_workday, "phenom": fetch_phenom,
             "jobvite": fetch_jobvite, "rippling": fetch_rippling, "bamboohr": fetch_bamboohr, "jibe": fetch_jibe, "oracle": fetch_oracle, "talentbrew": fetch_talentbrew, "paradox": fetch_paradox, "globallogic": fetch_globallogic, "workable": fetch_workable, "breezy": fetch_breezy, "bendingspoons": fetch_bendingspoons, "eightfold": fetch_eightfold, "avature": fetch_avature, "successfactors": fetch_successfactors, "unknown": fetch_unknown, "manual": lambda company: []}
 
