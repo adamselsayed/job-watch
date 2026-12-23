@@ -303,13 +303,21 @@
     scrollbar-width: thin; scrollbar-color: var(--side-line) transparent; }
   nav.side::-webkit-scrollbar { width: 8px; }
   nav.side::-webkit-scrollbar-thumb { background: var(--side-line); border-radius: 8px; }
-  nav.side .nh.tog { position: sticky; top: -4px; z-index: 3; margin-top: 8px; padding: 9px 10px; border-radius: 9px;
+  /* company-name search: stays at the top of the sidebar; group headings stick just below it */
+  nav.side [hidden] { display: none !important; }
+  nav.side .cosearch { position: sticky; top: -4px; z-index: 4; margin: 0 -6px; padding: 6px 10px; background: var(--side-bg); }
+  nav.side .cosearch input { box-sizing: border-box; width: 100%; height: 34px; font: inherit; font-size: 14px; padding: 0 12px;
+    border: 1px solid var(--side-line); border-radius: 999px; background: var(--surface); color: var(--text); }
+  nav.side .cosearch input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  nav.side .nocomp { font-size: 13px; color: var(--muted); padding: 10px; overflow-wrap: anywhere; }
+  nav.side .nh.tog { position: sticky; top: 42px; z-index: 3; margin-top: 8px; padding: 9px 10px; border-radius: 9px;
     background: var(--side-head-bg); color: var(--side-head); }
   nav.side .nh.tog:hover { color: var(--side-head); filter: brightness(.97); }
   nav.side > .nh:first-child { color: var(--side-head); padding-top: 12px; }
   nav.side button[data-name]:not(.on):hover { background: var(--surface); }
   @media (max-width: 900px) { nav.side { position: static; max-height: none; overflow: visible; padding: 8px; }
-    nav.side .nh.tog { position: static; } }
+    nav.side .nh.tog { position: static; }
+    nav.side .cosearch { position: static; flex: 1 0 100%; margin: 0; padding: 0 0 4px; } }
   header { margin-bottom: 26px; }
   header h1 { font: 600 34px/1 var(--serif); letter-spacing: -.01em; }
   .company { border: 0; background: var(--surface); margin-bottom: 22px; }
@@ -1853,8 +1861,36 @@
     }
   }
 
+  // Company-name search in the sidebar. The box is one lasting element that renderSide puts back after each rebuild,
+  // and it only shows/hides what is already there, so typing never loses focus or changes the saved fold state.
+  const coBox = document.createElement('div'); coBox.className = 'cosearch';
+  coBox.innerHTML = '<input type="search" id="coSearch" placeholder="Search companies…" aria-label="Search companies" autocomplete="off" spellcheck="false">';
+  const coInput = coBox.firstChild;
+  const plainName = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');   // "jb hunt" finds "J.B. Hunt"
+  function filterSide() {
+    const side = $('#side'), words = coInput.value.trim().split(/\s+/).map(plainName).filter(Boolean), on = words.length > 0;
+    let hits = 0;
+    side.querySelectorAll('.grp').forEach(g => {
+      let n = 0;
+      g.querySelectorAll('button[data-name]').forEach(b => { const ok = words.every(w => plainName(b.dataset.name).includes(w)); b.hidden = !ok; if (ok) n++; });
+      hits += n;
+      const key = g.dataset.grp || g.dataset.mgrp, folded = (groups.collapsed || []).includes(key), head = g.previousElementSibling;
+      g.classList.toggle('collapsed', !on && folded);          // matches inside folded groups are shown while searching
+      g.hidden = head.hidden = on && !n;
+      head.setAttribute('aria-expanded', String(on || !folded));
+    });
+    const all = side.querySelector('button[data-name="*"]'); if (all) all.hidden = on;
+    const none = side.querySelector('.nocomp'); none.hidden = !on || hits > 0;
+    if (!none.hidden) none.textContent = `No company matches “${coInput.value.trim()}”`;
+  }
+  coInput.addEventListener('input', () => { filterSide(); if (innerWidth > 900) $('#side').scrollTop = 0; });
+  coInput.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && coInput.value) { e.preventDefault(); coInput.value = ''; filterSide(); }
+    else if (e.key === 'Enter' && coInput.value.trim()) { const b = $('#side').querySelector('.grp button[data-name]:not([hidden])'); if (b) b.click(); }
+  });
+
   function renderSide(jobs) {
-    const side = $('#side');
+    const side = $('#side'), typing = document.activeElement === coInput;
     const cnt = list => list.filter(j => j.status === 'open' && markOf(j) === 'open');
     const item = (name, label, list, extra = '') => {
       const open = cnt(list), nw = open.filter(isNew).length;
@@ -1885,10 +1921,12 @@
         `<div class="grp${col ? ' collapsed' : ''}" data-grp="${escapeHtml(key)}">${names.length ? names.map(cItem).join('') : `<div class="hint">${hint || 'Drag companies here'}</div>`}</div>`;
     };
     const keepTop = side.scrollTop;   // re-rendering the list must not jump the sidebar's own scroll
-    side.innerHTML = `<div class="nh">Companies</div>` + item('*', 'All companies', jobs) + `<hr>` +
+    side.innerHTML = `<div class="nh">Companies</div><div class="nocomp" role="status" hidden></div>` + item('*', 'All companies', jobs) + `<hr>` +
       section('primary', '★ Starred', star, 'Your top companies: drag here or tap ☆ to star', 'Drag companies here to star them') +
       inds.map(k => section('ind:' + k, escapeHtml(k), byInd[k])).join('') +
       (manual.length ? mSection() : '');
+    side.firstElementChild.after(coBox); if (typing) coInput.focus({ preventScroll: true });
+    filterSide();
     // industry filter options follow whatever industries the data has (manual-pull companies included)
     const sel = $('#indFilter'), allInds = [...new Set(data.companies.map(c => industryOf(c.name)))].sort((x, y) => indRank(x) - indRank(y) || x.localeCompare(y));
     const want = '<option value="">All industries</option>' + allInds.map(k => `<option value="ind:${escapeHtml(k)}">${escapeHtml(k)}</option>`).join('');
@@ -1901,7 +1939,7 @@
       if (y > side.clientHeight - 60) side.scrollTop = y - side.clientHeight / 2;
     }
     side.querySelectorAll('.tog').forEach(t => {
-      t.addEventListener('click', () => toggleCollapsed(t.dataset.tog));
+      t.addEventListener('click', () => { if (!coInput.value.trim()) toggleCollapsed(t.dataset.tog); });   // no folding mid-search
       if (t.dataset.tog === 'manual') return;
       // a heading is also a drop target, so companies can be dragged into a collapsed group
       t.addEventListener('dragover', e => { e.preventDefault(); t.classList.add('over'); });
@@ -1939,7 +1977,7 @@
         e.preventDefault(); e.dataTransfer.dropEffect = 'move';
         side.querySelectorAll('.grp.over').forEach(x => x !== g && x.classList.remove('over'));
         g.classList.add('over');
-        const items = [...g.querySelectorAll('button[data-name]')].filter(b => b.dataset.name !== dragName);
+        const items = [...g.querySelectorAll('button[data-name]')].filter(b => b.dataset.name !== dragName && !b.hidden);
         const before = items.find(b => { const r = b.getBoundingClientRect(); return e.clientY < r.top + r.height / 2; });
         g.dataset.before = before ? before.dataset.name : '';
         const last = items[items.length - 1];
