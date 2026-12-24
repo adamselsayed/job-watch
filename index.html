@@ -1168,6 +1168,27 @@
   const employerKey = n => { const w = String(n || '').toLowerCase().replace(/\([^)]*\)|[^a-z0-9& ]/g, ' ').split(/\s+/).filter(Boolean);
     while (w.length > 1 && ['inc', 'llc', 'corp', 'co', 'ltd', 'technologies', 'technology', 'industries'].includes(w[w.length - 1])) w.pop();
     return w.join(' '); };
+  // "require: remote": keep only roles whose posting says the word anywhere. The sweep saves its answers in
+  // data/speedrun_word_check.json; only postings it has not read yet are read here.
+  const wordChecked = new Map();
+  async function speedrunWordCheck(c, list) {
+    const word = c.require.trim().toLowerCase(), rx = new RegExp('\\b' + esc(word) + '(?:ly)?\\b');
+    try { const s = await (await fetchT(`data/speedrun_word_check.json?t=${Date.now()}`)).json(); if (s.word === word) for (const [k, v] of Object.entries(s.checked)) wordChecked.set(k, v); } catch (_) {}
+    const known = new Set(data.jobs.filter(j => j.company === c.name && j.status === 'open').map(j => j.job_id));
+    const todo = list.filter(o => applyCriteria([o], c).length), keep = new Set(); let next = 0, unread = 0;
+    const worker = async () => { while (next < todo.length) { const o = todo[next++];
+      if (rx.test([o.title, o.location, o._meta].join(' ').toLowerCase()) || (word === 'remote' && o._remote)) { keep.add(o.job_id); continue; }
+      if (!wordChecked.has(o.job_id)) try {
+        const r = await fetchT(`https://${c.board}/api/v1/jobs/${o.job_id}?source=job-watch`); if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const t = (await r.json()).job.description_text; if (!t) throw new Error('no text');
+        wordChecked.set(o.job_id, rx.test(t.toLowerCase()));
+      } catch (_) { unread++; if (known.has(o.job_id)) keep.add(o.job_id); continue; }
+      if (wordChecked.get(o.job_id)) keep.add(o.job_id);
+    } };
+    await Promise.all(Array.from({ length: 4 }, worker));
+    if (unread > 10 && unread > todo.length / 4) throw new Error(`could not read ${unread} postings`);
+    return todo.filter(o => keep.has(o.job_id));
+  }
   async function liveSpeedrun(c) {
     const levels = (c.levels || '').split(',').map(x => x.trim()).filter(Boolean).join(',');
     const tracked = new Set(data.companies.filter(x => x.ats !== 'manual').map(x => employerKey(x.name)));
@@ -1180,14 +1201,15 @@
       pg.jobs.forEach(j => rows.set(j.id, j));
       if (!(cursor = pg.next_cursor)) break;
     }
-    return [...rows.values()].filter(j => titleMatches(j.title) && !tracked.has(employerKey(j.company))).map(j => {
+    const list = [...rows.values()].filter(j => titleMatches(j.title) && !tracked.has(employerKey(j.company))).map(j => {
       const wp = j.workplace_type || (j.remote ? 'Remote' : '');
       return { job_id: j.id, req_id: null, title: `${j.company}: ${j.title}`, location: j.location || (j.remote ? 'Remote' : ''), location_detail: '',
         department: '', published_at: j.published_at || null, updated_at: null, url: j.url,
         salary: j.comp_min && j.comp_max && (j.comp_period || 'year') === 'year'
           ? { min: j.comp_min, max: j.comp_max, currency: j.comp_currency || 'USD', source: j.comp_source === 'posted' ? 'posting' : 'text' } : null,
-        _meta: wp.toLowerCase() === 'onsite' ? 'on-site' : wp, _content: '' };
+        _meta: wp.toLowerCase() === 'onsite' ? 'on-site' : wp, _content: '', _remote: !!j.remote };
     });
+    return (c.require ? await speedrunWordCheck(c, list) : list).map(({ _remote, ...o }) => o);
   }
   const LIVE = { speedrun: liveSpeedrun, greenhouse: liveGreenhouse, lever: liveLever, ashby: liveAshby, smartrecruiters: liveSmartrecruiters, rippling: liveRippling, workable: liveWorkable };
 

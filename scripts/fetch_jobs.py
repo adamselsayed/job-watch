@@ -1733,6 +1733,59 @@ def _employer_key(name):
     return " ".join(words)
 
 
+REQUIRED_WORD_FILE = os.path.join(ROOT, "data", "speedrun_word_check.json")
+
+
+def _word_re(word):
+    return re.compile(r"\b" + re.escape(word.lower()) + r"(?:ly)?\b")          # "remote" and "remotely"
+
+
+def _speedrun_word_check(company, rows, out):
+    """companies.yml "require: remote" -> keep only roles whose posting says that word anywhere: title, location,
+    workplace label or full description. The list API has no description, so each posting is read once and the
+    answer saved in data/speedrun_word_check.json, which Pull now (index.html) also uses."""
+    from concurrent.futures import ThreadPoolExecutor
+    word = company["require"].strip().lower()
+    rx = _word_re(word)
+    try:
+        with open(REQUIRED_WORD_FILE, encoding="utf-8") as f:
+            saved = json.load(f)
+        saved = saved.get("checked", {}) if saved.get("word") == word else {}
+    except (OSError, ValueError):
+        saved = {}
+    known_open = {j.get("job_id") for j in PREV_BY_COMPANY.get(company["name"], []) if j.get("status") == "open"}
+
+    def check(o):
+        jid, j = o["job_id"], rows[o["job_id"]]
+        if rx.search(" ".join([o["title"], o["location"], o["_meta_text"]]).lower()) or (word == "remote" and j.get("remote")):
+            return jid, True
+        if jid in saved:
+            return jid, saved[jid]
+        try:
+            d = _retry(lambda: fetch_json(f"https://{company['board']}/api/v1/jobs/{jid}?source=job-watch"), tries=3)["job"]
+            if not d.get("description_text"):
+                return jid, None
+            return jid, bool(rx.search(d["description_text"].lower()))
+        except Exception as e:          # noqa: BLE001 - one unreadable posting is retried next sweep
+            log(f"  could not read posting {jid}: {e}")
+            return jid, None
+
+    todo = [o for o in out if matches(dict(o), company)[0]]              # no need to read foreign or excluded roles
+    with ThreadPoolExecutor(4) as ex:
+        verdict = dict(ex.map(check, todo))
+    unread = [k for k, v in verdict.items() if v is None]
+    if len(unread) > 10 and len(unread) > len(todo) / 4:
+        raise ValueError(f"could not read {len(unread)} of {len(todo)} postings to check for \"{word}\"")
+    checked = {k: v for k, v in sorted(verdict.items()) if v is not None}
+    with open(REQUIRED_WORD_FILE, "w", encoding="utf-8") as f:
+        json.dump({"note": f"Does the posting say \"{word}\"? Written by scripts/fetch_jobs.py.", "word": word, "checked": checked}, f, indent=0)
+        f.write("\n")
+    company["_dropped"] = {k for k, v in verdict.items() if v is False}
+    log(f"[{company['name']}] {sum(checked.values())} of {len(todo)} postings say \"{word}\"; {len(unread)} unread")
+    # an unread posting stays if it is already on the dashboard, otherwise it waits for the next sweep
+    return [o for o in todo if verdict[o["job_id"]] or (verdict[o["job_id"]] is None and o["job_id"] in known_open)]
+
+
 def fetch_speedrun(company):
     """a16z speedrun Talent Network: one board for hundreds of startups, read through its public API
     (https://speedrun-talent-network.com/developers). "levels" limits it to those seniority levels.
@@ -1771,7 +1824,7 @@ def fetch_speedrun(company):
             "_meta_text": {"onsite": "on-site"}.get(wp.lower(), wp), "_content": "",
         })
     debug_dump(company, {"count": len(rows), "kept": len(out), "sample": list(rows.values())[:3]})
-    return out
+    return _speedrun_word_check(company, rows, out) if company.get("require") else out
 
 
 ADAPTERS = {"speedrun": fetch_speedrun, "sitemap": fetch_sitemap, "greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
@@ -1889,6 +1942,9 @@ def main(only=None):
             log(f"[{c['name']}] ERROR {e}")
             continue
         board_total = c.pop("_board_total", len(raw))
+        dropped = c.pop("_dropped", ())      # still on the board but ruled out: remove outright, not "recently closed"
+        for k in [k for k, j in prev_jobs.items() if j.get("company") == c["name"] and j.get("job_id") in dropped and not j.get("pinned")]:
+            del prev_jobs[k]
         # A board that suddenly reads as empty usually moved or broke. Keep its roles open and show a warning instead
         # of closing them all. Small boards can really empty out, so those are believed after 3 days.
         if not board_total and any(j.get("status") == "open" and not j.get("pinned") for j in PREV_BY_COMPANY.get(c["name"], [])):
